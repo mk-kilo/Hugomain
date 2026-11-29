@@ -21,11 +21,11 @@
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="Developer API — compare models and cost | JXZNE AI">
 <meta name="twitter:description" content="Compare official AI API prices with Ofox for GPT, Claude and Gemini. Setup notes for Codex, Claude Code and Cursor, with unverified items labeled as unverified.">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://jxzne.com/en/developers.html#webpage","url":"https://jxzne.com/en/developers.html","name":"Developer API — compare models and cost | JXZNE AI","description":"Compare official AI API prices with Ofox for GPT, Claude and Gemini. Setup notes for Codex, Claude Code and Cursor, with unverified items labeled as unverified.","inLanguage":"en","publisher":{"@type":"Organization","name":"JXZNE AI","url":"https://jxzne.com/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://jxzne.com/en/"},{"@type":"ListItem","position":2,"name":"Developer API — compare models and cost","item":"https://jxzne.com/en/developers.html"}]},{"@type":"FAQPage","@id":"https://jxzne.com/en/developers.html#faq","url":"https://jxzne.com/en/developers.html","inLanguage":"en","mainEntity":[{"@type":"Question","name":"Do I need a JXZNE account?","acceptedAnswer":{"@type":"Answer","text":"No. JXZNE is a free guide. When you want an API, you register at Ofox. The account, the balance and the key are on their side."}},{"@type":"Question","name":"Does a ChatGPT or Claude subscription count as API credit?","acceptedAnswer":{"@type":"Answer","text":"Usually no. Chat subscriptions and API usage are billed separately, and a third-party balance is a third account. Check the plan you are actually buying."}},{"@type":"Question","name":"Can I test the config without adding credit?","acceptedAnswer":{"@type":"Answer","text":"You can read the steps. A real model call usually needs a balance. Promotions and free credit follow Ofox’s current page. We do not promise a call with a zero balance."}},{"@type":"Question","name":"Can I point Cursor straight at a third-party API?","acceptedAnswer":{"@type":"Answer","text":"Not every Cursor feature accepts a custom API. Ofox says direct Cursor integration is unsuitable. A configured CLI inside Cursor’s terminal is the path they describe. It still depends on the client version."}},{"@type":"Question","name":"Will a specific card or network work?","acceptedAnswer":{"@type":"Answer","text":"Payment methods, countries and access limits change. Use the provider’s checkout and your local rules. This site cannot promise that a given card or network succeeds."}},{"@type":"Question","name":"Why doesn’t this site ask for an API key?","acceptedAnswer":{"@type":"Answer","text":"A key is a credential. It belongs at the provider, on your machine, or in a backend you trust. Do not paste a live key into JXZNE or into any form you do not trust."}}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://jxzne.com/en/developers.html#webpage","url":"https://jxzne.com/en/developers.html","name":"Developer API — compare models and cost | JXZNE AI","description":"Compare official AI API prices with Ofox for GPT, Claude and Gemini. Setup notes for Codex, Claude Code and Cursor, with unverified items labeled as unverified.","inLanguage":"en","publisher":{"@type":"Organization","name":"JXZNE AI","url":"https://jxzne.com/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://jxzne.com/en/"},{"@type":"ListItem","position":2,"name":"Developer API — compare models and cost","item":"https://jxzne.com/en/developers.html"}]},{"@type":"FAQPage","@id":"https://jxzne.com/en/developers.html#faq","url":"https://jxzne.com/en/developers.html","inLanguage":"en","mainEntity":[{"@type":"Question","name":"Do I need a JXZNE account?","acceptedAnswer":{"@type":"Answer","text":"No. JXZNE is a free guide. When you want an API, you register at Ofox. The account, the balance and the key are on their side."}},{"@type":"Question","name":"Does a ChatGPT or Claude subscription count as API credit?","acceptedAnswer":{"@type":"Answer","text":"Usually no. Chat subscriptions and API usage are billed separately, and a third-party balance is a third account. Check the plan you are actually buying."}},{"@type":"Question","name":"Can I test the config without adding credit?","acceptedAnswer":{"@type":"Answer","text":"You can read the steps. A real model call usually needs a balance. Promotions and free credit follow Ofox’s current page. We do not promise a call with a zero balance."}},{"@type":"Question","name":"Can I point Cursor straight at a third-party API?","acceptedAnswer":{"@type":"Answer","text":"Not every Cursor feature accepts a custom API. Ofox says direct Cursor integration is unsuitable. A configured CLI inside Cursor’s terminal is the path they describe. It still depends on the client version."}},{"@type":"Question","name":"Will a specific card or network work?","acceptedAnswer":{"@type":"Answer","text":"Payment methods, countries and access limits change. Check the provider’s checkout and your local rules."}},{"@type":"Question","name":"Why doesn’t this site ask for an API key?","acceptedAnswer":{"@type":"Answer","text":"A key is a credential. It belongs at the provider, on your machine, or in a backend you trust. Do not paste a live key into JXZNE or into any form you do not trust."}}]}]}</script>
 </head>
 <body>
 <header class="nav">
-  <a class="brand" href="./"><span class="brand-mark">J</span>JXZNE AI</a>
+  <a class="brand" href="./"><span class="brand-mark" aria-hidden="true">J</span>JXZNE AI</a>
   <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="site-nav"><span class="nav-toggle-bars" aria-hidden="true"></span><span class="nav-toggle-label">Menu</span></button><nav id="site-nav" class="nav-links">
     <a href="./">Home</a>
     <a href="guides.html">Setup guides</a>
@@ -35,7 +35,7 @@
     <a href="enterprise.html">Enterprise</a>
   </nav>
   <nav class="lang-switch" aria-label="Language">
-    <a href="../developers.html?lang=zh" hreflang="zh-CN" lang="zh-CN">中文</a>
+    <a href="../developers.html" hreflang="zh-CN" lang="zh-CN">中文</a>
     <a href="developers.html" hreflang="en" lang="en" aria-current="page">EN</a>
   </nav>
   <a class="btn btn-ghost" href="https://ofox.ai/x/itoken" target="_blank" rel="sponsored noopener" data-cta="secondary" data-outbound="affiliate">Ofox catalog</a>
@@ -59,7 +59,7 @@
     <span class="kicker">OPENAI-COMPATIBLE</span>
     <h2>Copy a generic OpenAI-compatible config</h2>
     <p>The base URL <code>https://api.ofox.ai/v1</code> is the one already used on this site and in Ofox’s <a href="https://ofox.ai/docs/api/openai/chat-completions" target="_blank" rel="noopener noreferrer">Chat Completions doc</a>. Below are environment variables, then Python, Node, and curl samples that pass that base URL in the request. <code>YOUR_API_KEY</code> is a placeholder. These samples do not configure Cursor, Claude Code, or Codex.</p>
-    <aside class="api-status" data-api-status><h3>API status</h3><p data-api-status-state>not yet verified</p><p data-api-status-extra hidden></p></aside>
+    
     <div class="snippet"><div>Environment<button class="copy-code" type="button" data-copy="env-snippet">Copy</button></div><pre id="env-snippet"><code>OPENAI_BASE_URL=https://api.ofox.ai/v1
 OPENAI_API_KEY=YOUR_API_KEY</code></pre></div>
     <div class="snippet"><div>Python<button class="copy-code" type="button" data-copy="py-snippet">Copy</button></div><pre id="py-snippet"><code>from openai import OpenAI
@@ -102,7 +102,7 @@ console.log(response.choices[0].message.content);</code></pre></div>
       <p class="calc-note">Rates in each row come from the same file, in USD per million tokens. They are not an invoice and not an official lab price. Copy copies the model id only.</p>
     </div>
   </section>
-<section class="section"><span class="kicker">FIRST REAL API CALL</span><h2>Validate the workflow before funding it</h2><p>Check the exact model, price and protocol before a small paid test. Never submit API keys to JXZNE.</p><div class="hero-actions"><a class="btn btn-primary" href="start-api.html" data-cta="en_first_call_guide">Start your first API call →</a><a class="btn btn-secondary" href="validation.html">Check test evidence →</a></div></section>
+<section class="section"><span class="kicker">FIRST REAL API CALL</span><h2>Validate the workflow before funding it</h2><p>Check the exact model, price and protocol before a small paid test. Never submit API keys to JXZNE.</p><div class="hero-actions"><a class="btn btn-primary" href="start-api.html" data-cta="en_first_call_guide">Start your first API call →</a></div></section>
 
   <section class="section multi-value" id="why-aggregate">
     <span class="kicker">WHY A MODEL AGGREGATOR?</span>
@@ -110,7 +110,7 @@ console.log(response.choices[0].message.content);</code></pre></div>
     <div class="value-cards">
       <article><h3>One account, several labs</h3><p>GPT, Claude, Gemini and others can share a balance and a key, so you open fewer accounts. What is actually on sale is Ofox’s live catalog, not this page.</p></article>
       <article><h3>List price is Ofox’s claim</h3><p>Ofox says mainstream models are billed at the provider’s published list price and that the platform fee is 0%. That is their statement, not our guarantee. A direct enterprise discount from the lab can still be better. <a href="https://ofox.ai/enterprise" target="_blank" rel="noopener noreferrer">Ofox enterprise page</a> · <a href="https://ofox.ai/docs/changelog" target="_blank" rel="noopener noreferrer">changelog</a>, reviewed 2026-10-29.</p></article>
-      <article><h3>Fewer places to configure</h3><p>One provider can save setup time if you already use several SDKs and CLIs. Compatibility still has to be tested. Codex CLI and Claude Code are not verified on this site.</p></article>
+      <article><h3>Fewer places to configure</h3><p>One provider can save setup time if you already use several SDKs and CLIs. Test your own client setup before you move real work.</p></article>
     </div>
     <div class="value-advice"><strong>How to choose</strong><p>One model for the long haul, and you want the lab’s own support: compare the official API first. You switch among GPT, Claude and Gemini often: compare Ofox on convenience and the rate you can actually see.</p></div>
   </section>
@@ -148,9 +148,9 @@ console.log(response.choices[0].message.content);</code></pre></div>
   <section class="section">
     <span class="kicker">CHOOSE YOUR TOOL</span>
     <h2>AI coding workflows</h2>
-    <p class="calc-note">Ofox’s wording for Desktop and CC Switch, plus the manual fields that stay unverified, is on the <a href="cursor-codex-third-party-api.html#ofox-desktop">Cursor / Codex page</a>. Team limits, logs, and routing are on the <a href="enterprise.html#team-controls">enterprise page</a>.</p>
+    <p class="calc-note">Ofox’s wording for Desktop and CC Switch, plus the manual config fields, is on the <a href="cursor-codex-third-party-api.html#ofox-desktop">Cursor / Codex page</a>. Team limits, logs, and routing are on the <a href="enterprise.html#team-controls">enterprise page</a>.</p>
     <div class="coding-grid">
-      <article class="coding-card"><div class="coding-title"><span class="coding-logo logo-codex">⌘</span><h3>Codex</h3></div><p>Responses API, provider config, and what is still unverified. Ofox publishes an integration guide. A successful paid call from this site is not on record.</p><div class="coding-actions"><a class="btn btn-secondary" href="guides.html#codex">Codex guide →</a></div></article>
+      <article class="coding-card"><div class="coding-title"><span class="coding-logo logo-codex">⌘</span><h3>Codex</h3></div><p>Responses API and provider config. Ofox publishes a Codex integration guide.</p><div class="coding-actions"><a class="btn btn-secondary" href="guides.html#codex">Codex guide →</a></div></article>
       <article class="coding-card"><div class="coding-title"><span class="coding-logo logo-claude">✳</span><h3>Claude Code</h3></div><p>Anthropic message format, gateway variables, and common errors. Confirm tool calls before you rely on it.</p><div class="coding-actions"><a class="btn btn-secondary" href="guides.html#claude-code">Claude Code guide →</a></div></article>
       <article class="coding-card"><div class="coding-title"><span class="coding-logo logo-cursor">◈</span><h3>Cursor</h3></div><p>Ofox marks direct Cursor integration as unsuitable. Keep the editor, and run Codex CLI or Claude Code in its terminal if you configure those separately.</p><div class="coding-actions"><a class="btn btn-secondary" href="guides.html#cursor">Limits and the workaround →</a></div></article>
     </div>
@@ -178,7 +178,7 @@ console.log(response.choices[0].message.content);</code></pre></div>
       <article><h3>Ofox</h3><p>One balance can be more convenient. Check the model rate, any fee they actually charge, protocol support and data terms. A lower price is not guaranteed.</p></article>
       <article><h3>OpenRouter-style aggregators</h3><p>Another multi-model route. Compare credit fees, BYOK and tool support, not only the model sticker price. OpenRouter’s own page listed a platform fee when we read it on 2026-10-29.</p></article>
     </div>
-    <p><a href="compare-aggregators.html" class="btn btn-primary">Open the comparison →</a> <a href="openrouter-alternative.html">Ofox vs OpenRouter, as of 2026-11-23</a> <a href="validation.html" class="btn btn-secondary">What is still unverified →</a></p>
+    <p><a href="compare-aggregators.html" class="btn btn-primary">Open the comparison →</a> <a href="openrouter-alternative.html">Ofox vs OpenRouter, as of 2026-11-23</a></p>
   </section>
 
   <section class="section">
@@ -215,17 +215,7 @@ console.log(response.choices[0].message.content);</code></pre></div>
     </div>
   </section>
 
-  <section class="section verification-section" id="verification">
-    <span class="kicker">VERIFY BEFORE MIGRATING</span>
-    <h2>Confirm it works before a large top-up</h2>
-    <p class="dev-price-lead">These badges follow <code>ofox-smoke-status.json</code>. They stay unverified unless <code>tests/ofox_smoke.py</code> exits 0 on GitHub Actions with a real key. This environment has not recorded that pass. Codex CLI and Claude Code are outside that script even if the API smoke later passes.</p>
-    <div class="verification-grid">
-      <article data-smoke="codex_cli" data-api="openai_responses"><h3>Codex · Responses API</h3><span class="verify-pending" data-badge>Unverified</span><p data-detail>No successful paid end-to-end call is on record. An earlier automated run stopped on a secret-format error. Codex CLI itself is not launched by tests/ofox_smoke.py.</p><a href="guides.html#codex" class="text-link">Setup and limits →</a></article>
-      <article data-smoke="claude_code" data-api="anthropic_messages"><h3>Claude Code · Messages API</h3><span class="verify-pending" data-badge>Unverified</span><p data-detail>No successful paid end-to-end call is on record. Streaming and tool calls still need a real client test. Claude Code is not launched by tests/ofox_smoke.py.</p><a href="guides.html#claude-code" class="text-link">Setup and limits →</a></article>
-      <article data-smoke="cursor_direct"><h3>Cursor · third-party API</h3><span class="verify-warning" data-badge>Compatibility limit</span><p data-detail>Ofox’s compatibility note, accessed 2026-11-26, says direct Cursor use is not suitable. Read the terminal CLI path.</p><a href="guides.html#cursor" class="text-link">What you can do →</a></article>
-    </div>
-    <p class="calc-note">Page copy reviewed 2026-10-29. This is the evidence we have, not a verdict that Ofox is down. We have not run a long reliability test, and we do not publish invented success rates or latency.</p>
-  </section>
+  <section class="section" id="verification"><span class="kicker">TEST LOG</span><h2>Integration test log</h2><p>The endpoint, model and time of each test run are on the <a href="validation.html">test log page</a>.</p></section>
 
   <section class="section trial-section" id="trial">
     <span class="kicker">LOW-RISK TRIAL</span>
@@ -268,7 +258,7 @@ console.log(response.choices[0].message.content);</code></pre></div>
         <p class="calc-note">Excludes cache, batch, long context, extra tool calls, tax, top-up fees, FX and support tier. You still have to confirm the model exists on Ofox and that your client can call it.</p>
       </div>
     </div>
-    <aside class="guide-warning" id="ofox-claim"><strong>Ofox’s public claim, not our guarantee.</strong> Ofox’s enterprise page and changelog say billing follows the model provider’s list price and that the platform fee is 0%. Volume credits described in the changelog (up to 7% at the top published tier) are also their rule, not a rate we measured. Reviewed 2026-10-29. <a href="https://ofox.ai/enterprise" target="_blank" rel="noopener noreferrer">Enterprise page</a> · <a href="https://ofox.ai/docs/changelog" target="_blank" rel="noopener noreferrer">Changelog</a> · <a href="https://ofox.ai/docs/develop/observability/pricing" target="_blank" rel="noopener noreferrer">Pricing docs</a></aside>
+    <aside class="guide-warning" id="ofox-claim"><strong>Ofox’s public claim, not our guarantee.</strong> Ofox’s enterprise page and changelog say billing follows the model provider’s list price and that the platform fee is 0%. Reviewed 2026-10-29. <a href="https://ofox.ai/enterprise" target="_blank" rel="noopener noreferrer">Enterprise page</a> · <a href="https://ofox.ai/docs/changelog" target="_blank" rel="noopener noreferrer">Changelog</a> · <a href="https://ofox.ai/docs/develop/observability/pricing" target="_blank" rel="noopener noreferrer">Pricing docs</a></aside>
     <div class="live-price-head">
       <div><strong>Ofox public catalog</strong><p id="live-price-status" role="status">Ofox public prices are not loaded yet.</p></div>
       <button type="button" id="load-ofox-prices" class="btn btn-secondary">Reload the public catalog →</button>
@@ -291,7 +281,7 @@ console.log(response.choices[0].message.content);</code></pre></div>
     <details><summary>Does a ChatGPT or Claude subscription count as API credit?</summary><p>Usually no. Chat subscriptions and API usage are billed separately, and a third-party balance is a third account. Check the plan you are actually buying.</p></details>
     <details><summary>Can I test the config without adding credit?</summary><p>You can read the steps. A real model call usually needs a balance. Promotions and free credit follow Ofox’s current page. We do not promise a call with a zero balance.</p></details>
     <details><summary>Can I point Cursor straight at a third-party API?</summary><p>Not every Cursor feature accepts a custom API. Ofox says direct Cursor integration is unsuitable. A configured CLI inside Cursor’s terminal is the path they describe. It still depends on the client version.</p></details>
-    <details><summary>Will a specific card or network work?</summary><p>Payment methods, countries and access limits change. Use the provider’s checkout and your local rules. This site cannot promise that a given card or network succeeds.</p></details>
+    <details><summary>Will a specific card or network work?</summary><p>Payment methods, countries and access limits change. Check the provider’s checkout and your local rules.</p></details>
     <details><summary>Why doesn’t this site ask for an API key?</summary><p>A key is a credential. It belongs at the provider, on your machine, or in a backend you trust. Do not paste a live key into JXZNE or into any form you do not trust.</p></details>
   </section>
 
@@ -303,12 +293,13 @@ console.log(response.choices[0].message.content);</code></pre></div>
     <a class="btn btn-secondary" href="enterprise.html">Enterprise page (中文) →</a>
   </section>
 </main>
-<footer><div class="brand"><span class="brand-mark">J</span>JXZNE AI</div><p>© 2026 JXZNE AI · Independent AI API guide</p><a href="./">Home</a> · <a class="sister-footer" href="https://tokenhubs.dev/?utm_source=jxzne&utm_medium=referral&utm_campaign=footer" target="_blank" rel="noopener">tokenhubs.dev calculator</a></footer>
+<footer><div class="brand"><span class="brand-mark" aria-hidden="true">J</span>JXZNE AI</div><p>© 2026 JXZNE AI · Independent AI API guide</p><a href="./">Home</a> · <a class="sister-footer" href="https://tokenhubs.dev/?utm_source=jxzne&utm_medium=referral&utm_campaign=footer" target="_blank" rel="noopener">tokenhubs.dev calculator</a></footer>
 <script>try{localStorage.setItem('jxzne-locale','en')}catch(e){}</script>
 <script src="../developers.js" defer></script>
 <script src="../assets/model-id-list.js" defer></script>
 <script src="../assets/api-status.js" defer></script>
 <script src="../assets/analytics-config.js"></script>
 <script src="../assets/analytics.js"></script>
+<script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "e1712271cf354cdf8a34609847f5a26b"}'></script>
 </body>
 </html>
