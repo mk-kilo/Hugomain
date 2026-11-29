@@ -101,10 +101,11 @@ localeSelect.addEventListener('change', () => {
   }
   applyLocale(value);
 });
-const initialLocale = localeParams.get('lang') === 'zh' ? 'zh-CN' : getPreferredLocale();
-if (initialLocale === 'en') {
-  try { localStorage.setItem('jxzne-locale', 'en'); } catch (_) {}
-  location.replace('en/');
-} else {
-  applyLocale(initialLocale);
+const preferredLocale = localeParams.get('lang') === 'zh' ? 'zh-CN' : getPreferredLocale();
+// No automatic redirect to /en/. English readers get a visible link instead,
+// so crawlers and visitors always see the Chinese page at /.
+const initialLocale = preferredLocale === 'en' ? 'zh-CN' : preferredLocale;
+if (preferredLocale === 'en') {
+  document.querySelectorAll('.en-version-banner').forEach((banner) => banner.classList.add('is-suggested'));
 }
+applyLocale(initialLocale);

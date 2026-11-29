@@ -24,7 +24,7 @@
 </head>
 <body>
 <header class="nav">
-  <a class="brand" href="./"><span class="brand-mark">J</span>JXZNE AI</a>
+  <a class="brand" href="./"><span class="brand-mark" aria-hidden="true">J</span>JXZNE AI</a>
   <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="site-nav"><span class="nav-toggle-bars" aria-hidden="true"></span><span class="nav-toggle-label">Menu</span></button><nav id="site-nav" class="nav-links">
     <a href="./">Home</a>
     <a href="developers.html">Developer API</a>
@@ -34,7 +34,7 @@
     <a href="enterprise.html">Enterprise</a>
   </nav>
   <nav class="lang-switch" aria-label="Language">
-    <a href="../compare-aggregators.html?lang=zh" hreflang="zh-CN" lang="zh-CN">中文</a>
+    <a href="../compare-aggregators.html" hreflang="zh-CN" lang="zh-CN">中文</a>
     <a href="compare-aggregators.html" hreflang="en" lang="en" aria-current="page">EN</a>
   </nav>
   <a class="btn btn-ghost" href="https://ofox.ai/x/itoken" target="_blank" rel="sponsored noopener" data-cta="secondary" data-outbound="affiliate">Ofox catalog</a>
@@ -143,7 +143,7 @@
     </div>
   </section>
 </main>
-<footer><div class="brand"><span class="brand-mark">J</span>JXZNE AI</div><p>© 2026 JXZNE AI · Independent comparison, not an official quote from any of the three</p><a href="./">Home</a> · <a class="sister-footer" href="https://tokenhubs.dev/?utm_source=jxzne&utm_medium=referral&utm_campaign=footer" target="_blank" rel="noopener">tokenhubs.dev calculator</a></footer>
+<footer><div class="brand"><span class="brand-mark" aria-hidden="true">J</span>JXZNE AI</div><p>© 2026 JXZNE AI · Independent comparison, not an official quote from any of the three</p><a href="./">Home</a> · <a class="sister-footer" href="https://tokenhubs.dev/?utm_source=jxzne&utm_medium=referral&utm_campaign=footer" target="_blank" rel="noopener">tokenhubs.dev calculator</a></footer>
 <script>
 try{localStorage.setItem('jxzne-locale','en')}catch(e){}
 fetch('../ofox-public-prices.json',{cache:'no-store'}).then(function(r){return r.ok?r.json():null}).then(function(data){
@@ -155,5 +155,6 @@ fetch('../ofox-public-prices.json',{cache:'no-store'}).then(function(r){return r
 </script>
 <script src="../assets/analytics-config.js"></script>
 <script src="../assets/analytics.js"></script>
+<script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "e1712271cf354cdf8a34609847f5a26b"}'></script>
 </body>
 </html>

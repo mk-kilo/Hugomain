@@ -118,3 +118,8 @@ a.nav-crosslink:hover{color:#fff}
 a.row-estimate{margin-left:8px;color:#9dd9ff;font-size:12px;font-weight:650;white-space:nowrap;text-decoration:underline;text-underline-offset:2px}
 footer a.sister-footer{color:#9ecfff}
 .model-id-row a.row-estimate{flex:0 0 auto;margin-left:0}
+
+/* Visible English link on the Chinese home page (replaces the old auto-redirect). */
+.en-version-banner{margin:0;padding:8px 20px;text-align:center;font-size:14px;background:#111827;border-bottom:1px solid #2a3550;color:#d7e5ff}
+.en-version-banner a{color:inherit;font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.en-version-banner.is-suggested{background:#26305a}
