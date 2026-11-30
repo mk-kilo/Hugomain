@@ -26,6 +26,13 @@ fetch('ofox-smoke-status.json',{cache:'no-store'}).then(function(r){return r.ok?
     if(!check||!cell)return;
     if(recordedSuccess(check)){
       cell.textContent='已记录一次通过'+(check.passedAt?'（'+check.passedAt+'）':'');
+      if(row.dataset.check==='chat_completions'||row.dataset.check==='openai_responses'||row.dataset.check==='anthropic_messages'){
+        var passedMark=document.createElement('span');
+        passedMark.className='check-passed';
+        passedMark.textContent='passed';
+        cell.appendChild(document.createTextNode(' '));
+        cell.appendChild(passedMark);
+      }
       if(evidence){
         var bits=[];
         if(check.model)bits.push('model='+check.model);
