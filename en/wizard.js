@@ -34,6 +34,7 @@ function render() {
  $('wizard-status').textContent=title;
  $('wizard-description').textContent=detail+(third?' JXZNE has not completed a real Ofox compatibility test. Do not top up on the basis of this helper alone.':'');
  $('wizard-code').textContent=code;
+ if (window.jxzneHighlightElement) window.jxzneHighlightElement($('wizard-code'));
  $('wizard-docs').href=docs[t];
 }
 [tool,os,provider].forEach(x=>x.addEventListener('change',render));

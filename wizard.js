@@ -30,6 +30,7 @@ function render() {
  $('wizard-status').textContent=title;
  $('wizard-description').textContent=detail+(third?' 当前未经过 JXZNE AI 的真实 Ofox 兼容性测试；请勿据此直接充值。':'');
  $('wizard-code').textContent=code;
+ if (window.jxzneHighlightElement) window.jxzneHighlightElement($('wizard-code'));
  $('wizard-docs').href=docs[t];
 }
 [tool,os,provider].forEach(x=>x.addEventListener('change',render));
