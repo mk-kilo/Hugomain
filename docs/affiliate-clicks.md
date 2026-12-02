@@ -1,6 +1,6 @@
 # 联盟点击事件
 
-`assets/analytics.js` 在有人点击 `https://ofox.ai/x/itoken`（可带查询参数或末尾斜杠）时发送事件 `affiliate_click`。其它 `ofox.ai` 链接，例如文档页，不记为联盟点击。
+`assets/analytics.js` 在有人点击 `https://ofox.ai/x/jtoken`（可带查询参数或末尾斜杠）时发送事件 `affiliate_click`。其它 `ofox.ai` 链接，例如文档页，不记为联盟点击。
 
 配置在 `assets/analytics-config.js`：
 
@@ -23,7 +23,7 @@
 
 ## 在 GA4 里看
 
-当前 `ga4MeasurementId` 是 `G-Z959EMH17R`，`plausibleDomain` 仍为空。加载器会插入 `https://www.googletagmanager.com/gtag/js?id=G-Z959EMH17R`。点击 `https://ofox.ai/x/itoken` 时，处理函数立刻调用 `gtag('event', 'affiliate_click', { page_path, cta_position, cta_id, ... })`。它不调用 `preventDefault`，也不等待统计请求返回，跳转不会被 GA4 拖住。
+当前 `ga4MeasurementId` 是 `G-Z959EMH17R`，`plausibleDomain` 仍为空。加载器会插入 `https://www.googletagmanager.com/gtag/js?id=G-Z959EMH17R`。点击 `https://ofox.ai/x/jtoken` 时，处理函数立刻调用 `gtag('event', 'affiliate_click', { page_path, cta_position, cta_id, ... })`。它不调用 `preventDefault`，也不等待统计请求返回，跳转不会被 GA4 拖住。
 
 `affiliate_click` 出现在这两个地方：
 

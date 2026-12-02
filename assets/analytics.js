@@ -1,6 +1,6 @@
 /* Loads GA4 and/or Plausible only when assets/analytics-config.js has a value.
    Empty IDs load no vendor script and send no events.
-   Affiliate clicks on https://ofox.ai/x/itoken emit affiliate_click with
+   Affiliate clicks on https://ofox.ai/x/jtoken emit affiliate_click with
    page_path and cta_position. The handler never calls preventDefault.
    See docs/affiliate-clicks.md. */
 (function () {
@@ -59,7 +59,7 @@
       var host = url.hostname.toLowerCase().replace(/^www\./, "");
       if (host !== "ofox.ai") return false;
       var path = url.pathname.replace(/\/+$/, "") || "/";
-      return path === "/x/itoken";
+      return path === "/x/jtoken" || path === "/x/itoken";
     } catch (e) {
       return false;
     }

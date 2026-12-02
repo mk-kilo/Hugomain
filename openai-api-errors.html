@@ -75,7 +75,7 @@
     <p>协议也不要混。本仓库记录的 Ofox 文档说明是：<code>openai/gpt-5.4-pro</code> 和 Codex 系列只走 Responses API。对它们发 Chat Completions，可能就是 404。以 Ofox 当期文档为准：<a href="https://ofox.ai/docs/api/openai/chat-completions" target="_blank" rel="noopener noreferrer">Chat Completions</a>。调用示例在 <a href="openai-compatible-api.html">Python / Node / curl</a>。</p>
   </section>
 
-  <aside class="context-cta"><h2>一个 OpenAI 兼容根地址</h2><p>Ofox 的 <a href="https://ofox.ai/docs/api/openai/chat-completions" target="_blank" rel="noopener noreferrer">Chat Completions 文档</a>把根地址写成 <code>https://api.ofox.ai/v1</code>。<a href="https://ofox.ai/docs/develop/observability/pricing" target="_blank" rel="noopener noreferrer">计费说明</a>写的是按量付费：按实际用量结算，没有月费套餐。本站 <a href="ofox-public-prices.json">ofox-public-prices.json</a>（刷新于 2026-11-22）里的模型 id 带有不止一个提供商前缀。这里没有记录到一次已通过的付费调用。</p><p><a class="btn btn-primary" href="https://ofox.ai/x/itoken" target="_blank" rel="sponsored noopener" data-cta="zh-errors-mid" data-cta-position="mid-article" data-outbound="affiliate">获取 Ofox API Key</a> <span class="affiliate-disclosure">本站是 Ofox 联盟推广站，通过链接注册可能获得佣金</span></p></aside><section class="pricing-hub-section" id="429">
+  <aside class="context-cta"><h2>一个 OpenAI 兼容根地址</h2><p>Ofox 的 <a href="https://ofox.ai/docs/api/openai/chat-completions" target="_blank" rel="noopener noreferrer">Chat Completions 文档</a>把根地址写成 <code>https://api.ofox.ai/v1</code>。<a href="https://ofox.ai/docs/develop/observability/pricing" target="_blank" rel="noopener noreferrer">计费说明</a>写的是按量付费：按实际用量结算，没有月费套餐。本站 <a href="ofox-public-prices.json">ofox-public-prices.json</a>（刷新于 2026-11-22）里的模型 id 带有不止一个提供商前缀。这里没有记录到一次已通过的付费调用。</p><p><a class="btn btn-primary" href="https://ofox.ai/x/jtoken" target="_blank" rel="sponsored noopener" data-cta="zh-errors-mid" data-cta-position="mid-article" data-outbound="affiliate">获取 Ofox API Key</a> <span class="affiliate-disclosure">本站是 Ofox 联盟推广站，通过链接注册可能获得佣金</span></p></aside><section class="pricing-hub-section" id="429">
     <h2>429</h2>
     <p>429 表示服务端要求你降低请求频率，或者当前容量不够。它不是一张价目，也不能从这里读出“贵了多少”。</p>
     <ol class="step-list">
@@ -131,7 +131,7 @@ response = client.chat.completions.create(
     <p class="calc-note">工具侧的短说明仍在 <a href="guides.html#troubleshoot">配置教程</a>。编程工具和这里的 HTTP 调用不是同一条路径。模型 id：<a href="list-openai-models.html">列表接口</a>。请求形状：<a href="openai-compatible-api.html">Python / Node / curl</a>。</p>
     <h2>密钥本身要先能签发</h2>
     <p>401 有时只是因为还没有这把密钥。账号在 Ofox 创建。</p>
-    <p><a class="btn btn-primary" href="https://ofox.ai/x/itoken" target="_blank" rel="sponsored noopener" data-cta="primary" data-cta-position="after-answer" data-outbound="affiliate">获取 Ofox API Key</a><span class="affiliate-disclosure">本站是 Ofox 联盟推广站，通过链接注册可能获得佣金</span></p>
+    <p><a class="btn btn-primary" href="https://ofox.ai/x/jtoken" target="_blank" rel="sponsored noopener" data-cta="primary" data-cta-position="after-answer" data-outbound="affiliate">获取 Ofox API Key</a><span class="affiliate-disclosure">本站是 Ofox 联盟推广站，通过链接注册可能获得佣金</span></p>
     <p class="affiliate-note">赞助披露：这是 Ofox 联盟／推荐链接。符合条件的注册或消费可能为 JXZNE 带来佣金。本页不把某一次报错写成已复现的 Ofox 缺陷。</p>
   </section>
 </main>
