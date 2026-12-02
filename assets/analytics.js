@@ -1,8 +1,10 @@
 /* Loads GA4 and/or Plausible only when assets/analytics-config.js has a value.
    Empty IDs load no vendor script and send no events.
-   Affiliate clicks on https://ofox.ai/x/jtoken emit affiliate_click with
-   page_path and cta_position. The handler never calls preventDefault.
-   See docs/affiliate-clicks.md. */
+   Affiliate clicks on https://ofox.ai/x/jtoken, https://ofox.ai/x/itoken,
+   or https://www.aliyun.com/minisite/goods?userCode=byrf6dlk emit
+   affiliate_click with page_path and cta_position. Other ofox.ai and
+   aliyun.com links are not affiliate clicks. The handler never calls
+   preventDefault. See docs/affiliate-clicks.md. */
 (function () {
   var cfg = window.JXZNE_ANALYTICS || {};
   var ga = String(cfg.ga4MeasurementId || "").trim();
@@ -56,9 +58,10 @@
     try {
       var url = new URL(href, window.location.href);
       if (url.protocol !== "https:" && url.protocol !== "http:") return false;
-      var host = url.hostname.toLowerCase().replace(/^www\./, "");
-      if (host !== "ofox.ai") return false;
+      var host = url.hostname.toLowerCase();
       var path = url.pathname.replace(/\/+$/, "") || "/";
+      if (host === "www.aliyun.com" && path === "/minisite/goods" && url.searchParams.get("userCode") === "byrf6dlk") return true;
+      if (host.replace(/^www\./, "") !== "ofox.ai") return false;
       return path === "/x/jtoken" || path === "/x/itoken";
     } catch (e) {
       return false;
@@ -200,8 +203,8 @@
           page_path: pagePath().slice(0, 200)
         });
       }
-      if (!/ofox\.ai/i.test(href)) return;
       var referral = isAffiliateHref(href);
+      if (!referral && !/ofox\.ai/i.test(href)) return;
       var position = link.getAttribute("data-cta-position") || "";
       if (referral && analyticsOn) position = annotateAffiliate(link);
       track("affiliate_click", {
