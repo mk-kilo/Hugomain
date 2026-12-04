@@ -1,7 +1,7 @@
 {
   "source": "https://api.ofox.ai/v1/models",
-  "fetchedAt": "2026-12-03T05:35:07+00:00",
-  "catalogCount": 135,
+  "fetchedAt": "2026-12-04T06:20:08+00:00",
+  "catalogCount": 139,
   "note": "Public unauthenticated catalog prices observed at fetchedAt. USD per million tokens. Not a transaction quote, invoice, confirmation of model compatibility, or guarantee that checkout matches.",
   "requested": [
     "openai/gpt-5.4",
@@ -397,6 +397,46 @@
       "endpoints": []
     },
     {
+      "id": "ofox/deepseek-v4-pro",
+      "promptPerToken": 1.32e-06,
+      "completionPerToken": 3.96e-06,
+      "promptPerMillion": 1.32,
+      "completionPerMillion": 3.96,
+      "endpoints": []
+    },
+    {
+      "id": "ofox/deepseek-v4.1-flash",
+      "promptPerToken": 3e-07,
+      "completionPerToken": 1.2e-06,
+      "promptPerMillion": 0.3,
+      "completionPerMillion": 1.2,
+      "endpoints": []
+    },
+    {
+      "id": "ofox/glm-5.3",
+      "promptPerToken": 1.4e-06,
+      "completionPerToken": 4.4e-06,
+      "promptPerMillion": 1.4,
+      "completionPerMillion": 4.4,
+      "endpoints": []
+    },
+    {
+      "id": "ofox/kimi-k3",
+      "promptPerToken": 3e-06,
+      "completionPerToken": 1.5e-05,
+      "promptPerMillion": 3.0,
+      "completionPerMillion": 15.0,
+      "endpoints": []
+    },
+    {
+      "id": "ofox/kimi-k3.1-pro",
+      "promptPerToken": 2e-06,
+      "completionPerToken": 1.1e-05,
+      "promptPerMillion": 2.0,
+      "completionPerMillion": 11.0,
+      "endpoints": []
+    },
+    {
       "id": "openai/gpt-4o",
       "promptPerToken": 2.5e-06,
       "completionPerToken": 1e-05,
@@ -754,14 +794,6 @@
       "completionPerToken": 0.0,
       "promptPerMillion": 0.042,
       "completionPerMillion": 0.0,
-      "endpoints": []
-    },
-    {
-      "id": "volcengine/doubao-seed-2.0-code",
-      "promptPerToken": 6.7e-07,
-      "completionPerToken": 3.36e-06,
-      "promptPerMillion": 0.67,
-      "completionPerMillion": 3.36,
       "endpoints": []
     },
     {
