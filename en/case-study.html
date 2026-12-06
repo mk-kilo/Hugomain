@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Ofox Chat Completions case record | JXZNE AI</title>
+  <title>Ofox API Smoke Test Results | Chat Completions, Responses & Messages | JXZNE</title>
   <meta name="description" content="On 2026-11-26 (UTC), one Chat Completions call to https://api.ofox.ai/v1/chat/completions with openai/gpt-5.4 returned HTTP 200, recorded by scripts/ofox-smoke.py.">
   <link rel="canonical" href="https://jxzne.com/en/case-study.html">
   <link rel="alternate" hreflang="zh-CN" href="https://jxzne.com/case-study.html">
@@ -37,19 +37,19 @@
 <main class="pricing-hub">
   <section class="pricing-hub-hero">
     <span class="kicker">OFOX CHAT COMPLETIONS</span>
-    <h1>One reproducible integration record</h1>
+    <h1>Three verified API protocol smoke calls</h1>
     <p id="smoke-banner" class="smoke-banner is-passed">On 2026-11-26 (UTC), one Chat Completions call to https://api.ofox.ai/v1/chat/completions with openai/gpt-5.4 returned HTTP 200, recorded by scripts/ofox-smoke.py.</p>
     <p>This page shows only the fields <code>scripts/ofox-smoke.py</code> writes to <a href="../ofox-smoke-status.json">ofox-smoke-status.json</a>: model, latency, status, and timestamp. It does not store the key or the model text. A call is shown as a pass only after it has been recorded as successful.</p>
   </section>
-  <section class="pricing-hub-section" id="smoke-result">
+  <section class="pricing-hub-section" id="protocol-results"><h2>November 26, 2026: Three API protocols returned HTTP 200</h2><p>The results below are from the <a href="../ofox-smoke-status.json">public, auditable status record</a>. Each protocol was called once and returned text. This does not prove sustained uptime, streaming, tool calls, or end-to-end Codex CLI / Claude Code compatibility.</p><div class="matrix-scroll"><table class="matrix-table"><thead><tr><th>Protocol</th><th>Model</th><th>HTTP</th><th>Latency</th></tr></thead><tbody><tr><td>Chat Completions</td><td>openai/gpt-5.4</td><td>200</td><td>1823 ms</td></tr><tr><td>OpenAI Responses</td><td>qwen/qwen-flash</td><td>200</td><td>1339 ms</td></tr><tr><td>Anthropic Messages</td><td>qwen/qwen-flash</td><td>200</td><td>1063 ms</td></tr></tbody></table></div><p><a href="validation.html" class="btn btn-secondary">Review compatibility evidence →</a> <a href="start-api.html" class="btn btn-primary">Start a small API evaluation →</a></p></section><section class="pricing-hub-section" id="smoke-result">
     <h2>Current record</h2>
     <dl class="smoke-facts">
-      <div><dt>overall</dt><dd id="smoke-overall">chat_completion_passed</dd></div>
+      <div><dt>overall</dt><dd id="smoke-overall">passed</dd></div>
       <div><dt>status</dt><dd id="smoke-status">passed</dd></div>
       <div><dt>model</dt><dd id="smoke-model">openai/gpt-5.4</dd></div>
-      <div><dt>latencyMs</dt><dd id="smoke-latency">3121</dd></div>
+      <div><dt>latencyMs</dt><dd id="smoke-latency">1823</dd></div>
       <div><dt>httpStatus</dt><dd id="smoke-http">200</dd></div>
-      <div><dt>timestamp</dt><dd id="smoke-timestamp">2026-11-26T03:56:25+00:00</dd></div>
+      <div><dt>timestamp</dt><dd id="smoke-timestamp">2026-11-26T05:02:48+00:00</dd></div>
     </dl>
     <p class="calc-note">On 2026-11-26 (UTC), one Chat Completions call to https://api.ofox.ai/v1/chat/completions with openai/gpt-5.4 returned HTTP 200, recorded by scripts/ofox-smoke.py. The fields above are that record. Responses, Anthropic Messages, Codex, Claude Code, and Cursor were not part of this call.</p>
   </section>
