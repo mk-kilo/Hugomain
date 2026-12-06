@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Ofox Chat Completions 接入实测 | JXZNE AI</title>
+  <title>Ofox 三种 API 协议实测成功记录 | Chat Completions / Responses / Messages | JXZNE</title>
   <meta name="description" content="2026-11-26（UTC），scripts/ofox-smoke.py 向 https://api.ofox.ai/v1/chat/completions 发送一次 Chat Completions 请求，模型 openai/gpt-5.4，返回 HTTP 200。">
   <link rel="canonical" href="https://jxzne.com/case-study.html">
   <link rel="alternate" hreflang="zh-CN" href="https://jxzne.com/case-study.html">
@@ -37,19 +37,19 @@
 <main class="pricing-hub">
   <section class="pricing-hub-hero">
     <span class="kicker">OFOX CHAT COMPLETIONS</span>
-    <h1>一次可复现的接入记录</h1>
+    <h1>三种 API 协议的真实调用记录</h1>
     <p id="smoke-banner" class="smoke-banner is-passed">2026-11-26（UTC），scripts/ofox-smoke.py 向 https://api.ofox.ai/v1/chat/completions 发送一次 Chat Completions 请求，模型 openai/gpt-5.4，返回 HTTP 200。</p>
     <p>本页只展示 <code>scripts/ofox-smoke.py</code> 写入 <a href="ofox-smoke-status.json">ofox-smoke-status.json</a> 的字段：模型、耗时、状态、时间。不写密钥，不写模型原文。只有在一次调用被记录为成功之后，页面才会把它显示为通过。</p>
   </section>
-  <section class="pricing-hub-section" id="smoke-result">
+  <section class="pricing-hub-section" id="protocol-results"><h2>2026 年 11 月 26 日：三种协议最小请求已通过</h2><p>以下结果来自 <a href="ofox-smoke-status.json">可核验的公开状态文件</a>。是各一次 HTTP 200 文本响应，不代表持续稳定性、流式输出、工具调用或 Codex / Claude Code 客户端验收。</p><div class="matrix-scroll"><table class="matrix-table"><thead><tr><th>协议</th><th>模型</th><th>HTTP</th><th>耗时</th></tr></thead><tbody><tr><td>Chat Completions</td><td>openai/gpt-5.4</td><td>200</td><td>1823 ms</td></tr><tr><td>OpenAI Responses</td><td>qwen/qwen-flash</td><td>200</td><td>1339 ms</td></tr><tr><td>Anthropic Messages</td><td>qwen/qwen-flash</td><td>200</td><td>1063 ms</td></tr></tbody></table></div><p><a href="validation.html" class="btn btn-secondary">查看全部验证与未验证状态 →</a> <a href="start-api.html" class="btn btn-primary">开始小额 API 测试 →</a></p></section><section class="pricing-hub-section" id="smoke-result">
     <h2>当前记录</h2>
     <dl class="smoke-facts">
-      <div><dt>overall</dt><dd id="smoke-overall">chat_completion_passed</dd></div>
+      <div><dt>overall</dt><dd id="smoke-overall">passed</dd></div>
       <div><dt>status</dt><dd id="smoke-status">passed</dd></div>
       <div><dt>model</dt><dd id="smoke-model">openai/gpt-5.4</dd></div>
-      <div><dt>latencyMs</dt><dd id="smoke-latency">3121</dd></div>
+      <div><dt>latencyMs</dt><dd id="smoke-latency">1823</dd></div>
       <div><dt>httpStatus</dt><dd id="smoke-http">200</dd></div>
-      <div><dt>timestamp</dt><dd id="smoke-timestamp">2026-11-26T03:56:25+00:00</dd></div>
+      <div><dt>timestamp</dt><dd id="smoke-timestamp">2026-11-26T05:02:48+00:00</dd></div>
     </dl>
     <p class="calc-note">2026-11-26（UTC），scripts/ofox-smoke.py 向 https://api.ofox.ai/v1/chat/completions 发送一次 Chat Completions 请求，模型 openai/gpt-5.4，返回 HTTP 200，并写入 ofox-smoke-status.json。上面的字段就是这次记录。Responses、Anthropic Messages、Codex、Claude Code 和 Cursor 不在这次调用里。</p>
   </section>
