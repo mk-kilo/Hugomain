@@ -82,7 +82,7 @@
     <div class="snippet"><div>Shell · example variables (not a working Ofox config)<button class="copy-code" type="button" data-copy="claude-snippet">Copy</button></div><pre id="claude-snippet"><code>export ANTHROPIC_BASE_URL="https://YOUR-COMPATIBLE-GATEWAY"
 export ANTHROPIC_AUTH_TOKEN="YOUR_API_KEY"</code></pre></div>
     <p>Do not put an API key in GitHub or on a public page. Auth headers and paths differ by gateway. Follow the provider and the official docs.</p>
-    <div class="guide-warning"><strong>Status: not verified.</strong> Do not put an OpenAI-only <code>/v1</code> base URL into <code>ANTHROPIC_BASE_URL</code>. Claude Code is not launched by <code>tests/ofox_smoke.py</code>, and that test has not recorded a pass here.</div>
+    <div class="guide-warning"><strong>Status: not verified.</strong> Do not put an OpenAI-only <code>/v1</code> base URL into <code>ANTHROPIC_BASE_URL</code>. The Anthropic Messages protocol returned HTTP 200 using Qwen Flash on 2026-11-26. <code>tests/ofox_smoke.py</code> does not launch Claude Code or validate its complete tool workflow.</div>
     <div class="guide-actions">
       <a class="btn btn-secondary" href="https://docs.anthropic.com/en/docs/claude-code/getting-started" target="_blank" rel="noopener noreferrer">Official getting started ↗</a>
       <a class="btn btn-secondary" href="case-study.html">Read the integration case</a>
@@ -113,7 +113,7 @@ export ANTHROPIC_AUTH_TOKEN="YOUR_API_KEY"</code></pre></div>
       <div class="wizard-fields">
         <label>Coding tool<select id="wizard-tool"><option value="codex">Codex</option><option value="claude">Claude Code</option><option value="cursor">Cursor</option></select></label>
         <label>Operating system<select id="wizard-os"><option value="mac">macOS</option><option value="windows">Windows</option><option value="linux">Linux</option></select></label>
-        <label>Endpoint<select id="wizard-provider"><option value="official">An officially supported model service</option><option value="ofox">Ofox third-party API (not verified)</option></select></label>
+        <label>Endpoint<select id="wizard-provider"><option value="official">An officially supported model service</option><option value="ofox">Ofox third-party API (protocol passed; clients unverified)</option></select></label>
       </div>
       <div class="wizard-result" aria-live="polite">
         <strong id="wizard-status">Preparing steps</strong>
