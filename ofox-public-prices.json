@@ -1,7 +1,7 @@
 {
   "source": "https://api.ofox.ai/v1/models",
-  "fetchedAt": "2026-12-07T17:31:39+00:00",
-  "catalogCount": 136,
+  "fetchedAt": "2026-12-08T17:09:43+00:00",
+  "catalogCount": 133,
   "note": "Public unauthenticated catalog prices observed at fetchedAt. USD per million tokens. Not a transaction quote, invoice, confirmation of model compatibility, or guarantee that checkout matches.",
   "requested": [
     "openai/gpt-5.4",
@@ -350,10 +350,10 @@
     },
     {
       "id": "minimax/minimax-m3",
-      "promptPerToken": 6e-07,
-      "completionPerToken": 2.4e-06,
-      "promptPerMillion": 0.6,
-      "completionPerMillion": 2.4,
+      "promptPerToken": 3e-07,
+      "completionPerToken": 1.2e-06,
+      "promptPerMillion": 0.3,
+      "completionPerMillion": 1.2,
       "endpoints": []
     },
     {
@@ -846,17 +846,17 @@
     },
     {
       "id": "z-ai/glm-4.7",
-      "promptPerToken": 4e-07,
+      "promptPerToken": 6e-07,
       "completionPerToken": 2.2e-06,
-      "promptPerMillion": 0.4,
+      "promptPerMillion": 0.6,
       "completionPerMillion": 2.2,
       "endpoints": []
     },
     {
       "id": "z-ai/glm-4.7-flashx",
-      "promptPerToken": 7.2e-08,
+      "promptPerToken": 7e-08,
       "completionPerToken": 4e-07,
-      "promptPerMillion": 0.072,
+      "promptPerMillion": 0.07,
       "completionPerMillion": 0.4,
       "endpoints": []
     },
