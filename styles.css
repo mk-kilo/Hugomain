@@ -149,3 +149,26 @@ pre code{color:#c9d4e3}
 
 /* Small mint marker for a recorded endpoint pass. Not used on client rows. */
 .check-passed{display:inline-block;margin-left:.45em;padding:0 .45em;border:1px solid rgba(147,247,193,.4);border-radius:999px;background:rgba(147,247,193,.1);color:#93f7c1;font-size:11px;font-weight:700;letter-spacing:.03em;line-height:1.65;vertical-align:1px}
+
+/* Homepage provider entries and the Bailian ambassador callout. */
+.provider-entries article{display:flex;flex-direction:column;gap:10px}
+.provider-entries article p{margin:0}
+.provider-entries .btn,.ambassador-callout .btn{height:auto;min-height:46px;padding-top:10px;padding-bottom:10px;text-align:center;white-space:normal;line-height:1.35}
+.provider-entries .btn{align-self:stretch;max-width:100%;margin-top:auto}
+.provider-entries .provider-more{align-self:flex-start;color:#9fd6ff;font-size:14px;font-weight:700}
+.provider-kind{display:inline-flex;align-self:flex-start;padding:4px 8px;border-radius:999px;font-size:12px;font-weight:800;letter-spacing:.02em}
+.provider-kind-partner{background:#2a2148;color:#e4dbff}
+.provider-kind-official{background:#143028;color:#b6f3d8}
+.provider-entry-ambassador{border-color:#8b7cff;box-shadow:0 0 0 1px rgba(139,124,255,.45)}
+.ambassador-callout{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px;margin:18px 0 8px;padding:18px 20px;border:1px solid #8b7cff;border-radius:16px;background:linear-gradient(135deg,#241c40,#12182a)}
+.ambassador-callout strong{display:block;font-size:18px;margin:0 0 6px}
+.ambassador-callout p{margin:0;color:#d5def0;font-size:14px;line-height:1.7}
+.ambassador-callout > div{flex:1 1 320px;min-width:0}
+.ambassador-callout code,.provider-entries code,.faq details p{overflow-wrap:break-word}
+.ambassador-callout code,.provider-entries code{color:#d7ccff}
+.ambassador-callout .btn{flex-shrink:0}
+.pricing-hub .hero-actions{justify-content:flex-start;margin:16px 0 12px}
+@media(max-width:800px){
+  .provider-entries .btn,.ambassador-callout .btn{width:100%}
+  .ambassador-callout{flex-direction:column;align-items:stretch}
+}
