@@ -33,7 +33,12 @@ Object.assign(i18n.en, {
   "复制示例": "Copy sample",
   "菜单": "Menu",
   "本站是 Ofox 联盟推广站，通过链接注册可能获得佣金": "This site is an Ofox affiliate site. Signing up through the link may earn a commission.",
-  "示例里的 model 是 openai/gpt-5.4。2026-11-12 的公开目录包含这个 id，不包含 openai/gpt-5.6。这只是请求格式，不是一次已记录的调用。": "The sample model id is openai/gpt-5.4. The public catalog on 2026-11-12 included that id and did not include openai/gpt-5.6. This is the request shape, not a recorded call."
+  "推广链接，通过它注册或消费可能获得佣金": "Affiliate link. Signing up or spending through it may earn a commission.",
+  "示例里的 model 是 openai/gpt-6.2-sol。本站 2026-12-08 拉取的公开目录包含这个 id。这只是请求格式，不是一次已记录的调用。详见": "The sample model id is openai/gpt-6.2-sol. This site’s public catalog snapshot, fetched 2026-12-08, includes that id. This is the request shape, not a recorded call. See the",
+  "2026-11-26 的记录": "2026-11-26 record",
+  "。那次是另外三个 id 各一次 HTTP 200，不能当成这个示例已测过，也不是持续可用性或客户端兼容。": ". That pass is three HTTP 200 responses for other ids. It is not a test of this sample, and it is not sustained uptime or client compatibility.",
+  "同一团队：tokenhubs.dev 计算器": "Same team: tokenhubs.dev calculator",
+  "符合条件的推荐消费可能产生推广佣金。": "A qualifying referral purchase may earn a commission."
 });
 Object.assign(i18n["zh-TW"], {
   "获取 Ofox API Key": "取得 Ofox API Key",
@@ -42,7 +47,13 @@ Object.assign(i18n["zh-TW"], {
   "查看接入实测 →": "查看接入實測 →",
   "复制示例": "複製範例",
   "菜单": "選單",
-  "本站是 Ofox 联盟推广站，通过链接注册可能获得佣金": "本站是 Ofox 聯盟推廣站，透過連結註冊可能獲得佣金"
+  "本站是 Ofox 联盟推广站，通过链接注册可能获得佣金": "本站是 Ofox 聯盟推廣站，透過連結註冊可能獲得佣金",
+  "推广链接，通过它注册或消费可能获得佣金": "推廣連結，透過它註冊或消費可能獲得佣金",
+  "示例里的 model 是 openai/gpt-6.2-sol。本站 2026-12-08 拉取的公开目录包含这个 id。这只是请求格式，不是一次已记录的调用。详见": "示例裡的 model 是 openai/gpt-6.2-sol。本站 2026-12-08 拉取的公開目錄包含這個 id。這只是請求格式，不是一次已記錄的呼叫。詳見",
+  "2026-11-26 的记录": "2026-11-26 的記錄",
+  "。那次是另外三个 id 各一次 HTTP 200，不能当成这个示例已测过，也不是持续可用性或客户端兼容。": "。那次是另外三個 id 各一次 HTTP 200，不能當成這個示例已測過，也不是持續可用性或用戶端相容。",
+  "同一团队：tokenhubs.dev 计算器": "同一團隊：tokenhubs.dev 計算器",
+  "符合条件的推荐消费可能产生推广佣金。": "符合條件的推薦消費可能產生推廣佣金。"
 });
 ["ja", "ko", "vi", "th"].forEach((locale) => Object.assign(i18n[locale], {
   "获取 Ofox API Key": "Get an Ofox API key",
