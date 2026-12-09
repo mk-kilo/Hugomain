@@ -1,7 +1,7 @@
 {
   "source": "https://api.ofox.ai/v1/models",
-  "fetchedAt": "2026-12-08T17:09:43+00:00",
-  "catalogCount": 133,
+  "fetchedAt": "2026-12-09T19:25:33+00:00",
+  "catalogCount": 128,
   "note": "Public unauthenticated catalog prices observed at fetchedAt. USD per million tokens. Not a transaction quote, invoice, confirmation of model compatibility, or guarantee that checkout matches.",
   "requested": [
     "openai/gpt-5.4",
@@ -10,96 +10,10 @@
     "google/gemini-2.5-pro",
     "anthropic/claude-sonnet-4.6"
   ],
-  "missing": [],
+  "missing": [
+    "anthropic/claude-sonnet-4.6"
+  ],
   "models": [
-    {
-      "id": "anthropic/claude-fable-5",
-      "promptPerToken": 1e-05,
-      "completionPerToken": 5e-05,
-      "promptPerMillion": 10.0,
-      "completionPerMillion": 50.0,
-      "endpoints": []
-    },
-    {
-      "id": "anthropic/claude-fable-5.1",
-      "promptPerToken": 1e-05,
-      "completionPerToken": 5e-05,
-      "promptPerMillion": 10.0,
-      "completionPerMillion": 50.0,
-      "endpoints": []
-    },
-    {
-      "id": "anthropic/claude-fable-5.2",
-      "promptPerToken": 8e-06,
-      "completionPerToken": 4e-05,
-      "promptPerMillion": 8.0,
-      "completionPerMillion": 40.0,
-      "endpoints": []
-    },
-    {
-      "id": "anthropic/claude-haiku-5.5",
-      "promptPerToken": 1e-07,
-      "completionPerToken": 5e-07,
-      "promptPerMillion": 0.1,
-      "completionPerMillion": 0.5,
-      "endpoints": []
-    },
-    {
-      "id": "anthropic/claude-opus-4.7",
-      "promptPerToken": 5e-06,
-      "completionPerToken": 2.5e-05,
-      "promptPerMillion": 5.0,
-      "completionPerMillion": 25.0,
-      "endpoints": []
-    },
-    {
-      "id": "anthropic/claude-opus-4.8",
-      "promptPerToken": 5e-06,
-      "completionPerToken": 2.5e-05,
-      "promptPerMillion": 5.0,
-      "completionPerMillion": 25.0,
-      "endpoints": []
-    },
-    {
-      "id": "anthropic/claude-opus-5",
-      "promptPerToken": 5e-06,
-      "completionPerToken": 2.5e-05,
-      "promptPerMillion": 5.0,
-      "completionPerMillion": 25.0,
-      "endpoints": []
-    },
-    {
-      "id": "anthropic/claude-opus-5.5",
-      "promptPerToken": 4e-06,
-      "completionPerToken": 2e-05,
-      "promptPerMillion": 4.0,
-      "completionPerMillion": 20.0,
-      "endpoints": []
-    },
-    {
-      "id": "anthropic/claude-sonnet-4.6",
-      "promptPerToken": 3e-06,
-      "completionPerToken": 1.5e-05,
-      "promptPerMillion": 3.0,
-      "completionPerMillion": 15.0,
-      "endpoints": []
-    },
-    {
-      "id": "anthropic/claude-sonnet-5",
-      "promptPerToken": 2e-06,
-      "completionPerToken": 1e-05,
-      "promptPerMillion": 2.0,
-      "completionPerMillion": 10.0,
-      "endpoints": []
-    },
-    {
-      "id": "anthropic/claude-sonnet-5.5",
-      "promptPerToken": 2e-06,
-      "completionPerToken": 1e-05,
-      "promptPerMillion": 2.0,
-      "completionPerMillion": 10.0,
-      "endpoints": []
-    },
     {
       "id": "deepseek/deepseek-v4-flash-0423",
       "promptPerToken": 1.9e-07,
@@ -310,6 +224,14 @@
     },
     {
       "id": "google/gemini-nano-banana-2.1",
+      "promptPerToken": 1.5e-06,
+      "completionPerToken": 7.5e-06,
+      "promptPerMillion": 1.5,
+      "completionPerMillion": 7.5,
+      "endpoints": []
+    },
+    {
+      "id": "google/gemini-nano-banana-3",
       "promptPerToken": 1.5e-06,
       "completionPerToken": 7.5e-06,
       "promptPerMillion": 1.5,
