@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>一个 API Key 同时调用 Claude 和 Gemini：一个 OpenAI 兼容 Base URL | JXZNE AI</title>
+  <meta name="description" content="用一个 API Key、一个 OpenAI 兼容 Base URL 调用 Claude 和 Gemini：Python、TypeScript、curl 示例，附 Ofox 路由 ID 与厂商 ID 对照。示例未验证。">
+  <link rel="canonical" href="https://jxzne.com/one-api-key-claude-gemini.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://jxzne.com/one-api-key-claude-gemini.html">
+  <link rel="alternate" hreflang="en" href="https://jxzne.com/en/one-api-key-claude-gemini.html">
+  <link rel="alternate" hreflang="x-default" href="https://jxzne.com/one-api-key-claude-gemini.html">
+  <link rel="stylesheet" href="styles.css">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="JXZNE AI">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:title" content="一个 API Key 同时调用 Claude 和 Gemini：一个 OpenAI 兼容 Base URL | JXZNE AI">
+  <meta property="og:description" content="用一个 API Key、一个 OpenAI 兼容 Base URL 调用 Claude 和 Gemini：Python、TypeScript、curl 示例，附 Ofox 路由 ID 与厂商 ID 对照。示例未验证。">
+  <meta property="og:url" content="https://jxzne.com/one-api-key-claude-gemini.html">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="一个 API Key 同时调用 Claude 和 Gemini：一个 OpenAI 兼容 Base URL | JXZNE AI">
+  <meta name="twitter:description" content="用一个 API Key、一个 OpenAI 兼容 Base URL 调用 Claude 和 Gemini：Python、TypeScript、curl 示例，附 Ofox 路由 ID 与厂商 ID 对照。示例未验证。">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://jxzne.com/one-api-key-claude-gemini.html#webpage","url":"https://jxzne.com/one-api-key-claude-gemini.html","name":"一个 API Key 同时调用 Claude 和 Gemini：一个 OpenAI 兼容 Base URL | JXZNE AI","description":"用一个 API Key、一个 OpenAI 兼容 Base URL 调用 Claude 和 Gemini：Python、TypeScript、curl 示例，附 Ofox 路由 ID 与厂商 ID 对照。示例未验证。","inLanguage":"zh","dateModified":"2026-12-12","publisher":{"@type":"Organization","name":"JXZNE AI","url":"https://jxzne.com/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://jxzne.com/"},{"@type":"ListItem","position":2,"name":"一个 API Key 同时调用 Claude 和 Gemini：一个 OpenAI 兼容 Base URL","item":"https://jxzne.com/one-api-key-claude-gemini.html"}]},{"@type":"FAQPage","@id":"https://jxzne.com/one-api-key-claude-gemini.html#faq","url":"https://jxzne.com/one-api-key-claude-gemini.html","inLanguage":"zh","mainEntity":[{"@type":"Question","name":"一个 API Key 真的能同时调用 Claude 和 Gemini 吗？","acceptedAnswer":{"@type":"Answer","text":"Ofox 文档写的是 “One API Key, access to 100+ LLMs”，并称兼容 OpenAI、Anthropic、Gemini 官方 SDK（ofox.ai/docs，查阅于 2026-12-12）。本页示例按这个说法写成请求形状。本站没有记录过调用，所以属于未验证。"}},{"@type":"Question","name":"在 Claude 和 Gemini 之间切换，需要改代码吗？","acceptedAnswer":{"@type":"Answer","text":"在 OpenAI 兼容的写法里，只改 model 字段。base URL、密钥和请求的其余部分都不变。模型 ID 要用服务商目录里列出的写法。"}},{"@type":"Question","name":"应该填哪个模型 ID？","acceptedAnswer":{"@type":"Answer","text":"用 Ofox 的路由 ID，例如 anthropic/claude-sonnet-5.5 或 google/gemini-4-hydrogen。Ofox 的 Claude 页面写明可以省略 anthropic/ 前缀或使用 Anthropic 官方格式，Gemini 页面写明可以省略 google/ 前缀。2026-12-12 的 Ofox 公开目录里有这两个 ID。"}},{"@type":"Question","name":"可以用 Anthropic 或 Gemini 的 SDK 吗？","acceptedAnswer":{"@type":"Answer","text":"按 Ofox 文档可以：Anthropic SDK 的 base URL 是 https://api.ofox.ai/anthropic，Google GenAI SDK 的是 https://api.ofox.ai/gemini。它们是各自面向一家厂商协议的独立客户端，和“一个 base URL”不是同一个意思。"}}]}]}</script>
+</head>
+<body>
+<header class="nav">
+  <a class="brand" href="./"><span class="brand-mark" aria-hidden="true">J</span>JXZNE AI</a>
+  <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="site-nav"><span class="nav-toggle-bars" aria-hidden="true"></span><span class="nav-toggle-label">菜单</span></button>
+  <nav id="site-nav" class="nav-links">
+    <a href="openai-compatible-api.html">Python / Node / curl</a>
+    <a href="openai-compatible-base-url.html">工具里的 Base URL</a>
+    <a href="guides.html">配置教程</a>
+    <a href="openai-api-errors.html">API 报错</a>
+  </nav>
+  <nav class="lang-switch" aria-label="语言">
+    <a href="one-api-key-claude-gemini.html" hreflang="zh-CN" lang="zh-CN" aria-current="page">中文</a>
+    <a href="en/one-api-key-claude-gemini.html" hreflang="en" lang="en">EN</a>
+  </nav>
+  <span class="nav-crosslink-row"><a class="nav-crosslink" href="https://tokenhubs.dev/" target="_blank" rel="noopener noreferrer">英文计算器 → tokenhubs.dev</a></span>
+</header>
+<div class="site-disclosure" role="note"><strong>联盟披露：</strong>JXZNE AI 是独立的 Ofox 推荐站点，不是 Ofox，也不是模型官方。通过我们的 Ofox 链接注册或消费，可能为我们带来佣金。价格与兼容性以服务商为准。本站同时参与 Ofox 合作伙伴计划与阿里云云大使。</div>
+<main class="pricing-hub">
+  <section class="pricing-hub-hero">
+    <span class="kicker">一个 API KEY · CLAUDE + GEMINI</span>
+    <h1>一个 API Key 同时调用 Claude 和 Gemini</h1>
+    <p>在自己的代码里调用 Claude 和 Gemini，通常要两个厂商账号、两个 Key 和两种请求格式。OpenAI 兼容的网关把两者放在同一个 Base URL 和同一个 Key 后面，切换模型只改 <code>model</code> 字段。Ofox 文档称它提供一个 API Key 访问 100+ 个大模型，并兼容 OpenAI、Anthropic、Gemini 官方 SDK（<a href="https://ofox.ai/docs" target="_blank" rel="noopener noreferrer">ofox.ai/docs</a>，查阅于 2026-12-12）。下面的示例按这个请求形状写成，不是本站记录过的调用，属于未验证。</p>
+  </section>
+
+  <section class="pricing-hub-section" id="idea">
+    <h2>哪些不变，哪些要改</h2>
+    <div class="matrix-scroll"><table class="matrix-table">
+      <thead><tr><th>请求的部分</th><th>调用 Claude</th><th>调用 Gemini</th></tr></thead>
+      <tbody>
+        <tr><td>Base URL（OpenAI 兼容）</td><td><code>https://api.ofox.ai/v1</code></td><td><code>https://api.ofox.ai/v1</code>（相同）</td></tr>
+        <tr><td>API Key</td><td>你的 Ofox Key</td><td>同一个 Ofox Key</td></tr>
+        <tr><td>模型：Ofox 路由 ID</td><td><code>anthropic/claude-sonnet-5.5</code></td><td><code>google/gemini-4-hydrogen</code></td></tr>
+        <tr><td>模型：厂商 ID</td><td><code>claude-sonnet-5-5</code>（Anthropic）</td><td><code>gemini-4-hydrogen</code>（Google）</td></tr>
+      </tbody>
+    </table></div>
+    <p class="calc-note">路由 ID 是 Ofox 给这些模型起的名字。2026-12-12 的 Ofox 公开目录（<code>GET https://api.ofox.ai/v1/models</code>）里有这两个 ID，且都列出了 <code>/v1/chat/completions</code>。厂商 ID 是模型厂商自己用的名字。目录会变，发请求前先看<a href="list-openai-models.html">模型列表</a>。</p>
+  </section>
+
+  <section class="pricing-hub-section" id="python">
+    <h2>Python：一个客户端，两个模型</h2>
+    <p>安装官方 <code>openai</code> 包。客户端只创建一次；循环把同一个请求发两次，只改 <code>model</code>。Key 从环境变量读取。</p>
+    <div class="snippet"><div>Python · 官方 OpenAI SDK · 未记录调用<button class="copy-code" type="button" data-copy="py-one-key">Copy</button></div><pre id="py-one-key"><code>import os
+from openai import OpenAI
+
+# One client: one base URL and one key for every model below.
+client = OpenAI(
+    base_url="https://api.ofox.ai/v1",
+    api_key=os.environ["OPENAI_API_KEY"],  # your Ofox key
+)
+
+# Ofox routing IDs. Vendor IDs: claude-sonnet-5-5 and gemini-4-hydrogen.
+models = [
+    "anthropic/claude-sonnet-5.5",
+    "google/gemini-4-hydrogen",
+]
+
+for model in models:
+    response = client.chat.completions.create(
+        model=model,
+        messages=[{"role": "user", "content": "Explain what a base URL is in one sentence."}],
+    )
+    print(model, "-&gt;", response.choices[0].message.content)</code></pre></div>
+  </section>
+
+  <section class="pricing-hub-section" id="typescript">
+    <h2>TypeScript：同样的思路，改用流式</h2>
+    <p>Node SDK 的选项叫 <code>baseURL</code>。这个示例用流式返回，和 Python 的循环是不同的代码路径，边收到边打印每个模型的回答。</p>
+    <div class="snippet"><div>TypeScript · 官方 OpenAI SDK · 流式<button class="copy-code" type="button" data-copy="ts-one-key">Copy</button></div><pre id="ts-one-key"><code>import OpenAI from "openai";
+
+// Same base URL and key as the Python sample; only the model field changes.
+const client = new OpenAI({
+  baseURL: "https://api.ofox.ai/v1",
+  apiKey: process.env.OPENAI_API_KEY, // your Ofox key
+});
+
+async function ask(model: string, prompt: string) {
+  const stream = await client.chat.completions.create({
+    model,
+    stream: true,
+    messages: [{ role: "user", content: prompt }],
+  });
+  process.stdout.write(model + " -&gt; ");
+  for await (const chunk of stream) {
+    process.stdout.write(chunk.choices[0]?.delta?.content ?? "");
+  }
+  process.stdout.write("\n");
+}
+
+// Ofox routing IDs. Vendor IDs: claude-sonnet-5-5 and gemini-4-hydrogen.
+await ask("anthropic/claude-sonnet-5.5", "Give one use case for streaming.");
+await ask("google/gemini-4-hydrogen", "Give one use case for streaming.");</code></pre></div>
+  </section>
+
+  <section class="pricing-hub-section" id="curl">
+    <h2>curl：两个请求，一个地址</h2>
+    <p>curl 没有 SDK，所以地址里要把 <code>/chat/completions</code> 写一次。两个请求只有 <code>model</code> 的值不同。</p>
+    <div class="snippet"><div>curl<button class="copy-code" type="button" data-copy="curl-one-key">Copy</button></div><pre id="curl-one-key"><code># Claude Sonnet 5.5 (Ofox routing ID anthropic/claude-sonnet-5.5)
+curl https://api.ofox.ai/v1/chat/completions \
+  -H "Authorization: Bearer $OPENAI_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{"model":"anthropic/claude-sonnet-5.5","messages":[{"role":"user","content":"Hello"}]}'
+
+# Gemini 4 Hydrogen (Ofox routing ID google/gemini-4-hydrogen)
+curl https://api.ofox.ai/v1/chat/completions \
+  -H "Authorization: Bearer $OPENAI_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{"model":"google/gemini-4-hydrogen","messages":[{"role":"user","content":"Hello"}]}'
+</code></pre></div>
+  </section>
+
+  <aside class="sister-cta"><p>选模型前先对照官方标价：<a href="https://tokenhubs.dev/models/anthropic-claude-sonnet-5-5" target="_blank" rel="noopener">Claude Sonnet 5.5 成本计算器</a> · <a href="https://tokenhubs.dev/models/google-gemini-4-hydrogen" target="_blank" rel="noopener">Gemini 4 Hydrogen 成本计算器</a> · <a href="https://tokenhubs.dev/compare/" target="_blank" rel="noopener">模型对比</a> · <a href="https://tokenhubs.dev/agent-api-budget-calculator" target="_blank" rel="noopener">Agent 月度 API 预算计算器</a>（tokenhubs.dev）</p></aside>
+
+  <section class="pricing-hub-section" id="native">
+    <h2>改用 Anthropic 或 Gemini 的 SDK</h2>
+    <p>Ofox 文档也列出了原生地址：Anthropic SDK 用 <code>https://api.ofox.ai/anthropic</code>，Google GenAI SDK 用 <code>https://api.ofox.ai/gemini</code>（<a href="https://ofox.ai/docs/develop" target="_blank" rel="noopener noreferrer">Ofox 快速开始</a>，查阅于 2026-12-12）。当你的代码已经在用该厂商的 SDK，或需要只有该协议才暴露的功能时，用这两个地址。它们各自是独立的客户端，下面的示例按文档写成，不是记录过的调用。</p>
+    <div class="snippet"><div>Python · Anthropic SDK · 按 Ofox 文档的写法<button class="copy-code" type="button" data-copy="anthropic-native">Copy</button></div><pre id="anthropic-native"><code>from anthropic import Anthropic
+
+client = Anthropic(
+    base_url="https://api.ofox.ai/anthropic",
+    api_key="YOUR_API_KEY",
+)
+
+message = client.messages.create(
+    model="anthropic/claude-sonnet-5.5",
+    max_tokens=1024,
+    messages=[{"role": "user", "content": "Hello"}],
+)
+print(message.content)</code></pre></div>
+    <div class="snippet"><div>Python · Google GenAI SDK · 按 Ofox 文档的写法<button class="copy-code" type="button" data-copy="gemini-native">Copy</button></div><pre id="gemini-native"><code>from google import genai
+
+client = genai.Client(
+    api_key="YOUR_API_KEY",
+    http_options={"api_version": "v1beta", "base_url": "https://api.ofox.ai/gemini"},
+)
+
+response = client.models.generate_content(
+    model="google/gemini-4-hydrogen",
+    contents="Hello",
+)
+print(response.text)</code></pre></div>
+    <p class="calc-note">Ofox 的 Gemini 页面写明 Gemini 4 Hydrogen 在 Gemini 原生接口和 OpenAI 兼容的 Chat Completions 接口上都可用。某个参数在两边是否表现一致，要看模型页面和你自己的请求。</p>
+  </section>
+
+  <section class="pricing-hub-section" id="checks">
+    <h2>发请求之前</h2>
+    <ol class="step-list">
+      <li>Key 放在环境变量里，不要贴进代码仓库或网页。</li>
+      <li>SDK 用根地址 <code>https://api.ofox.ai/v1</code>，SDK 会自己补上 <code>/chat/completions</code>。curl 把完整路径写一次。</li>
+      <li>模型 ID 原样复制；用路由 ID 时包含厂商前缀。</li>
+      <li>请求失败时先看状态码和响应体。见 <a href="openai-api-errors.html">401、404、429 和超时</a>。</li>
+    </ol>
+    <p class="calc-note">相关页面：<a href="openai-compatible-api.html">用 Python、Node、curl 调用 OpenAI 兼容 API</a> · <a href="openai-compatible-base-url.html">工具里的 Base URL</a> · <a href="openrouter-alternative.html">Ofox 与 OpenRouter</a> · <a href="compare-aggregators.html">官方 API 与聚合商对照</a></p>
+  </section>
+
+  <section class="pricing-hub-section dev-faq" id="faq"><h2>常见问题</h2><details open><summary>一个 API Key 真的能同时调用 Claude 和 Gemini 吗？</summary><p>Ofox 文档写的是 “One API Key, access to 100+ LLMs”，并称兼容 OpenAI、Anthropic、Gemini 官方 SDK（<a href="https://ofox.ai/docs" target="_blank" rel="noopener noreferrer">ofox.ai/docs</a>，查阅于 2026-12-12）。本页示例按这个说法写成请求形状。本站没有记录过调用，所以属于未验证。</p></details><details><summary>在 Claude 和 Gemini 之间切换，需要改代码吗？</summary><p>在 OpenAI 兼容的写法里，只改 <code>model</code> 字段。base URL、密钥和请求的其余部分都不变。模型 ID 要用服务商目录里列出的写法。</p></details><details><summary>应该填哪个模型 ID？</summary><p>用 Ofox 的路由 ID，例如 <code>anthropic/claude-sonnet-5.5</code> 或 <code>google/gemini-4-hydrogen</code>。Ofox 的 Claude 页面写明可以省略 <code>anthropic/</code> 前缀或使用 Anthropic 官方格式，Gemini 页面写明可以省略 <code>google/</code> 前缀。2026-12-12 的 Ofox 公开目录里有这两个 ID。</p></details><details><summary>可以用 Anthropic 或 Gemini 的 SDK 吗？</summary><p>按 Ofox 文档可以：Anthropic SDK 的 base URL 是 <code>https://api.ofox.ai/anthropic</code>，Google GenAI SDK 的是 <code>https://api.ofox.ai/gemini</code>。它们是各自面向一家厂商协议的独立客户端，和“一个 base URL”不是同一个意思。</p></details></section>
+
+  <section class="pricing-hub-section" id="ofox">
+    <h2>需要 Key 时再去开户</h2>
+    <p>有了这个根地址的 Key，示例才能发出请求。账号、充值和 Key 都在 Ofox，不在这个静态页面上。</p>
+    <p><a class="btn btn-primary" href="https://ofox.ai/x/jtoken" target="_blank" rel="sponsored noopener" data-cta="zh-one-key" data-cta-position="after-answer" data-outbound="affiliate">获取 Ofox API Key</a> <span class="affiliate-disclosure">本站参与 Ofox 合作伙伴计划与阿里云云大使，通过对应链接注册或消费可能获得佣金</span></p>
+    <p class="affiliate-note">赞助披露：这是 Ofox 联盟／推荐链接。符合条件的注册或消费可能为 JXZNE 带来佣金。价格与兼容性以 Ofox 当前页面为准。本站同时参与 Ofox 合作伙伴计划与阿里云云大使。</p>
+  </section>
+</main>
+<footer><div class="brand"><span class="brand-mark" aria-hidden="true">J</span>JXZNE AI</div><p>© 2026 JXZNE AI · 请求示例，不是记录过的通过结果</p><a href="en/one-api-key-claude-gemini.html" hreflang="en" lang="en">English</a> · <a href="./">首页</a> · <a class="sister-footer" href="https://tokenhubs.dev/" target="_blank" rel="noopener">tokenhubs.dev 计算器</a></footer>
+<script>try{localStorage.setItem("jxzne-locale","zh")}catch(e){}</script>
+<script src="assets/analytics-config.js"></script>
+<script src="assets/analytics.js"></script>
+<script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "e1712271cf354cdf8a34609847f5a26b"}'></script>
+<script src="assets/code-highlight.js" defer></script>
+</body>
+</html>

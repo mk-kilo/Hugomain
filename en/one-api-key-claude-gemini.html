@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>One API Key for Claude and Gemini: one OpenAI-compatible base URL | JXZNE AI</title>
+  <meta name="description" content="Call Claude and Gemini with one API key through one OpenAI-compatible base URL: Python, TypeScript and curl samples, Ofox routing IDs and vendor IDs. Unverified samples.">
+  <link rel="canonical" href="https://jxzne.com/en/one-api-key-claude-gemini.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://jxzne.com/one-api-key-claude-gemini.html">
+  <link rel="alternate" hreflang="en" href="https://jxzne.com/en/one-api-key-claude-gemini.html">
+  <link rel="alternate" hreflang="x-default" href="https://jxzne.com/one-api-key-claude-gemini.html">
+  <link rel="stylesheet" href="../styles.css">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="JXZNE AI">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="og:title" content="One API Key for Claude and Gemini: one OpenAI-compatible base URL | JXZNE AI">
+  <meta property="og:description" content="Call Claude and Gemini with one API key through one OpenAI-compatible base URL: Python, TypeScript and curl samples, Ofox routing IDs and vendor IDs. Unverified samples.">
+  <meta property="og:url" content="https://jxzne.com/en/one-api-key-claude-gemini.html">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="One API Key for Claude and Gemini: one OpenAI-compatible base URL | JXZNE AI">
+  <meta name="twitter:description" content="Call Claude and Gemini with one API key through one OpenAI-compatible base URL: Python, TypeScript and curl samples, Ofox routing IDs and vendor IDs. Unverified samples.">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://jxzne.com/en/one-api-key-claude-gemini.html#webpage","url":"https://jxzne.com/en/one-api-key-claude-gemini.html","name":"One API Key for Claude and Gemini: one OpenAI-compatible base URL | JXZNE AI","description":"Call Claude and Gemini with one API key through one OpenAI-compatible base URL: Python, TypeScript and curl samples, Ofox routing IDs and vendor IDs. Unverified samples.","inLanguage":"en","dateModified":"2026-12-12","publisher":{"@type":"Organization","name":"JXZNE AI","url":"https://jxzne.com/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://jxzne.com/en/"},{"@type":"ListItem","position":2,"name":"One API Key for Claude and Gemini: one OpenAI-compatible base URL","item":"https://jxzne.com/en/one-api-key-claude-gemini.html"}]},{"@type":"FAQPage","@id":"https://jxzne.com/en/one-api-key-claude-gemini.html#faq","url":"https://jxzne.com/en/one-api-key-claude-gemini.html","inLanguage":"en","mainEntity":[{"@type":"Question","name":"Can one API key really call both Claude and Gemini?","acceptedAnswer":{"@type":"Answer","text":"Ofox’s documentation says “One API Key, access to 100+ LLMs” and that it is compatible with the official OpenAI, Anthropic and Gemini SDKs (ofox.ai/docs, read 2026-12-12). The samples on this page use that claim as the request shape. This site has not recorded a call, so treat them as unverified."}},{"@type":"Question","name":"Do I need to change my code to switch between Claude and Gemini?","acceptedAnswer":{"@type":"Answer","text":"In the OpenAI-compatible shape, only the model field changes. The base URL, the key and the rest of the request stay the same. Model IDs must be the ones the provider’s catalog lists."}},{"@type":"Question","name":"Which model ID should I send?","acceptedAnswer":{"@type":"Answer","text":"Use the Ofox routing ID, such as anthropic/claude-sonnet-5.5 or google/gemini-4-hydrogen. Ofox’s Claude page says the anthropic/ prefix can be omitted or Anthropic’s official format used, and its Gemini page says the google/ prefix can be omitted. The public Ofox catalog listed both IDs on 2026-12-12."}},{"@type":"Question","name":"Can I use the Anthropic or Gemini SDK instead?","acceptedAnswer":{"@type":"Answer","text":"Yes, according to Ofox’s docs: the Anthropic SDK uses base URL https://api.ofox.ai/anthropic and the Google GenAI SDK uses https://api.ofox.ai/gemini. Those are separate clients, each aimed at one vendor’s protocol, so they are not “one base URL” in the same sense."}}]}]}</script>
+</head>
+<body>
+<header class="nav">
+  <a class="brand" href="./"><span class="brand-mark" aria-hidden="true">J</span>JXZNE AI</a>
+  <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="site-nav"><span class="nav-toggle-bars" aria-hidden="true"></span><span class="nav-toggle-label">Menu</span></button>
+  <nav id="site-nav" class="nav-links">
+    <a href="openai-compatible-api.html">Python / Node / curl</a>
+    <a href="openai-compatible-base-url.html">Base URL in tools</a>
+    <a href="guides.html">Setup guides</a>
+    <a href="openai-api-errors.html">API errors</a>
+  </nav>
+  <nav class="lang-switch" aria-label="Language">
+    <a href="../one-api-key-claude-gemini.html" hreflang="zh-CN" lang="zh-CN">中文</a>
+    <a href="one-api-key-claude-gemini.html" hreflang="en" lang="en" aria-current="page">EN</a>
+  </nav>
+  <span class="nav-crosslink-row"><a class="nav-crosslink" href="https://tokenhubs.dev/" target="_blank" rel="noopener noreferrer">English Calculator → tokenhubs.dev</a></span>
+</header>
+<div class="site-disclosure" role="note"><strong>Affiliate disclosure:</strong> JXZNE AI is an independent Ofox referral site, not Ofox and not an official model provider. Eligible signups or spend through our Ofox link may earn us a commission. Prices and compatibility follow the provider. This site also participates in the Ofox partner program and the Aliyun Cloud Ambassador program (阿里云云大使).</div>
+<main class="pricing-hub">
+  <section class="pricing-hub-hero">
+    <span class="kicker">ONE API KEY · CLAUDE + GEMINI</span>
+    <h1>One API key for Claude and Gemini</h1>
+    <p>Calling Claude and Gemini from your own code usually means two vendor accounts, two keys and two request formats. An OpenAI-compatible gateway puts both behind one base URL and one key, so switching models is a change to the <code>model</code> field. Ofox’s documentation says it offers one API key for 100+ LLMs and is compatible with the official OpenAI, Anthropic and Gemini SDKs (<a href="https://ofox.ai/docs" target="_blank" rel="noopener noreferrer">ofox.ai/docs</a>, read 2026-12-12). The samples below follow that request shape. They are not calls this site has recorded, so they are unverified.</p>
+  </section>
+
+  <section class="pricing-hub-section" id="idea">
+    <h2>What stays the same and what changes</h2>
+    <div class="matrix-scroll"><table class="matrix-table">
+      <thead><tr><th>Part of the request</th><th>Claude call</th><th>Gemini call</th></tr></thead>
+      <tbody>
+        <tr><td>Base URL (OpenAI-compatible)</td><td><code>https://api.ofox.ai/v1</code></td><td><code>https://api.ofox.ai/v1</code> (same)</td></tr>
+        <tr><td>API key</td><td>Your Ofox key</td><td>The same Ofox key</td></tr>
+        <tr><td>Model: Ofox routing ID</td><td><code>anthropic/claude-sonnet-5.5</code></td><td><code>google/gemini-4-hydrogen</code></td></tr>
+        <tr><td>Model: vendor ID</td><td><code>claude-sonnet-5-5</code> (Anthropic)</td><td><code>gemini-4-hydrogen</code> (Google)</td></tr>
+      </tbody>
+    </table></div>
+    <p class="calc-note">The routing IDs are Ofox’s own names for these models. Both were in the public Ofox catalog (<code>GET https://api.ofox.ai/v1/models</code>) on 2026-12-12, and both list <code>/v1/chat/completions</code>. The vendor IDs are the names the model makers use. Catalogs change, so check <a href="list-openai-models.html">the model list</a> before you send traffic.</p>
+  </section>
+
+  <section class="pricing-hub-section" id="python">
+    <h2>Python: one client, two models</h2>
+    <p>Install the official <code>openai</code> package. The client is created once; the loop sends the same request twice and changes only <code>model</code>. The key is read from the environment.</p>
+    <div class="snippet"><div>Python · official OpenAI SDK · not a recorded call<button class="copy-code" type="button" data-copy="py-one-key">Copy</button></div><pre id="py-one-key"><code>import os
+from openai import OpenAI
+
+# One client: one base URL and one key for every model below.
+client = OpenAI(
+    base_url="https://api.ofox.ai/v1",
+    api_key=os.environ["OPENAI_API_KEY"],  # your Ofox key
+)
+
+# Ofox routing IDs. Vendor IDs: claude-sonnet-5-5 and gemini-4-hydrogen.
+models = [
+    "anthropic/claude-sonnet-5.5",
+    "google/gemini-4-hydrogen",
+]
+
+for model in models:
+    response = client.chat.completions.create(
+        model=model,
+        messages=[{"role": "user", "content": "Explain what a base URL is in one sentence."}],
+    )
+    print(model, "-&gt;", response.choices[0].message.content)</code></pre></div>
+  </section>
+
+  <section class="pricing-hub-section" id="typescript">
+    <h2>TypeScript: the same idea with streaming</h2>
+    <p>The Node SDK option is <code>baseURL</code>. This sample streams the reply, which is a different code path from the Python loop, and prints each model’s answer as it arrives.</p>
+    <div class="snippet"><div>TypeScript · official OpenAI SDK · streaming<button class="copy-code" type="button" data-copy="ts-one-key">Copy</button></div><pre id="ts-one-key"><code>import OpenAI from "openai";
+
+// Same base URL and key as the Python sample; only the model field changes.
+const client = new OpenAI({
+  baseURL: "https://api.ofox.ai/v1",
+  apiKey: process.env.OPENAI_API_KEY, // your Ofox key
+});
+
+async function ask(model: string, prompt: string) {
+  const stream = await client.chat.completions.create({
+    model,
+    stream: true,
+    messages: [{ role: "user", content: prompt }],
+  });
+  process.stdout.write(model + " -&gt; ");
+  for await (const chunk of stream) {
+    process.stdout.write(chunk.choices[0]?.delta?.content ?? "");
+  }
+  process.stdout.write("\n");
+}
+
+// Ofox routing IDs. Vendor IDs: claude-sonnet-5-5 and gemini-4-hydrogen.
+await ask("anthropic/claude-sonnet-5.5", "Give one use case for streaming.");
+await ask("google/gemini-4-hydrogen", "Give one use case for streaming.");</code></pre></div>
+  </section>
+
+  <section class="pricing-hub-section" id="curl">
+    <h2>curl: two requests, one URL</h2>
+    <p>curl has no SDK, so the URL includes <code>/chat/completions</code> once. Only the <code>model</code> value differs between the two requests.</p>
+    <div class="snippet"><div>curl<button class="copy-code" type="button" data-copy="curl-one-key">Copy</button></div><pre id="curl-one-key"><code># Claude Sonnet 5.5 (Ofox routing ID anthropic/claude-sonnet-5.5)
+curl https://api.ofox.ai/v1/chat/completions \
+  -H "Authorization: Bearer $OPENAI_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{"model":"anthropic/claude-sonnet-5.5","messages":[{"role":"user","content":"Hello"}]}'
+
+# Gemini 4 Hydrogen (Ofox routing ID google/gemini-4-hydrogen)
+curl https://api.ofox.ai/v1/chat/completions \
+  -H "Authorization: Bearer $OPENAI_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{"model":"google/gemini-4-hydrogen","messages":[{"role":"user","content":"Hello"}]}'
+</code></pre></div>
+  </section>
+
+  <aside class="sister-cta"><p>Compare official list prices before you pick a model: <a href="https://tokenhubs.dev/models/anthropic-claude-sonnet-5-5" target="_blank" rel="noopener">Claude Sonnet 5.5 cost calculator</a> · <a href="https://tokenhubs.dev/models/google-gemini-4-hydrogen" target="_blank" rel="noopener">Gemini 4 Hydrogen cost calculator</a> · <a href="https://tokenhubs.dev/compare/" target="_blank" rel="noopener">model comparisons</a> · <a href="https://tokenhubs.dev/agent-api-budget-calculator" target="_blank" rel="noopener">agent monthly API budget calculator</a> (tokenhubs.dev)</p></aside>
+
+  <section class="pricing-hub-section" id="native">
+    <h2>Using the Anthropic or Gemini SDK instead</h2>
+    <p>Ofox’s docs also list native addresses: <code>https://api.ofox.ai/anthropic</code> for the Anthropic SDK and <code>https://api.ofox.ai/gemini</code> for the Google GenAI SDK (<a href="https://ofox.ai/docs/develop" target="_blank" rel="noopener noreferrer">Ofox quick start</a>, read 2026-12-12). Use these when your code already uses that vendor’s SDK or needs features exposed only by that protocol. Each one is a separate client, and each sample below is written from the docs, not from a recorded call.</p>
+    <div class="snippet"><div>Python · Anthropic SDK · shape from Ofox docs<button class="copy-code" type="button" data-copy="anthropic-native">Copy</button></div><pre id="anthropic-native"><code>from anthropic import Anthropic
+
+client = Anthropic(
+    base_url="https://api.ofox.ai/anthropic",
+    api_key="YOUR_API_KEY",
+)
+
+message = client.messages.create(
+    model="anthropic/claude-sonnet-5.5",
+    max_tokens=1024,
+    messages=[{"role": "user", "content": "Hello"}],
+)
+print(message.content)</code></pre></div>
+    <div class="snippet"><div>Python · Google GenAI SDK · shape from Ofox docs<button class="copy-code" type="button" data-copy="gemini-native">Copy</button></div><pre id="gemini-native"><code>from google import genai
+
+client = genai.Client(
+    api_key="YOUR_API_KEY",
+    http_options={"api_version": "v1beta", "base_url": "https://api.ofox.ai/gemini"},
+)
+
+response = client.models.generate_content(
+    model="google/gemini-4-hydrogen",
+    contents="Hello",
+)
+print(response.text)</code></pre></div>
+    <p class="calc-note">Ofox’s Gemini page says Gemini 4 Hydrogen is available on both the Gemini-native and the OpenAI-compatible Chat Completions APIs. Whether a given parameter behaves the same on both is a question for the model page and your own request.</p>
+  </section>
+
+  <section class="pricing-hub-section" id="checks">
+    <h2>Before you send traffic</h2>
+    <ol class="step-list">
+      <li>Keep the key in an environment variable. Do not paste it into a repository or a web page.</li>
+      <li>Use the root <code>https://api.ofox.ai/v1</code> with the SDKs; they add <code>/chat/completions</code>. curl uses the full path once.</li>
+      <li>Copy the model ID exactly, including the vendor prefix if you use the routing ID.</li>
+      <li>If a request fails, read the status and body first. See <a href="openai-api-errors.html">401, 404, 429 and timeouts</a>.</li>
+    </ol>
+    <p class="calc-note">Related: <a href="openai-compatible-api.html">OpenAI-compatible API in Python, Node and curl</a> · <a href="openai-compatible-base-url.html">base URL in tools that document it</a> · <a href="openrouter-alternative.html">Ofox vs OpenRouter</a> · <a href="compare-aggregators.html">official API vs aggregators</a></p>
+  </section>
+
+  <section class="pricing-hub-section dev-faq" id="faq"><h2>Questions</h2><details open><summary>Can one API key really call both Claude and Gemini?</summary><p>Ofox’s documentation says “One API Key, access to 100+ LLMs” and that it is compatible with the official OpenAI, Anthropic and Gemini SDKs (<a href="https://ofox.ai/docs" target="_blank" rel="noopener noreferrer">ofox.ai/docs</a>, read 2026-12-12). The samples on this page use that claim as the request shape. This site has not recorded a call, so treat them as unverified.</p></details><details><summary>Do I need to change my code to switch between Claude and Gemini?</summary><p>In the OpenAI-compatible shape, only the <code>model</code> field changes. The base URL, the key and the rest of the request stay the same. Model IDs must be the ones the provider’s catalog lists.</p></details><details><summary>Which model ID should I send?</summary><p>Use the Ofox routing ID, such as <code>anthropic/claude-sonnet-5.5</code> or <code>google/gemini-4-hydrogen</code>. Ofox’s Claude page says the <code>anthropic/</code> prefix can be omitted or Anthropic’s official format used, and its Gemini page says the <code>google/</code> prefix can be omitted. The public Ofox catalog listed both IDs on 2026-12-12.</p></details><details><summary>Can I use the Anthropic or Gemini SDK instead?</summary><p>Yes, according to Ofox’s docs: the Anthropic SDK uses base URL <code>https://api.ofox.ai/anthropic</code> and the Google GenAI SDK uses <code>https://api.ofox.ai/gemini</code>. Those are separate clients, each aimed at one vendor’s protocol, so they are not “one base URL” in the same sense.</p></details></section>
+
+  <section class="pricing-hub-section" id="ofox">
+    <h2>Open an account when you need a key</h2>
+    <p>The samples can send a request only after you have a key for that root. The account, the top-up and the key live on Ofox, not on this static page.</p>
+    <p><a class="btn btn-primary" href="https://ofox.ai/x/jtoken" target="_blank" rel="sponsored noopener" data-cta="en-one-key" data-cta-position="after-answer" data-outbound="affiliate">Get an Ofox API key</a> <span class="affiliate-disclosure">This site participates in the Ofox partner program and the Aliyun Cloud Ambassador program (阿里云云大使). Signing up or spending through the matching link may earn a commission.</span></p>
+    <p class="affiliate-note">Disclosure: this is an Ofox affiliate / referral link. Qualifying signups or spend may earn JXZNE a commission. Prices and compatibility follow Ofox’s current page. This site also participates in the Ofox partner program and the Aliyun Cloud Ambassador program (阿里云云大使).</p>
+  </section>
+</main>
+<footer><div class="brand"><span class="brand-mark" aria-hidden="true">J</span>JXZNE AI</div><p>© 2026 JXZNE AI · Request samples, not a recorded pass</p><a href="../one-api-key-claude-gemini.html" hreflang="zh-CN" lang="zh-CN">中文</a> · <a href="./">Home</a> · <a class="sister-footer" href="https://tokenhubs.dev/" target="_blank" rel="noopener">tokenhubs.dev calculator</a></footer>
+<script>try{localStorage.setItem("jxzne-locale","en")}catch(e){}</script>
+<script src="../assets/analytics-config.js"></script>
+<script src="../assets/analytics.js"></script>
+<script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "e1712271cf354cdf8a34609847f5a26b"}'></script>
+<script src="../assets/code-highlight.js" defer></script>
+</body>
+</html>
