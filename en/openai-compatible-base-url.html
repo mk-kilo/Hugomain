@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Set an OpenAI-compatible base URL in tools that document it | JXZNE AI</title>
-  <meta name="description" content="Open WebUI, Continue, LibreChat, Cline, and LiteLLM document a custom OpenAI-compatible base URL. These notes follow those docs for https://api.ofox.ai/v1. This site has not run those clients against Ofox.">
+  <title>OpenAI-compatible base URL: what to change and where to set it | JXZNE AI</title>
+  <meta name="description" content="An OpenAI-compatible base URL is the API root a client sends requests to. See what changes (the URL, the key, and the model id) and where Open WebUI, Continue, LibreChat, Cline and LiteLLM set it.">
   <link rel="canonical" href="https://jxzne.com/en/openai-compatible-base-url.html">
   <link rel="alternate" hreflang="zh-CN" href="https://jxzne.com/openai-compatible-base-url.html">
   <link rel="alternate" hreflang="en" href="https://jxzne.com/en/openai-compatible-base-url.html">
@@ -14,13 +14,13 @@
   <meta property="og:site_name" content="JXZNE AI">
   <meta property="og:locale" content="en_US">
   <meta property="og:locale:alternate" content="zh_CN">
-  <meta property="og:title" content="Set an OpenAI-compatible base URL in tools that document it | JXZNE AI">
-  <meta property="og:description" content="Open WebUI, Continue, LibreChat, Cline, and LiteLLM document a custom OpenAI-compatible base URL. This site has not run those clients against Ofox.">
+  <meta property="og:title" content="OpenAI-compatible base URL: what to change and where to set it | JXZNE AI">
+  <meta property="og:description" content="An OpenAI-compatible base URL is the API root a client sends requests to. See what changes (the URL, the key, and the model id) and where Open WebUI, Continue, LibreChat, Cline and LiteLLM set it.">
   <meta property="og:url" content="https://jxzne.com/en/openai-compatible-base-url.html">
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Set an OpenAI-compatible base URL in tools that document it | JXZNE AI">
-  <meta name="twitter:description" content="Notes from each tool's docs for a custom OpenAI-compatible base URL. Not a recorded Ofox test.">
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://jxzne.com/en/openai-compatible-base-url.html#webpage","url":"https://jxzne.com/en/openai-compatible-base-url.html","name":"Set an OpenAI-compatible base URL in tools that document it | JXZNE AI","description":"Open WebUI, Continue, LibreChat, Cline, and LiteLLM document a custom OpenAI-compatible base URL.","inLanguage":"en","publisher":{"@type":"Organization","name":"JXZNE AI","url":"https://jxzne.com/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://jxzne.com/en/"},{"@type":"ListItem","position":2,"name":"OpenAI-compatible base URL","item":"https://jxzne.com/en/openai-compatible-base-url.html"}]},{"@type":"FAQPage","@id":"https://jxzne.com/en/openai-compatible-base-url.html#faq","url":"https://jxzne.com/en/openai-compatible-base-url.html","inLanguage":"en","mainEntity":[{"@type":"Question","name":"Are these configs verified with Ofox?","acceptedAnswer":{"@type":"Answer","text":"No. Each section only records that the tool's own docs allow a custom OpenAI-compatible base URL. This site has not run Open WebUI, Continue, LibreChat, Cline, or LiteLLM against Ofox. The status is unverified."}},{"@type":"Question","name":"Why are Cursor, Claude Code, and Codex absent?","acceptedAnswer":{"@type":"Answer","text":"Ofox marks direct Cursor use as unsuitable. This site has not verified the Codex or Claude Code clients, and those tools do not necessarily speak Chat Completions. Do not infer that they take the same base URL."}}]}]}</script>
+  <meta name="twitter:title" content="OpenAI-compatible base URL: what to change and where to set it | JXZNE AI">
+  <meta name="twitter:description" content="An OpenAI-compatible base URL is the API root a client sends requests to. See what changes (the URL, the key, and the model id) and where Open WebUI, Continue, LibreChat, Cline and LiteLLM set it.">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://jxzne.com/en/openai-compatible-base-url.html#webpage","url":"https://jxzne.com/en/openai-compatible-base-url.html","name":"OpenAI-compatible base URL: what to change and where to set it | JXZNE AI","description":"Open WebUI, Continue, LibreChat, Cline, and LiteLLM document a custom OpenAI-compatible base URL.","inLanguage":"en","publisher":{"@type":"Organization","name":"JXZNE AI","url":"https://jxzne.com/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://jxzne.com/en/"},{"@type":"ListItem","position":2,"name":"OpenAI-compatible base URL: what to change and where to set it","item":"https://jxzne.com/en/openai-compatible-base-url.html"}]},{"@type":"FAQPage","@id":"https://jxzne.com/en/openai-compatible-base-url.html#faq","url":"https://jxzne.com/en/openai-compatible-base-url.html","inLanguage":"en","mainEntity":[{"@type":"Question","name":"Are these configs verified with Ofox?","acceptedAnswer":{"@type":"Answer","text":"No. Each section only records that the tool’s own docs allow a custom OpenAI-compatible base URL. This site has not run Open WebUI, Continue, LibreChat, Cline, or LiteLLM against Ofox. The status is unverified."}},{"@type":"Question","name":"Why are Cursor, Claude Code, and Codex absent?","acceptedAnswer":{"@type":"Answer","text":"Ofox marks direct Cursor use as unsuitable. This site has not verified the Codex or Claude Code clients, and those tools do not necessarily speak Chat Completions. The limits are on the setup guides and when Cursor or Codex will not take a third-party API. Do not infer that they take the same base URL."}},{"@type":"Question","name":"Does the base URL end in /v1?","acceptedAnswer":{"@type":"Answer","text":"For the OpenAI-compatible root documented by Ofox, yes: https://api.ofox.ai/v1. Tools differ in what they append, so do not add /chat/completions yourself unless the tool’s doc says to. LibreChat’s doc, for example, says the app appends /chat/completions and that directEndpoint: true is only for a baseURL that is already the full completions URL."}},{"@type":"Question","name":"I want to set a custom base URL in the OpenAI Python SDK. Is this the page?","acceptedAnswer":{"@type":"Answer","text":"Not quite. This page lists apps and tools that take the URL in a setting or config. For code, see the OpenAI-compatible API in Python, Node and curl, which shows base_url in Python and baseURL in Node."}},{"@type":"Question","name":"After changing the base URL, how do I find the model name?","acceptedAnswer":{"@type":"Answer","text":"Use an id from the new provider’s catalog, not the id you used with OpenAI. On this site, the model list page explains how to check an id."}}]}]}</script>
 </head>
 <body>
 <header class="nav">
@@ -42,9 +42,28 @@
 <main class="pricing-hub">
   <section class="pricing-hub-hero">
     <span class="kicker">BASE URL</span>
-    <h1>Set a base URL in tools whose docs allow a custom endpoint</h1>
+    <h1>OpenAI-compatible base URL: what to change and where to set it</h1>
     <p>This page covers five tools. Each tool’s own documentation describes an OpenAI-compatible API root other than <code>https://api.openai.com/v1</code>. Ofox documents the matching root as <code>https://api.ofox.ai/v1</code>. Filling in that root is not a client test this site has run. Every section below is unverified.</p>
+    <p><strong>Short answer:</strong> an OpenAI-compatible base URL is the root address that the OpenAI SDK or a client app sends requests to. Moving from OpenAI to a compatible provider means pointing that root somewhere else, and replacing the key with one issued by that provider. Ofox’s quick start says it is “Compatible with the official OpenAI, Anthropic, and Gemini SDKs. Only the API address and key need to change.” (<a href="https://ofox.ai/docs/develop" target="_blank" rel="noopener noreferrer">ofox.ai/docs/develop</a>, read 2026-12-12). In practice the model id is the third value to check: it has to be an id from the provider’s own catalog, such as <code>openai/gpt-5.4</code> on Ofox.</p>
+    <p>This page is about <em>where</em> to put the URL in apps and tools that read it from a settings screen or a config file. If you write the code yourself with the OpenAI SDK in Python or Node, or with curl, the <a href="openai-compatible-api.html">Python, Node and curl page</a> shows the custom <code>base_url</code> in code.</p>
     <p>Cursor, Claude Code, and Codex are not on this list. Ofox marks direct Cursor use as unsuitable. Codex and Claude Code do not necessarily speak Chat Completions, and this site has not verified those clients.</p>
+  </section>
+
+  <section class="pricing-hub-section" id="field-names">
+    <h2>What the base URL setting is called in each tool</h2>
+    <p>The value is the same root, <code>https://api.ofox.ai/v1</code>. The name of the field is not. Each row follows that tool’s own documentation, linked in its section below.</p>
+    <div class="matrix-scroll"><table class="matrix-table">
+      <thead><tr><th>Tool</th><th>Where it is set</th><th>Field name</th></tr></thead>
+      <tbody>
+        <tr><td><a href="#open-webui">Open WebUI</a></td><td>Settings → Connections</td><td>URL</td></tr>
+        <tr><td><a href="#continue">Continue</a></td><td><code>config.yaml</code></td><td><code>apiBase</code></td></tr>
+        <tr><td><a href="#librechat">LibreChat</a></td><td><code>librechat.yaml</code>, custom endpoint</td><td><code>baseURL</code></td></tr>
+        <tr><td><a href="#cline">Cline</a></td><td>Provider settings, “OpenAI Compatible”</td><td>Base URL</td></tr>
+        <tr><td><a href="#litellm">LiteLLM</a></td><td>Python call</td><td><code>api_base</code></td></tr>
+        <tr><td><a href="openai-compatible-api.html">Your own Python code</a></td><td>OpenAI SDK client</td><td><code>base_url</code></td></tr>
+        <tr><td><a href="openai-compatible-api.html#node">Your own Node code</a></td><td>OpenAI SDK client</td><td><code>baseURL</code></td></tr>
+      </tbody>
+    </table></div>
   </section>
 
   <section class="pricing-hub-section" id="open-webui">
@@ -120,10 +139,22 @@ response = litellm.completion(
       <summary>Why are Cursor, Claude Code, and Codex absent?</summary>
       <p>Ofox marks direct Cursor use as unsuitable. This site has not verified the Codex or Claude Code clients, and those tools do not necessarily speak Chat Completions. The limits are on the <a href="guides.html">setup guides</a> and <a href="cursor-codex-third-party-api.html">when Cursor or Codex will not take a third-party API</a>. Do not infer that they take the same base URL.</p>
     </details>
+    <details>
+      <summary>Does the base URL end in /v1?</summary>
+      <p>For the OpenAI-compatible root documented by Ofox, yes: <code>https://api.ofox.ai/v1</code>. Tools differ in what they append, so do not add <code>/chat/completions</code> yourself unless the tool’s doc says to. LibreChat’s doc, for example, says the app appends <code>/chat/completions</code> and that <code>directEndpoint: true</code> is only for a <code>baseURL</code> that is already the full completions URL.</p>
+    </details>
+    <details>
+      <summary>I want to set a custom base URL in the OpenAI Python SDK. Is this the page?</summary>
+      <p>Not quite. This page lists apps and tools that take the URL in a setting or config. For code, see <a href="openai-compatible-api.html">the OpenAI-compatible API in Python, Node and curl</a>, which shows <code>base_url</code> in Python and <code>baseURL</code> in Node.</p>
+    </details>
+    <details>
+      <summary>After changing the base URL, how do I find the model name?</summary>
+      <p>Use an id from the new provider’s catalog, not the id you used with OpenAI. On this site, <a href="list-openai-models.html">the model list page</a> explains how to check an id.</p>
+    </details>
   </section>
 
   <section class="pricing-hub-section">
-    <p class="calc-note">Related: <a href="openai-compatible-api.html">Python / Node / curl</a> · <a href="list-openai-models.html">check a model id</a> · <a href="openai-api-errors.html">401 / 404 / 429 / timeout</a> · <a href="case-study.html">smoke record</a></p>
+    <p class="calc-note">Related: <a href="openai-compatible-api.html">custom base_url in Python, Node and curl</a> · <a href="one-api-key-claude-gemini.html">one API key for Claude and Gemini</a> · <a href="https://tokenhubs.dev/agent-api-budget-calculator" target="_blank" rel="noopener">agent API budget calculator</a> · <a href="list-openai-models.html">check a model id</a> · <a href="openai-api-errors.html">401 / 404 / 429 / timeout</a> · <a href="case-study.html">smoke record</a></p>
     <h2>Get a key before you fill the form</h2>
     <p>Every field above needs a key for this API root. The account is opened on Ofox.</p>
     <p><a class="btn btn-primary" href="https://ofox.ai/x/jtoken" target="_blank" rel="sponsored noopener" data-cta="primary" data-cta-position="after-answer" data-outbound="affiliate">Get an Ofox API key</a><span class="affiliate-disclosure">This site participates in the Ofox partner program and the Aliyun Cloud Ambassador program (阿里云云大使). Signing up or spending through the matching link may earn a commission.</span></p>
