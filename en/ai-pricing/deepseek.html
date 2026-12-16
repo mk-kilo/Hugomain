@@ -54,6 +54,35 @@
 <p>Lock the same model, then compare the official input, output, and cache rates with the rates in the Ofox catalog. This page does not type in an Ofox price, and it does not mark any call as smoke-tested. An aggregator can make several models easier to manage. It is not a guaranteed discount, and it may not cover every feature on this page.</p><p class="calc-note">To decide whether DeepSeek belongs on an official API or an aggregator account, read <a href="../compare-aggregators.html">official API vs Ofox vs OpenRouter</a>. That page does not add another rate.</p>
 <div class="pricing-detail-actions"><a class="btn btn-secondary" href="../developers.html#price-compare">Compare API cost →</a><a class="btn btn-secondary" href="https://ofox.ai/x/jtoken" target="_blank" rel="sponsored noopener" data-cta="secondary" data-outbound="affiliate">Ofox catalog</a></div>
 </section>
+<section class="pricing-hub-section" id="deepseek-1214-setup">
+<h2>DeepSeek V4.1 Flash 1214: your first request on three routes</h2>
+<p>These examples use documented endpoints for the same model version. Set each environment variable as documented, and never paste real keys into a webpage or share them. A test request can incur charges.</p>
+<details><summary>DeepSeek direct API</summary>
+<p><a href="https://api-docs.deepseek.com/">Provider setup docs</a> · <code>DEEPSEEK_API_KEY</code></p>
+<pre style="overflow:auto;max-width:100%;padding:12px"><code>curl --fail-with-body -sS "https://api.deepseek.com/chat/completions" \
+  -H "Authorization: Bearer $DEEPSEEK_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{"model":"deepseek-flash","messages":[{"role":"user","content":"Reply with OK."}]}'</code></pre>
+<p>The official deepseek-flash alias currently serves 1214. Check choices[0].message.content for the reply.</p></details>
+<details><summary>Cloudflare Workers AI</summary>
+<p><a href="https://developers.cloudflare.com/workers-ai/get-started/rest-api/">Provider setup docs</a> · <code>CLOUDFLARE_API_TOKEN, CLOUDFLARE_ACCOUNT_ID</code></p>
+<pre style="overflow:auto;max-width:100%;padding:12px"><code>curl --fail-with-body -sS "https://api.cloudflare.com/client/v4/accounts/${CLOUDFLARE_ACCOUNT_ID}/ai/run/@cf/deepseek-ai/deepseek-v4.1-flash-1214" \
+  -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" \
+  -H "Content-Type: application/json" \
+  -d '{"messages":[{"role":"user","content":"Reply with OK."}]}'</code></pre>
+<p>Create a Workers AI API token and set your account ID. This model requires Workers Paid or prepaid AI Gateway credits. Check success and result in the response.</p></details>
+<details><summary>OpenRouter (pin Inferact vLLM)</summary>
+<p><a href="https://openrouter.ai/docs/guides/routing/provider-selection">Provider setup docs</a> · <code>OPENROUTER_API_KEY</code></p>
+<pre style="overflow:auto;max-width:100%;padding:12px"><code>curl --fail-with-body -sS "https://openrouter.ai/api/v1/chat/completions" \
+  -H "Authorization: Bearer $OPENROUTER_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{"model":"deepseek/deepseek-v4.1-flash-1214","messages":[{"role":"user","content":"Reply with OK."}],"provider":{"only":["inferact-vllm"],"allow_fallbacks":false}}'</code></pre>
+<p>Fallbacks are disabled so a differently priced route cannot take over. The request fails if this route is unavailable. Check choices[0].message.content on success.</p></details>
+<h3>Recalculate using your own volume</h3>
+<p><a href="https://tokenhubs.dev/models/deepseek-deepseek-v4-1-flash?utm_source=jxzne&amp;utm_medium=referral&amp;utm_campaign=deepseek_1214">See model costs on TokenHubs</a> · <a href="https://pypi.org/project/tokenhubs/">Install the offline CLI</a></p>
+<pre style="overflow:auto;max-width:100%;padding:12px"><code>tokenhubs est --model deepseek-flash --in 12000 --out 1200 --vol 4500 --unit month --cache 40</code></pre>
+<p class="calc-note">The CLI example uses its bundled DeepSeek direct rates, not live Cloudflare or OpenRouter prices, and does not upload logs. Requests were prepared against provider documentation; no billable calls were made. Ofox is omitted from the same-version examples because its public docs do not confirm the 1214 revision.</p>
+</section>
 </main>
 <footer><a href="../ai-pricing.html">All 25</a> · <a href="../pricing-matrix.html">Price matrix</a> · <a href="../developers.html">Developer API</a> · <a href="../../ai-pricing/deepseek.html" hreflang="zh-CN" lang="zh-CN">中文</a> · <a class="sister-footer" href="https://tokenhubs.dev/?utm_source=jxzne&utm_medium=referral&utm_campaign=footer" target="_blank" rel="noopener">tokenhubs.dev calculator</a></footer>
 
