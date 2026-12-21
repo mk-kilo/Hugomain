@@ -20,7 +20,7 @@
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="OpenAI 兼容 API 的 401、404、429 和超时怎么查 | JXZNE AI">
   <meta name="twitter:description" content="按密钥、路径、模型 id、请求频率和客户端超时排查。">
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://jxzne.com/openai-api-errors.html#webpage","url":"https://jxzne.com/openai-api-errors.html","name":"OpenAI 兼容 API 的 401、404、429 和超时怎么查 | JXZNE AI","description":"按密钥、路径、模型 id、请求频率和客户端超时排查 OpenAI 兼容 Chat Completions。","inLanguage":"zh-CN","publisher":{"@type":"Organization","name":"JXZNE AI","url":"https://jxzne.com/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://jxzne.com/"},{"@type":"ListItem","position":2,"name":"OpenAI 兼容 API 常见错误","item":"https://jxzne.com/openai-api-errors.html"}]},{"@type":"FAQPage","@id":"https://jxzne.com/openai-api-errors.html#faq","url":"https://jxzne.com/openai-api-errors.html","inLanguage":"zh-CN","mainEntity":[{"@type":"Question","name":"401 Unauthorized 先查什么？","acceptedAnswer":{"@type":"Answer","text":"确认 Authorization 是 Bearer 加一个空格再加密钥，密钥没有多余空格、换行或引号，并且这把密钥属于你填写的那个 Base URL 的账户。OpenAI 的密钥不能调用 api.ofox.ai，反过来也不行。不要把密钥贴到公开页面。"}},{"@type":"Question","name":"404 或 model not found 先查什么？","acceptedAnswer":{"@type":"Answer","text":"SDK 的根地址用 https://api.ofox.ai/v1，不要再加 /chat/completions。curl 的完整地址只含一次 /chat/completions。模型 id 必须来自该服务商的目录，例如 openai/gpt-5.4。只提供 Responses 的模型用 Chat Completions 去调，也可能是 404。"}},{"@type":"Question","name":"429 是不是表示价格不对？","acceptedAnswer":{"@type":"Answer","text":"不是。429 表示服务端要求降低频率或当前容量不足。先降低并发，并在响应有 Retry-After 时按那个秒数等待。余额问题看服务商控制台，本页不指定 Ofox 的欠费状态码。"}},{"@type":"Question","name":"超时是不是服务端的一种 HTTP 状态？","acceptedAnswer":{"@type":"Answer","text":"多数时候是客户端先断开。先分清客户端 timeout 和 HTTP 408 或 504。官方 SDK 可以调大 timeout，本页不给固定秒数。需要边生成边返回时，Chat Completions 有 stream 字段。"}}]}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://jxzne.com/openai-api-errors.html#webpage","url":"https://jxzne.com/openai-api-errors.html","name":"OpenAI 兼容 API 的 401、404、429 和超时怎么查 | JXZNE AI","description":"按密钥、路径、模型 id、请求频率和客户端超时排查 OpenAI 兼容 Chat Completions。","inLanguage":"zh-CN","publisher":{"@type":"Organization","name":"JXZNE AI","url":"https://jxzne.com/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://jxzne.com/"},{"@type":"ListItem","position":2,"name":"OpenAI 兼容 API 常见错误","item":"https://jxzne.com/openai-api-errors.html"}]},{"@type":"FAQPage","@id":"https://jxzne.com/openai-api-errors.html#faq","url":"https://jxzne.com/openai-api-errors.html","inLanguage":"zh-CN","mainEntity":[{"@type":"Question","name":"401 Unauthorized 先查什么？","acceptedAnswer":{"@type":"Answer","text":"确认 Authorization 是 Bearer 加一个空格再加密钥，密钥没有多余空格、换行或引号，并且这把密钥属于你填写的那个 Base URL 的账户。OpenAI 的密钥不能调用 api.ofox.io，反过来也不行。不要把密钥贴到公开页面。"}},{"@type":"Question","name":"404 或 model not found 先查什么？","acceptedAnswer":{"@type":"Answer","text":"SDK 的根地址用 https://api.ofox.io/v1，不要再加 /chat/completions。curl 的完整地址只含一次 /chat/completions。模型 id 必须来自该服务商的目录，例如 openai/gpt-5.4。只提供 Responses 的模型用 Chat Completions 去调，也可能是 404。"}},{"@type":"Question","name":"429 是不是表示价格不对？","acceptedAnswer":{"@type":"Answer","text":"不是。429 表示服务端要求降低频率或当前容量不足。先降低并发，并在响应有 Retry-After 时按那个秒数等待。余额问题看服务商控制台，本页不指定 Ofox 的欠费状态码。"}},{"@type":"Question","name":"超时是不是服务端的一种 HTTP 状态？","acceptedAnswer":{"@type":"Answer","text":"多数时候是客户端先断开。先分清客户端 timeout 和 HTTP 408 或 504。官方 SDK 可以调大 timeout，本页不给固定秒数。需要边生成边返回时，Chat Completions 有 stream 字段。"}}]}]}</script>
 </head>
 <body>
 <header class="nav">
@@ -43,7 +43,7 @@
   <section class="pricing-hub-hero">
     <span class="kicker">API ERRORS</span>
     <h1>401、404、429 和超时，按这个顺序查</h1>
-    <p>下面说的是 OpenAI 兼容的 Chat Completions：根地址 <code>https://api.ofox.ai/v1</code>，方法路径 <code>/chat/completions</code>。先看响应里的 HTTP 状态和正文，再改客户端。本站没有一份“Ofox 专属错误码表”，也不给一个推荐的等待秒数。冒烟调用仍是待实测。</p>
+    <p>下面说的是 OpenAI 兼容的 Chat Completions：根地址 <code>https://api.ofox.io/v1</code>，方法路径 <code>/chat/completions</code>。先看响应里的 HTTP 状态和正文，再改客户端。本站没有一份“Ofox 专属错误码表”，也不给一个推荐的等待秒数。冒烟调用仍是待实测。</p>
   </section>
 
   <section class="pricing-hub-section" id="401">
@@ -52,7 +52,7 @@
     <ol class="step-list">
       <li>请求头是 <code>Authorization: Bearer</code>，然后一个空格，然后密钥。不要写成 <code>Bearer Bearer</code>，不要给密钥加引号。</li>
       <li>粘贴时去掉首尾空格和换行。从网页复制密钥时，末尾经常多一个换行。</li>
-      <li>密钥必须属于你填写的那个根地址。发给 <code>api.openai.com</code> 的密钥不能调用 <code>api.ofox.ai</code>，反过来也不行。</li>
+      <li>密钥必须属于你填写的那个根地址。发给 <code>api.openai.com</code> 的密钥不能调用 <code>api.ofox.io</code>，反过来也不行。</li>
       <li>到签发这把密钥的控制台确认它没有被撤销，并且账户允许调用。</li>
     </ol>
     <p>不要把密钥贴到本站、工单、聊天记录或 Git 仓库。示例里只应出现 <code>YOUR_API_KEY</code> 或环境变量。</p>
@@ -66,16 +66,16 @@
         <caption>路径只写一次。SDK 和 curl 的写法不同。</caption>
         <thead><tr><th>客户端</th><th>应该写成</th><th>容易 404 的写法</th></tr></thead>
         <tbody>
-          <tr><td>Python <code>base_url</code> / Node <code>baseURL</code></td><td><code>https://api.ofox.ai/v1</code></td><td>根地址里已经带了 <code>/chat/completions</code>，SDK 会再接一次</td></tr>
-          <tr><td>curl</td><td><code>https://api.ofox.ai/v1/chat/completions</code></td><td>只写到 <code>/v1</code>，或把路径写了两次</td></tr>
+          <tr><td>Python <code>base_url</code> / Node <code>baseURL</code></td><td><code>https://api.ofox.io/v1</code></td><td>根地址里已经带了 <code>/chat/completions</code>，SDK 会再接一次</td></tr>
+          <tr><td>curl</td><td><code>https://api.ofox.io/v1/chat/completions</code></td><td>只写到 <code>/v1</code>，或把路径写了两次</td></tr>
         </tbody>
       </table>
     </div>
     <p>模型 id 用目录里的完整字符串。本站示例用 <code>openai/gpt-5.4</code>，因为 2026-11-12 的公开目录包含这个 id，不包含 <code>openai/gpt-5.6</code>。短名字或你记得的旧名字都不算数。用 <a href="list-openai-models.html">GET /v1/models</a> 核对。</p>
-    <p>协议也不要混。本仓库记录的 Ofox 文档说明是：<code>openai/gpt-5.4-pro</code> 和 Codex 系列只走 Responses API。对它们发 Chat Completions，可能就是 404。以 Ofox 当期文档为准：<a href="https://ofox.ai/docs/api/openai/chat-completions" target="_blank" rel="noopener noreferrer">Chat Completions</a>。调用示例在 <a href="openai-compatible-api.html">Python / Node / curl</a>。</p>
+    <p>协议也不要混。本仓库记录的 Ofox 文档说明是：<code>openai/gpt-5.4-pro</code> 和 Codex 系列只走 Responses API。对它们发 Chat Completions，可能就是 404。以 Ofox 当期文档为准：<a href="https://ofox.io/docs/api/openai/chat-completions" target="_blank" rel="noopener noreferrer">Chat Completions</a>。调用示例在 <a href="openai-compatible-api.html">Python / Node / curl</a>。</p>
   </section>
 
-  <aside class="context-cta"><h2>一个 OpenAI 兼容根地址</h2><p>Ofox 的 <a href="https://ofox.ai/docs/api/openai/chat-completions" target="_blank" rel="noopener noreferrer">Chat Completions 文档</a>把根地址写成 <code>https://api.ofox.ai/v1</code>。<a href="https://ofox.ai/docs/develop/observability/pricing" target="_blank" rel="noopener noreferrer">计费说明</a>写的是按量付费：按实际用量结算，没有月费套餐。本站 <a href="ofox-public-prices.json">ofox-public-prices.json</a>（刷新于 2026-11-22）里的模型 id 带有不止一个提供商前缀。这里没有记录到一次已通过的付费调用。</p><p><a class="btn btn-primary" href="https://ofox.ai/x/jtoken" target="_blank" rel="sponsored noopener" data-cta="zh-errors-mid" data-cta-position="mid-article" data-outbound="affiliate">获取 Ofox API Key</a> <span class="affiliate-disclosure">本站参与 Ofox 合作伙伴计划与阿里云云大使，通过对应链接注册或消费可能获得佣金</span></p></aside><section class="pricing-hub-section" id="429">
+  <aside class="context-cta"><h2>一个 OpenAI 兼容根地址</h2><p>Ofox 的 <a href="https://ofox.io/docs/api/openai/chat-completions" target="_blank" rel="noopener noreferrer">Chat Completions 文档</a>把根地址写成 <code>https://api.ofox.io/v1</code>。<a href="https://ofox.io/docs/develop/observability/pricing" target="_blank" rel="noopener noreferrer">计费说明</a>写的是按量付费：按实际用量结算，没有月费套餐。本站 <a href="ofox-public-prices.json">ofox-public-prices.json</a>（刷新于 2026-11-22）里的模型 id 带有不止一个提供商前缀。这里没有记录到一次已通过的付费调用。</p><p><a class="btn btn-primary" href="https://ofox.io/x/jtoken" target="_blank" rel="sponsored noopener" data-cta="zh-errors-mid" data-cta-position="mid-article" data-outbound="affiliate">获取 Ofox API Key</a> <span class="affiliate-disclosure">本站参与 Ofox 合作伙伴计划与阿里云云大使，通过对应链接注册或消费可能获得佣金</span></p></aside><section class="pricing-hub-section" id="429">
     <h2>429</h2>
     <p>429 表示服务端要求你降低请求频率，或者当前容量不够。它不是一张价目，也不能从这里读出“贵了多少”。</p>
     <ol class="step-list">
@@ -90,11 +90,11 @@
     <p>多数“超时”是客户端先放弃，不是服务端返回的 HTTP 状态。先看报错来自哪里。</p>
     <ol class="step-list">
       <li>客户端库写 timeout：这是你的等待上限短于这次生成。官方 OpenAI SDK 的构造参数里有 <code>timeout</code>（Python 与 Node 都有）。把它调到这次回答需要的时间以上。本页不写一个固定秒数。</li>
-      <li>HTTP 408 或 504：这是链路上的状态。先确认根地址能打开，再看你和 <code>api.ofox.ai</code> 之间的网络。本站没有一份延迟表。</li>
+      <li>HTTP 408 或 504：这是链路上的状态。先确认根地址能打开，再看你和 <code>api.ofox.io</code> 之间的网络。本站没有一份延迟表。</li>
       <li>长回答看起来像卡住：Chat Completions 请求体可以带 <code>stream: true</code>，服务端按块返回。这是协议字段，不是本站测得的加速数字。</li>
     </ol>
     <div class="snippet"><div>只说明字段位置 · 不是已测通的调用<button class="copy-code" type="button" data-copy="timeout-snippet">复制</button></div><pre id="timeout-snippet"><code>client = OpenAI(
-    base_url="https://api.ofox.ai/v1",
+    base_url="https://api.ofox.io/v1",
     api_key="YOUR_API_KEY",
     timeout=YOUR_LIMIT_SECONDS,
 )
@@ -111,11 +111,11 @@ response = client.chat.completions.create(
     <h2>常见错误</h2>
     <details open>
       <summary>401 Unauthorized 先查什么？</summary>
-      <p>确认 <code>Authorization</code> 是 <code>Bearer</code> 加一个空格再加密钥，密钥没有多余空格、换行或引号，并且这把密钥属于你填写的那个 Base URL 的账户。OpenAI 的密钥不能调用 <code>api.ofox.ai</code>，反过来也不行。不要把密钥贴到公开页面。</p>
+      <p>确认 <code>Authorization</code> 是 <code>Bearer</code> 加一个空格再加密钥，密钥没有多余空格、换行或引号，并且这把密钥属于你填写的那个 Base URL 的账户。OpenAI 的密钥不能调用 <code>api.ofox.io</code>，反过来也不行。不要把密钥贴到公开页面。</p>
     </details>
     <details>
       <summary>404 或 model not found 先查什么？</summary>
-      <p>SDK 的根地址用 <code>https://api.ofox.ai/v1</code>，不要再加 <code>/chat/completions</code>。curl 的完整地址只含一次 <code>/chat/completions</code>。模型 id 必须来自该服务商的目录，例如 <code>openai/gpt-5.4</code>。只提供 Responses 的模型用 Chat Completions 去调，也可能是 404。</p>
+      <p>SDK 的根地址用 <code>https://api.ofox.io/v1</code>，不要再加 <code>/chat/completions</code>。curl 的完整地址只含一次 <code>/chat/completions</code>。模型 id 必须来自该服务商的目录，例如 <code>openai/gpt-5.4</code>。只提供 Responses 的模型用 Chat Completions 去调，也可能是 404。</p>
     </details>
     <details>
       <summary>429 是不是表示价格不对？</summary>
@@ -131,7 +131,7 @@ response = client.chat.completions.create(
     <p class="calc-note">工具侧的短说明仍在 <a href="guides.html#troubleshoot">配置教程</a>。编程工具和这里的 HTTP 调用不是同一条路径。模型 id：<a href="list-openai-models.html">列表接口</a>。请求形状：<a href="openai-compatible-api.html">Python / Node / curl</a>。</p>
     <h2>密钥本身要先能签发</h2>
     <p>401 有时只是因为还没有这把密钥。账号在 Ofox 创建。</p>
-    <p><a class="btn btn-primary" href="https://ofox.ai/x/jtoken" target="_blank" rel="sponsored noopener" data-cta="primary" data-cta-position="after-answer" data-outbound="affiliate">获取 Ofox API Key</a><span class="affiliate-disclosure">本站参与 Ofox 合作伙伴计划与阿里云云大使，通过对应链接注册或消费可能获得佣金</span></p>
+    <p><a class="btn btn-primary" href="https://ofox.io/x/jtoken" target="_blank" rel="sponsored noopener" data-cta="primary" data-cta-position="after-answer" data-outbound="affiliate">获取 Ofox API Key</a><span class="affiliate-disclosure">本站参与 Ofox 合作伙伴计划与阿里云云大使，通过对应链接注册或消费可能获得佣金</span></p>
     <p class="affiliate-note">赞助披露：这是 Ofox 联盟／推荐链接。符合条件的注册或消费可能为 JXZNE 带来佣金。本页不把某一次报错写成已复现的 Ofox 缺陷。本站同时参与 Ofox 合作伙伴计划与阿里云云大使。</p>
   </section>
 </main>

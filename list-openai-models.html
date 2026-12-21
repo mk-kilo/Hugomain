@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>怎么查 OpenAI 兼容接口的模型 id | JXZNE AI</title>
-  <meta name="description" content="用 GET https://api.ofox.ai/v1/models 读取模型 id，再原样放进 chat completions 的 model 字段。本页不粘贴会过期的价目。">
+  <meta name="description" content="用 GET https://api.ofox.io/v1/models 读取模型 id，再原样放进 chat completions 的 model 字段。本页不粘贴会过期的价目。">
   <link rel="canonical" href="https://jxzne.com/list-openai-models.html">
   <link rel="alternate" hreflang="zh-CN" href="https://jxzne.com/list-openai-models.html">
   <link rel="alternate" hreflang="en" href="https://jxzne.com/en/list-openai-models.html">
@@ -15,12 +15,12 @@
   <meta property="og:locale" content="zh_CN">
   <meta property="og:locale:alternate" content="en_US">
   <meta property="og:title" content="怎么查 OpenAI 兼容接口的模型 id | JXZNE AI">
-  <meta property="og:description" content="用 GET https://api.ofox.ai/v1/models 读取模型 id，再原样放进 model 字段。">
+  <meta property="og:description" content="用 GET https://api.ofox.io/v1/models 读取模型 id，再原样放进 model 字段。">
   <meta property="og:url" content="https://jxzne.com/list-openai-models.html">
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="怎么查 OpenAI 兼容接口的模型 id | JXZNE AI">
   <meta name="twitter:description" content="用模型列表接口读取 id，再原样放进 model 字段。">
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://jxzne.com/list-openai-models.html#webpage","url":"https://jxzne.com/list-openai-models.html","name":"怎么查 OpenAI 兼容接口的模型 id | JXZNE AI","description":"用 GET https://api.ofox.ai/v1/models 读取模型 id，再原样放进 model 字段。","inLanguage":"zh-CN","publisher":{"@type":"Organization","name":"JXZNE AI","url":"https://jxzne.com/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://jxzne.com/"},{"@type":"ListItem","position":2,"name":"怎么查模型 id","item":"https://jxzne.com/list-openai-models.html"}]},{"@type":"FAQPage","@id":"https://jxzne.com/list-openai-models.html#faq","url":"https://jxzne.com/list-openai-models.html","inLanguage":"zh-CN","mainEntity":[{"@type":"Question","name":"模型 id 写在响应的哪里？","acceptedAnswer":{"@type":"Answer","text":"OpenAI 兼容的列表响应里，每个模型对象的 id 字段就是调用时要原样填写的字符串。不要用展示名称代替 id。"}},{"@type":"Question","name":"仓库里的 ofox-public-prices.json 能不能当当前目录？","acceptedAnswer":{"@type":"Answer","text":"不能。那是某一次未登录读取的观察，文件里写了时间。当前 id 以 GET https://api.ofox.ai/v1/models 的当场响应为准。没有文本单价的模型在那份文件里不会被补上一个数字。"}}]}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://jxzne.com/list-openai-models.html#webpage","url":"https://jxzne.com/list-openai-models.html","name":"怎么查 OpenAI 兼容接口的模型 id | JXZNE AI","description":"用 GET https://api.ofox.io/v1/models 读取模型 id，再原样放进 model 字段。","inLanguage":"zh-CN","publisher":{"@type":"Organization","name":"JXZNE AI","url":"https://jxzne.com/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://jxzne.com/"},{"@type":"ListItem","position":2,"name":"怎么查模型 id","item":"https://jxzne.com/list-openai-models.html"}]},{"@type":"FAQPage","@id":"https://jxzne.com/list-openai-models.html#faq","url":"https://jxzne.com/list-openai-models.html","inLanguage":"zh-CN","mainEntity":[{"@type":"Question","name":"模型 id 写在响应的哪里？","acceptedAnswer":{"@type":"Answer","text":"OpenAI 兼容的列表响应里，每个模型对象的 id 字段就是调用时要原样填写的字符串。不要用展示名称代替 id。"}},{"@type":"Question","name":"仓库里的 ofox-public-prices.json 能不能当当前目录？","acceptedAnswer":{"@type":"Answer","text":"不能。那是某一次未登录读取的观察，文件里写了时间。当前 id 以 GET https://api.ofox.io/v1/models 的当场响应为准。没有文本单价的模型在那份文件里不会被补上一个数字。"}}]}]}</script>
 </head>
 <body>
 <header class="nav">
@@ -43,13 +43,13 @@
   <section class="pricing-hub-hero">
     <span class="kicker">MODEL IDS</span>
     <h1>调用前，先从目录里抄模型 id</h1>
-    <p>OpenAI 兼容接口的模型列表是 <code>GET {根地址}/models</code>。Ofox 的根地址是 <code>https://api.ofox.ai/v1</code>，所以列表地址是 <code>https://api.ofox.ai/v1/models</code>。你要放进 <code>model</code> 字段的，是响应里每个对象的 <code>id</code>，不是宣传页上的商品名。</p>
+    <p>OpenAI 兼容接口的模型列表是 <code>GET {根地址}/models</code>。Ofox 的根地址是 <code>https://api.ofox.io/v1</code>，所以列表地址是 <code>https://api.ofox.io/v1/models</code>。你要放进 <code>model</code> 字段的，是响应里每个对象的 <code>id</code>，不是宣传页上的商品名。</p>
   </section>
 
   <section class="pricing-hub-section">
     <h2>读一次列表</h2>
     <p>本仓库的 <code>scripts/fetch_ofox_public_prices.py</code> 不带密钥请求这个地址，并且只在 HTTP 200 和可用的 JSON 列表时才写入观察文件。服务商以后若改为必须带密钥，就加上与聊天接口相同的 <code>Authorization: Bearer</code>。现在不要假设未登录读取永远可用。</p>
-    <div class="snippet"><div>curl · 不把密钥写进命令<button class="copy-code" type="button" data-copy="models-snippet">复制</button></div><pre id="models-snippet"><code>curl https://api.ofox.ai/v1/models</code></pre></div>
+    <div class="snippet"><div>curl · 不把密钥写进命令<button class="copy-code" type="button" data-copy="models-snippet">复制</button></div><pre id="models-snippet"><code>curl https://api.ofox.io/v1/models</code></pre></div>
     <p>在返回的 JSON 里找 <code>data</code> 数组。每一项的 <code>id</code> 是调用字符串。若该项还带有端点或价格字段，那是该次响应自己的内容；本页不转抄，以免变成一份过期价目。</p>
   </section>
 
@@ -72,7 +72,7 @@
     </details>
     <details>
       <summary>仓库里的 ofox-public-prices.json 能不能当当前目录？</summary>
-      <p>不能。那是某一次未登录读取的观察，文件里写了时间。当前 id 以 <code>GET https://api.ofox.ai/v1/models</code> 的当场响应为准。没有文本单价的模型在那份文件里不会被补上一个数字。</p>
+      <p>不能。那是某一次未登录读取的观察，文件里写了时间。当前 id 以 <code>GET https://api.ofox.io/v1/models</code> 的当场响应为准。没有文本单价的模型在那份文件里不会被补上一个数字。</p>
     </details>
   </section>
 
@@ -80,7 +80,7 @@
     <p class="calc-note">选完 id 之后：<a href="cheaper-model-by-task.html">按任务比较费用</a> · <a href="api-cost-calculator.html">把单价填进月费计算器</a> · <a href="developers.html#price-compare">同一模型的官方价和 Ofox 价</a></p>
     <h2>目录看完，密钥仍要单独签发</h2>
     <p>列表能告诉你 id。真正调用还要一把这个根地址的密钥。</p>
-    <p><a class="btn btn-primary" href="https://ofox.ai/x/jtoken" target="_blank" rel="sponsored noopener" data-cta="primary" data-cta-position="after-answer" data-outbound="affiliate">获取 Ofox API Key</a><span class="affiliate-disclosure">本站参与 Ofox 合作伙伴计划与阿里云云大使，通过对应链接注册或消费可能获得佣金</span></p>
+    <p><a class="btn btn-primary" href="https://ofox.io/x/jtoken" target="_blank" rel="sponsored noopener" data-cta="primary" data-cta-position="after-answer" data-outbound="affiliate">获取 Ofox API Key</a><span class="affiliate-disclosure">本站参与 Ofox 合作伙伴计划与阿里云云大使，通过对应链接注册或消费可能获得佣金</span></p>
     <p class="affiliate-note">赞助披露：这是 Ofox 联盟／推荐链接。符合条件的注册或消费可能为 JXZNE 带来佣金。目录内容以 Ofox 当场响应为准。本站同时参与 Ofox 合作伙伴计划与阿里云云大使。</p>
   </section>
 </main>

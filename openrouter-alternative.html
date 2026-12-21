@@ -42,7 +42,7 @@
     <span class="kicker">AS OF 2026-11-23</span>
     <h1>Ofox 与 OpenRouter</h1>
     <p>这一页只比较三件事：API 兼容、模型覆盖、付款和计价方式。材料来自 2026-11-23 打开的公开页面，以及仓库里 2026-11-26 的 Ofox 未登录目录快照。没有核对到的格子写“未验证”。本页不计算“你能省下多少”。</p>
-    <p class="calc-note">这是 HTTP API 的对照。本页不说 Cursor、Claude Code 或 Codex 可以连上 Ofox 或 OpenRouter。Ofox 自己的 Cursor 说明（查阅于 2026-11-26）把直接接入标为不合适：<a href="https://ofox.ai/docs/integrations/cursor" target="_blank" rel="noopener noreferrer">Ofox Cursor 文档</a>。</p>
+    <p class="calc-note">这是 HTTP API 的对照。本页不说 Cursor、Claude Code 或 Codex 可以连上 Ofox 或 OpenRouter。Ofox 自己的 Cursor 说明（查阅于 2026-11-26）把直接接入标为不合适：<a href="https://ofox.io/docs/integrations/cursor" target="_blank" rel="noopener noreferrer">Ofox Cursor 文档</a>。</p>
   </section><aside class="sister-cta"><p><a href="https://tokenhubs.dev/?utm_source=jxzne&utm_medium=referral&utm_campaign=openrouter-alternative" target="_blank" rel="noopener">算一下你的月成本 → tokenhubs.dev 计算器</a></p></aside>
 
   <section class="pricing-hub-section">
@@ -54,27 +54,27 @@
         <tbody>
           <tr>
             <td>OpenAI SDK 根地址</td>
-            <td><code>base_url</code> / <code>baseURL</code> 为 <code>https://api.ofox.ai/v1</code>。Chat Completions 与 Responses 两页都有 Python 和 TypeScript 示例。</td>
+            <td><code>base_url</code> / <code>baseURL</code> 为 <code>https://api.ofox.io/v1</code>。Chat Completions 与 Responses 两页都有 Python 和 TypeScript 示例。</td>
             <td>Quickstart 的 “Using the OpenAI SDK” 把 <code>baseURL</code> / <code>base_url</code> 写成 <code>https://openrouter.ai/api/v1</code>。</td>
           </tr>
           <tr>
             <td>Chat Completions</td>
-            <td><code>POST https://api.ofox.ai/v1/chat/completions</code>。该页列出 <code>model</code>、<code>messages</code>，并写了流式和 Function Calling。</td>
+            <td><code>POST https://api.ofox.io/v1/chat/completions</code>。该页列出 <code>model</code>、<code>messages</code>，并写了流式和 Function Calling。</td>
             <td>API reference overview 写支持 <code>POST /api/v1/chat/completions</code>，示例地址是 <code>https://openrouter.ai/api/v1/chat/completions</code>。</td>
           </tr>
           <tr>
             <td>Responses</td>
-            <td><code>POST https://api.ofox.ai/v1/responses</code>。该页把它标为推荐给新项目的接口，并写了 Function Calling 和流式。</td>
+            <td><code>POST https://api.ofox.io/v1/responses</code>。该页把它标为推荐给新项目的接口，并写了 Function Calling 和流式。</td>
             <td>Quickstart 的请求示例指向 <code>https://openrouter.ai/api/v1/responses</code>。同一页也用 OpenAI SDK 的 <code>responses.create</code>。</td>
           </tr>
           <tr>
             <td>Anthropic Messages</td>
-            <td>文档页写了 <code>POST https://api.ofox.ai/anthropic/v1/messages</code>，以及 Anthropic SDK 的 <code>base_url</code> <code>https://api.ofox.ai/anthropic</code>。<code>ofox-smoke-status.json</code> 的 <code>anthropic_messages</code> 在 2026-11-26 记为通过，HTTP 200。那次调用不启动 Claude Code。</td>
+            <td>文档页写了 <code>POST https://api.ofox.io/anthropic/v1/messages</code>，以及 Anthropic SDK 的 <code>base_url</code> <code>https://api.ofox.io/anthropic</code>。<code>ofox-smoke-status.json</code> 的 <code>anthropic_messages</code> 在 2026-11-26 记为通过，HTTP 200。那次调用不启动 Claude Code。</td>
             <td>未验证。2026-11-23 读到的 Quickstart、定价页和 API overview 没有确认一个 Anthropic 原生 Messages 地址。</td>
           </tr>
           <tr>
             <td>Gemini 原生接口</td>
-            <td><a href="https://ofox.ai/docs/api" target="_blank" rel="noopener noreferrer">Ofox API 概览</a>（Last updated on November 26, 2026）把 Gemini 原生基址写成 <code>https://api.ofox.ai/gemini</code>。本站冒烟文件没有这条记录。</td>
+            <td><a href="https://ofox.io/docs/api" target="_blank" rel="noopener noreferrer">Ofox API 概览</a>（Last updated on November 26, 2026）把 Gemini 原生基址写成 <code>https://api.ofox.io/gemini</code>。本站冒烟文件没有这条记录。</td>
             <td>未验证。</td>
           </tr>
           <tr>
@@ -90,7 +90,7 @@
 
   <section class="pricing-hub-section">
     <h2>模型覆盖</h2>
-    <p>Ofox 这边用的是仓库文件 <a href="ofox-public-prices.json">ofox-public-prices.json</a>。来源是未登录的 <code>GET https://api.ofox.ai/v1/models</code>，<code>fetchedAt</code> 为 <strong>2026-11-26T13:01:30+00:00</strong>。<code>catalogCount</code> 是 135，表示那次响应里的模型条数。其中 114 个带有可用的文本输入和输出单价，列在 <code>models</code> 里。没有文本单价的模型没有被补一个数字，也没有出现在这个列表里。</p>
+    <p>Ofox 这边用的是仓库文件 <a href="ofox-public-prices.json">ofox-public-prices.json</a>。来源是未登录的 <code>GET https://api.ofox.io/v1/models</code>，<code>fetchedAt</code> 为 <strong>2026-11-26T13:01:30+00:00</strong>。<code>catalogCount</code> 是 135，表示那次响应里的模型条数。其中 114 个带有可用的文本输入和输出单价，列在 <code>models</code> 里。没有文本单价的模型没有被补一个数字，也没有出现在这个列表里。</p>
     <p>这 114 个 id 的前缀数量是：openai 32、google 18、qwen 12、anthropic 11、z-ai 10、deepseek 6、volcengine 6、microsoft 5、moonshotai 5、x-ai 5、minimax 3、typesafe 1。这只说明那次快照里有这些前缀，不说明每个 id 在你调用时仍然在售，也不说明和 OpenRouter 的目录重合了多少。重合部分未验证。</p>
     <p>Ofox 更新日志 v1.0.0 写“100+ models”。那是他们的产品说明。上面的 135 和 114 是这次文件里的数，不是把宣传页上的 “100+” 再加一个新数字。</p>
     <p>OpenRouter 定价页在 2026-11-23 写着：Standard 和 Business 为 “600+ models”、“80+ providers”；Free 为 “25+ free models”、“4 free providers”。这是他们页面上的标注。本站没有下载 OpenRouter 的模型列表，所以没有自己数过。</p>
@@ -136,7 +136,7 @@
     <ul class="checklist">
       <li>任何一个模型 id 是否同时出现在两边的当前目录里。</li>
       <li>OpenRouter 有没有 Anthropic 或 Gemini 的原生接口。</li>
-      <li>Gemini 原生接口的一次本站调用。API 概览写出了基址 <code>https://api.ofox.ai/gemini</code>，冒烟文件没有这项记录。</li>
+      <li>Gemini 原生接口的一次本站调用。API 概览写出了基址 <code>https://api.ofox.io/gemini</code>，冒烟文件没有这项记录。</li>
       <li>把 2026-11-26 的三次协议冒烟写成可用性承诺。状态文件只记录那三次 HTTP 结果。OpenRouter 仍没有本站调用记录。Gemini 原生、Codex、Claude Code、Cursor 不在通过记录里。</li>
       <li>返还、3 美元赠额、0% 平台费是否和你结账时的页面一致。</li>
       <li>Cursor、Claude Code、Codex 能否使用其中任何一家。本页不提供这些工具的配置。</li>
@@ -146,12 +146,12 @@
   <section class="pricing-hub-section">
     <h2>来源（查阅日 2026-11-23）</h2>
     <ul class="checklist">
-      <li><a href="https://ofox.ai/docs/api/openai/chat-completions" target="_blank" rel="noopener noreferrer">Ofox Chat Completions</a></li>
-      <li><a href="https://ofox.ai/docs/api/openai/responses" target="_blank" rel="noopener noreferrer">Ofox Responses</a></li>
-      <li><a href="https://ofox.ai/docs/api/anthropic/messages" target="_blank" rel="noopener noreferrer">Ofox Anthropic Messages</a></li>
-      <li><a href="https://ofox.ai/docs/develop/observability/pricing" target="_blank" rel="noopener noreferrer">Ofox 计费说明</a>（页面写更新于 November 23, 2026）</li>
-      <li><a href="https://ofox.ai/docs/changelog" target="_blank" rel="noopener noreferrer">Ofox 更新日志</a>（v1.0.0、v1.0.39、v1.0.54）</li>
-      <li><a href="https://ofox.ai/docs/integrations/cursor" target="_blank" rel="noopener noreferrer">Ofox Cursor 说明</a>（查阅于 2026-11-26）</li>
+      <li><a href="https://ofox.io/docs/api/openai/chat-completions" target="_blank" rel="noopener noreferrer">Ofox Chat Completions</a></li>
+      <li><a href="https://ofox.io/docs/api/openai/responses" target="_blank" rel="noopener noreferrer">Ofox Responses</a></li>
+      <li><a href="https://ofox.io/docs/api/anthropic/messages" target="_blank" rel="noopener noreferrer">Ofox Anthropic Messages</a></li>
+      <li><a href="https://ofox.io/docs/develop/observability/pricing" target="_blank" rel="noopener noreferrer">Ofox 计费说明</a>（页面写更新于 November 23, 2026）</li>
+      <li><a href="https://ofox.io/docs/changelog" target="_blank" rel="noopener noreferrer">Ofox 更新日志</a>（v1.0.0、v1.0.39、v1.0.54）</li>
+      <li><a href="https://ofox.io/docs/integrations/cursor" target="_blank" rel="noopener noreferrer">Ofox Cursor 说明</a>（查阅于 2026-11-26）</li>
       <li><a href="ofox-public-prices.json">ofox-public-prices.json</a>，fetchedAt 2026-11-26T13:01:30+00:00</li>
       <li><a href="https://openrouter.ai/docs/quickstart" target="_blank" rel="noopener noreferrer">OpenRouter Quickstart</a></li>
       <li><a href="https://openrouter.ai/docs/api-reference/overview" target="_blank" rel="noopener noreferrer">OpenRouter API overview</a></li>
@@ -163,7 +163,7 @@
   <section class="pricing-hub-section">
     <h2>要调用时再去开户</h2>
     <p>账号、充值和密钥都在 Ofox。这一页的表格不是报价。</p>
-    <p><a class="btn btn-primary" href="https://ofox.ai/x/jtoken" target="_blank" rel="sponsored noopener" data-cta="zh-openrouter-alt" data-cta-position="after-answer" data-outbound="affiliate">获取 Ofox API Key</a> <span class="affiliate-disclosure">本站参与 Ofox 合作伙伴计划与阿里云云大使，通过对应链接注册或消费可能获得佣金</span></p>
+    <p><a class="btn btn-primary" href="https://ofox.io/x/jtoken" target="_blank" rel="sponsored noopener" data-cta="zh-openrouter-alt" data-cta-position="after-answer" data-outbound="affiliate">获取 Ofox API Key</a> <span class="affiliate-disclosure">本站参与 Ofox 合作伙伴计划与阿里云云大使，通过对应链接注册或消费可能获得佣金</span></p>
     <p class="affiliate-note">赞助披露：这是 Ofox 联盟／推荐链接。符合条件的注册或消费可能为 JXZNE 带来佣金。OpenRouter 的链接不是联盟链接。本站同时参与 Ofox 合作伙伴计划与阿里云云大使。</p>
   </section>
 </main>

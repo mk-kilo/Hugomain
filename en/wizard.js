@@ -29,7 +29,7 @@ function render() {
    detail=third
      ? 'Ofox’s own notice says not to connect Cursor directly. You can run a separately configured Codex CLI or Claude Code in Cursor’s terminal. API credit is not a Cursor Pro subscription.'
      : 'Open Cursor Settings → Models and read which API keys the current version accepts. Third-party endpoints are limited.';
-   code='# Cursor UI\n# 1. Cursor Settings → Models\n# 2. Pick a provider the official docs support\n# 3. Check whether a custom base URL is supported\n# 4. Verify the key, then test the actions you use\n# Ofox direct Cursor use: see https://ofox.ai/docs/integrations/cursor';
+   code='# Cursor UI\n# 1. Cursor Settings → Models\n# 2. Pick a provider the official docs support\n# 3. Check whether a custom base URL is supported\n# 4. Verify the key, then test the actions you use\n# Ofox direct Cursor use: see https://ofox.io/docs/integrations/cursor';
  }
  $('wizard-status').textContent=title;
  $('wizard-description').textContent=detail+(third?' JXZNE has not completed a real Ofox compatibility test. Do not top up on the basis of this helper alone.':'');

@@ -55,10 +55,10 @@
       <li>打开服务商当前的价目页，抄下这两个 id 的输入单价和输出单价，单位是每百万 token。缓存、批处理和长上下文如果另计价，单独记下来，不要并进一个“更便宜”。</li>
       <li>把每月 token 填进 <a href="api-cost-calculator.html">月费计算器</a>。计算器可以从带日期的 Ofox 公开目录预填一个方案的单价；另一个方案和任何官方标价仍要你自己填。没填的单价不会被算进去。差额只是减法，不是省下的百分比。</li>
     </ol>
-    <p>原厂价目可以从这些页面抄，抄的时候以你打开的那一版为准：<a href="https://openai.com/api/pricing/" target="_blank" rel="noopener noreferrer">OpenAI</a> · <a href="https://platform.claude.com/docs/en/about-claude/pricing" target="_blank" rel="noopener noreferrer">Anthropic</a> · <a href="https://ai.google.dev/gemini-api/docs/pricing" target="_blank" rel="noopener noreferrer">Gemini</a>。Ofox 侧看他们的 <a href="https://ofox.ai/docs/develop/observability/pricing" target="_blank" rel="noopener noreferrer">计费说明</a> 和 <a href="https://api.ofox.ai/v1/models" target="_blank" rel="noopener noreferrer">当场目录</a>。同一模型、官方对 Ofox 的比较在 <a href="developers.html#price-compare">开发者页</a>，那里也不会在缺单价时声称省钱。</p>
+    <p>原厂价目可以从这些页面抄，抄的时候以你打开的那一版为准：<a href="https://openai.com/api/pricing/" target="_blank" rel="noopener noreferrer">OpenAI</a> · <a href="https://platform.claude.com/docs/en/about-claude/pricing" target="_blank" rel="noopener noreferrer">Anthropic</a> · <a href="https://ai.google.dev/gemini-api/docs/pricing" target="_blank" rel="noopener noreferrer">Gemini</a>。Ofox 侧看他们的 <a href="https://ofox.io/docs/develop/observability/pricing" target="_blank" rel="noopener noreferrer">计费说明</a> 和 <a href="https://api.ofox.io/v1/models" target="_blank" rel="noopener noreferrer">当场目录</a>。同一模型、官方对 Ofox 的比较在 <a href="developers.html#price-compare">开发者页</a>，那里也不会在缺单价时声称省钱。</p>
   </section>
 
-  <aside class="context-cta"><h2>一个 OpenAI 兼容根地址</h2><p>Ofox 的 <a href="https://ofox.ai/docs/api/openai/chat-completions" target="_blank" rel="noopener noreferrer">Chat Completions 文档</a>把根地址写成 <code>https://api.ofox.ai/v1</code>。<a href="https://ofox.ai/docs/develop/observability/pricing" target="_blank" rel="noopener noreferrer">计费说明</a>写的是按量付费：按实际用量结算，没有月费套餐。本站 <a href="ofox-public-prices.json">ofox-public-prices.json</a>（刷新于 2026-11-22）里的模型 id 带有不止一个提供商前缀。这里没有记录到一次已通过的付费调用。</p><p><a class="btn btn-primary" href="https://ofox.ai/x/jtoken" target="_blank" rel="sponsored noopener" data-cta="zh-task-mid" data-cta-position="mid-article" data-outbound="affiliate">获取 Ofox API Key</a> <span class="affiliate-disclosure">本站参与 Ofox 合作伙伴计划与阿里云云大使，通过对应链接注册或消费可能获得佣金</span></p></aside>
+  <aside class="context-cta"><h2>一个 OpenAI 兼容根地址</h2><p>Ofox 的 <a href="https://ofox.io/docs/api/openai/chat-completions" target="_blank" rel="noopener noreferrer">Chat Completions 文档</a>把根地址写成 <code>https://api.ofox.io/v1</code>。<a href="https://ofox.io/docs/develop/observability/pricing" target="_blank" rel="noopener noreferrer">计费说明</a>写的是按量付费：按实际用量结算，没有月费套餐。本站 <a href="ofox-public-prices.json">ofox-public-prices.json</a>（刷新于 2026-11-22）里的模型 id 带有不止一个提供商前缀。这里没有记录到一次已通过的付费调用。</p><p><a class="btn btn-primary" href="https://ofox.io/x/jtoken" target="_blank" rel="sponsored noopener" data-cta="zh-task-mid" data-cta-position="mid-article" data-outbound="affiliate">获取 Ofox API Key</a> <span class="affiliate-disclosure">本站参与 Ofox 合作伙伴计划与阿里云云大使，通过对应链接注册或消费可能获得佣金</span></p></aside>
   <section class="pricing-hub-section">
     <h2>任务形状决定你该盯哪一个单价</h2>
     <p>下表只说明账单里哪一项更容易变大。它不说哪个模型赢，也不附带价格。</p>
@@ -93,7 +93,7 @@
   <section class="pricing-hub-section">
     <h2>比较完再决定要不要开户</h2>
     <p>计算器给出的差额来自你填的数。开户、密钥和扣费在 Ofox。</p>
-    <p><a class="btn btn-primary" href="https://ofox.ai/x/jtoken" target="_blank" rel="sponsored noopener" data-cta="primary" data-cta-position="after-answer" data-outbound="affiliate">获取 Ofox API Key</a><span class="affiliate-disclosure">本站参与 Ofox 合作伙伴计划与阿里云云大使，通过对应链接注册或消费可能获得佣金</span></p>
+    <p><a class="btn btn-primary" href="https://ofox.io/x/jtoken" target="_blank" rel="sponsored noopener" data-cta="primary" data-cta-position="after-answer" data-outbound="affiliate">获取 Ofox API Key</a><span class="affiliate-disclosure">本站参与 Ofox 合作伙伴计划与阿里云云大使，通过对应链接注册或消费可能获得佣金</span></p>
     <p class="affiliate-note">赞助披露：这是 Ofox 联盟／推荐链接。符合条件的注册或消费可能为 JXZNE 带来佣金。本页不把 Ofox 写成更便宜，也不把某个模型家族当成卖点。本站同时参与 Ofox 合作伙伴计划与阿里云云大使。</p>
   </section>
 </main>

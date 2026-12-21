@@ -38,7 +38,7 @@
     <a href="../developers.html" hreflang="zh-CN" lang="zh-CN">中文</a>
     <a href="developers.html" hreflang="en" lang="en" aria-current="page">EN</a>
   </nav>
-  <a class="btn btn-ghost" href="https://ofox.ai/x/jtoken" target="_blank" rel="sponsored noopener" data-cta="secondary" data-outbound="affiliate">Ofox catalog</a>
+  <a class="btn btn-ghost" href="https://ofox.io/x/jtoken" target="_blank" rel="sponsored noopener" data-cta="secondary" data-outbound="affiliate">Ofox catalog</a>
   <span class="nav-crosslink-row"><a class="nav-crosslink" href="https://tokenhubs.dev/?utm_source=jxzne" target="_blank" rel="noopener noreferrer">English Calculator → tokenhubs.dev</a></span>
 </header>
 <div class="site-disclosure" role="note"><strong>Affiliate disclosure:</strong> JXZNE AI is an independent Ofox referral site, not Ofox and not an official site for any model provider. Eligible signups or spend through our Ofox link may earn us a commission. Prices, promotions and compatibility are whatever the provider publishes. This site also participates in the Ofox partner program and the Aliyun Cloud Ambassador program (阿里云云大使).</div>
@@ -55,7 +55,7 @@
       <a class="btn btn-secondary" href="case-study.html">Read the integration case</a>
     </div>
     <p class="affiliate-note">We are an independent guide and referral site. We are not affiliated with Codex, Anthropic, Cursor or Ofox. A third-party API balance is not a subscription to those tools. This site also participates in the Ofox partner program and the Aliyun Cloud Ambassador program (阿里云云大使).</p>
-    <p class="calc-note">Ofox’s partner page says a referred user’s first top-up can include an extra $3 credit. Ofox pays that credit. It is not taken from referral commission, and JXZNE does not pay it. Eligibility is Ofox’s current rule. <a href="https://ofox.ai/partner" target="_blank" rel="noopener noreferrer">Ofox Partner</a>, reviewed 2026-10-29.</p>
+    <p class="calc-note">Ofox’s partner page says a referred user’s first top-up can include an extra $3 credit. Ofox pays that credit. It is not taken from referral commission, and JXZNE does not pay it. Eligibility is Ofox’s current rule. <a href="https://ofox.io/partner" target="_blank" rel="noopener noreferrer">Ofox Partner</a>, reviewed 2026-10-29.</p>
     <p class="calc-note">Chat plans and API bills are explained on <a href="api-pricing.html">API pricing</a>, including the dated Ofox catalog observation. The Chinese section is <a href="../developers.html#subscription-vs-api" hreflang="zh-CN" lang="zh-CN">聊天会员和 API</a>.</p>
   </section>
   <section class="section home-value" id="domestic-option">
@@ -72,14 +72,14 @@
   <section class="section copy-config" id="copy-config">
     <span class="kicker">OPENAI-COMPATIBLE</span>
     <h2>Copy a generic OpenAI-compatible config</h2>
-    <p>The base URL <code>https://api.ofox.ai/v1</code> is the one already used on this site and in Ofox’s <a href="https://ofox.ai/docs/api/openai/chat-completions" target="_blank" rel="noopener noreferrer">Chat Completions doc</a>. Below are environment variables, then Python, Node, and curl samples that pass that base URL in the request. <code>YOUR_API_KEY</code> is a placeholder. These samples do not configure Cursor, Claude Code, or Codex.</p>
+    <p>The base URL <code>https://api.ofox.io/v1</code> is the one already used on this site and in Ofox’s <a href="https://ofox.io/docs/api/openai/chat-completions" target="_blank" rel="noopener noreferrer">Chat Completions doc</a>. Below are environment variables, then Python, Node, and curl samples that pass that base URL in the request. <code>YOUR_API_KEY</code> is a placeholder. These samples do not configure Cursor, Claude Code, or Codex.</p>
     
-    <div class="snippet"><div>Environment<button class="copy-code" type="button" data-copy="env-snippet">Copy</button></div><pre id="env-snippet"><code>OPENAI_BASE_URL=https://api.ofox.ai/v1
+    <div class="snippet"><div>Environment<button class="copy-code" type="button" data-copy="env-snippet">Copy</button></div><pre id="env-snippet"><code>OPENAI_BASE_URL=https://api.ofox.io/v1
 OPENAI_API_KEY=YOUR_API_KEY</code></pre></div>
     <div class="snippet"><div>Python<button class="copy-code" type="button" data-copy="py-snippet">Copy</button></div><pre id="py-snippet"><code>from openai import OpenAI
 
 client = OpenAI(
-    base_url="https://api.ofox.ai/v1",
+    base_url="https://api.ofox.io/v1",
     api_key="YOUR_API_KEY",
 )
 
@@ -92,7 +92,7 @@ print(response.choices[0].message.content)</code></pre></div>
     <div class="snippet"><div>Node<button class="copy-code" type="button" data-copy="node-snippet">Copy</button></div><pre id="node-snippet"><code>import OpenAI from "openai";
 
 const client = new OpenAI({
-  baseURL: "https://api.ofox.ai/v1",
+  baseURL: "https://api.ofox.io/v1",
   apiKey: process.env.OPENAI_API_KEY,
 });
 
@@ -102,7 +102,7 @@ const response = await client.chat.completions.create({
 });
 
 console.log(response.choices[0].message.content);</code></pre></div>
-    <div class="snippet"><div>curl<button class="copy-code" type="button" data-copy="curl-snippet">Copy</button></div><pre id="curl-snippet"><code>curl https://api.ofox.ai/v1/chat/completions \
+    <div class="snippet"><div>curl<button class="copy-code" type="button" data-copy="curl-snippet">Copy</button></div><pre id="curl-snippet"><code>curl https://api.ofox.io/v1/chat/completions \
   -H "Authorization: Bearer $OPENAI_API_KEY" \
   -H "Content-Type: application/json" \
   -d '{"model":"openai/gpt-5.4","messages":[{"role":"user","content":"Hello"}]}'</code></pre></div>
@@ -123,7 +123,7 @@ console.log(response.choices[0].message.content);</code></pre></div>
     <h2>Cheaper is not the only reason to use one endpoint</h2>
     <div class="value-cards">
       <article><h3>One account, several labs</h3><p>GPT, Claude, Gemini and others can share a balance and a key, so you open fewer accounts. What is actually on sale is Ofox’s live catalog, not this page.</p></article>
-      <article><h3>List price is Ofox’s claim</h3><p>Ofox says mainstream models are billed at the provider’s published list price and that the platform fee is 0%. That is their statement, not our guarantee. A direct enterprise discount from the lab can still be better. <a href="https://ofox.ai/enterprise" target="_blank" rel="noopener noreferrer">Ofox enterprise page</a> · <a href="https://ofox.ai/docs/changelog" target="_blank" rel="noopener noreferrer">changelog</a>, reviewed 2026-10-29.</p></article>
+      <article><h3>List price is Ofox’s claim</h3><p>Ofox says mainstream models are billed at the provider’s published list price and that the platform fee is 0%. That is their statement, not our guarantee. A direct enterprise discount from the lab can still be better. <a href="https://ofox.io/enterprise" target="_blank" rel="noopener noreferrer">Ofox enterprise page</a> · <a href="https://ofox.io/docs/changelog" target="_blank" rel="noopener noreferrer">changelog</a>, reviewed 2026-10-29.</p></article>
       <article><h3>Fewer places to configure</h3><p>One provider can save setup time if you already use several SDKs and CLIs. Test your own client setup before you move real work.</p></article>
     </div>
     <div class="value-advice"><strong>How to choose</strong><p>One model for the long haul, and you want the lab’s own support: compare the official API first. You switch among GPT, Claude and Gemini often: compare Ofox on convenience and the rate you can actually see.</p></div>
@@ -198,9 +198,9 @@ console.log(response.choices[0].message.content);</code></pre></div>
   <section class="section">
     <span class="kicker">FIRST TOP-UP BONUS</span>
     <h2>Ofox’s $3 credit on the first top-up</h2>
-    <p>Ofox’s partner rules say a qualifying new user who signs up through a referral and completes a first top-up can receive an extra $3 credit. Ofox funds it. The affiliate does not pay it, and it is not deducted from commission. Whether it lands depends on Ofox’s current checkout. Sources, reviewed 2026-10-29: <a href="https://ofox.ai/partner" target="_blank" rel="noopener noreferrer">Ofox Partner</a> and <a href="https://ofox.ai/docs/changelog" target="_blank" rel="noopener noreferrer">changelog v1.0.54</a>.</p>
+    <p>Ofox’s partner rules say a qualifying new user who signs up through a referral and completes a first top-up can receive an extra $3 credit. Ofox funds it. The affiliate does not pay it, and it is not deducted from commission. Whether it lands depends on Ofox’s current checkout. Sources, reviewed 2026-10-29: <a href="https://ofox.io/partner" target="_blank" rel="noopener noreferrer">Ofox Partner</a> and <a href="https://ofox.io/docs/changelog" target="_blank" rel="noopener noreferrer">changelog v1.0.54</a>.</p>
     <div class="trial-actions">
-      <a class="btn btn-primary" href="https://ofox.ai/x/jtoken" target="_blank" rel="sponsored noopener" data-cta="primary" data-outbound="affiliate">Get an Ofox API key</a><span class="affiliate-disclosure">This site participates in the Ofox partner program and the Aliyun Cloud Ambassador program (阿里云云大使). Signing up or spending through the matching link may earn a commission.</span>
+      <a class="btn btn-primary" href="https://ofox.io/x/jtoken" target="_blank" rel="sponsored noopener" data-cta="primary" data-outbound="affiliate">Get an Ofox API key</a><span class="affiliate-disclosure">This site participates in the Ofox partner program and the Aliyun Cloud Ambassador program (阿里云云大使). Signing up or spending through the matching link may earn a commission.</span>
       <a class="btn btn-secondary" href="developer-partner.html">I ship a tool that needs a provider →</a>
     </div>
   </section>
@@ -250,13 +250,13 @@ console.log(response.choices[0].message.content);</code></pre></div>
   <section class="section" id="ofox-best-value">
     <span class="kicker">OFOX BEST VALUE · 2026-12-06</span>
     <h2>Ofox discounted prices</h2>
-    <p>Prices as shown on <a href="https://ofox.ai/zh/best-value" target="_blank" rel="noopener noreferrer">Ofox's best-value page</a>, checked 2026-12-06; promotions may end at any time.</p>
+    <p>Prices as shown on <a href="https://ofox.io/zh/best-value" target="_blank" rel="noopener noreferrer">Ofox's best-value page</a>, checked 2026-12-06; promotions may end at any time.</p>
     <div class="matrix-scroll"><table class="matrix-table"><caption>USD per 1M tokens. Official and Ofox columns are copied from that page.</caption><thead><tr><th>Model id</th><th>Input · official</th><th>Input · Ofox</th><th>Output · official</th><th>Output · Ofox</th></tr></thead><tbody>
 <tr><td><code>google/gemini-3.8-flash</code></td><td>$1.5</td><td>$0.75</td><td>$7.5</td><td>$3.75</td></tr>
 <tr><td><code>volcengine/doubao-seed-2.1-pro</code></td><td>$0.884</td><td>$0.7072</td><td>$4.42</td><td>$3.536</td></tr>
 <tr><td><code>volcengine/doubao-seed-2.1-turbo</code></td><td>$0.442</td><td>$0.3536</td><td>$2.212</td><td>$1.7696</td></tr>
 </tbody></table></div>
-    <div class="pricing-detail-actions"><a class="btn btn-primary" href="https://ofox.ai/x/jtoken" target="_blank" rel="sponsored noopener" data-cta="en-developers-ofox-table" data-cta-position="mid-article" data-outbound="affiliate">Get an Ofox API key</a><span class="affiliate-disclosure">This site participates in the Ofox partner program and the Aliyun Cloud Ambassador program (阿里云云大使). Signing up or spending through the matching link may earn a commission.</span></div>
+    <div class="pricing-detail-actions"><a class="btn btn-primary" href="https://ofox.io/x/jtoken" target="_blank" rel="sponsored noopener" data-cta="en-developers-ofox-table" data-cta-position="mid-article" data-outbound="affiliate">Get an Ofox API key</a><span class="affiliate-disclosure">This site participates in the Ofox partner program and the Aliyun Cloud Ambassador program (阿里云云大使). Signing up or spending through the matching link may earn a commission.</span></div>
   </section>
 
   <section class="section dev-price" id="price-compare">
@@ -284,15 +284,15 @@ console.log(response.choices[0].message.content);</code></pre></div>
         <p class="calc-note">Excludes cache, batch, long context, extra tool calls, tax, top-up fees, FX and support tier. You still have to confirm the model exists on Ofox and that your client can call it.</p>
       </div>
     </div>
-    <aside class="guide-warning" id="ofox-claim"><strong>Ofox’s public claim, not our guarantee.</strong> Ofox’s enterprise page and changelog say billing follows the model provider’s list price and that the platform fee is 0%. Reviewed 2026-10-29. <a href="https://ofox.ai/enterprise" target="_blank" rel="noopener noreferrer">Enterprise page</a> · <a href="https://ofox.ai/docs/changelog" target="_blank" rel="noopener noreferrer">Changelog</a> · <a href="https://ofox.ai/docs/develop/observability/pricing" target="_blank" rel="noopener noreferrer">Pricing docs</a></aside>
+    <aside class="guide-warning" id="ofox-claim"><strong>Ofox’s public claim, not our guarantee.</strong> Ofox’s enterprise page and changelog say billing follows the model provider’s list price and that the platform fee is 0%. Reviewed 2026-10-29. <a href="https://ofox.io/enterprise" target="_blank" rel="noopener noreferrer">Enterprise page</a> · <a href="https://ofox.io/docs/changelog" target="_blank" rel="noopener noreferrer">Changelog</a> · <a href="https://ofox.io/docs/develop/observability/pricing" target="_blank" rel="noopener noreferrer">Pricing docs</a></aside>
     <div class="live-price-head">
       <div><strong>Ofox public catalog</strong><p id="live-price-status" role="status">Ofox public prices are not loaded yet.</p></div>
       <button type="button" id="load-ofox-prices" class="btn btn-secondary">Reload the public catalog →</button>
     </div>
-    <div class="guide-warning" id="ofox-price-fallback"><p data-fallback-lead>The Ofox public catalog is not loaded yet. This page will not fill in a guessed price. Open one of the links, check the rate, then type USD per million tokens on the left.</p><p><a href="https://api.ofox.ai/v1/models" target="_blank" rel="noopener noreferrer">Public model catalog JSON</a> · <a href="https://ofox.ai/enterprise" target="_blank" rel="noopener noreferrer">Ofox list-price statement</a> · <a href="https://api.ofox.ai/v1/models" target="_blank" rel="noopener">See the price inside an Ofox account</a></p></div>
+    <div class="guide-warning" id="ofox-price-fallback"><p data-fallback-lead>The Ofox public catalog is not loaded yet. This page will not fill in a guessed price. Open one of the links, check the rate, then type USD per million tokens on the left.</p><p><a href="https://api.ofox.io/v1/models" target="_blank" rel="noopener noreferrer">Public model catalog JSON</a> · <a href="https://ofox.io/enterprise" target="_blank" rel="noopener noreferrer">Ofox list-price statement</a> · <a href="https://api.ofox.io/v1/models" target="_blank" rel="noopener">See the price inside an Ofox account</a></p></div>
     <div id="ofox-catalog" class="matrix-scroll" hidden></div>
     <p class="calc-note">The browser asks Ofox’s public catalog directly and does not send a secret. If the browser blocks that cross-origin read, the page can show the last observation stored in <code>ofox-public-prices.json</code>, with the time it was fetched. A missing model stays blank. Claude Sonnet 4.6 was not in the catalog response recorded on 2026-10-29, so that row is not given an Ofox price. Ofox’s marketing pages still name Claude. Treat availability as unconfirmed until you see it on their site.</p>
-    <div class="price-sources"><span>Official list prices:</span><a id="price-official-source" href="https://developers.openai.com/api/docs/models/gpt-5.4" target="_blank" rel="noopener noreferrer">Current model source ↗</a><a href="https://api.ofox.ai/v1/models" target="_blank" rel="noopener">Check the live Ofox price ↗</a><span>Official rates checked against lab pages on 2026-10-25. They move. The provider’s invoice wins.</span></div>
+    <div class="price-sources"><span>Official list prices:</span><a id="price-official-source" href="https://developers.openai.com/api/docs/models/gpt-5.4" target="_blank" rel="noopener noreferrer">Current model source ↗</a><a href="https://api.ofox.io/v1/models" target="_blank" rel="noopener">Check the live Ofox price ↗</a><span>Official rates checked against lab pages on 2026-10-25. They move. The provider’s invoice wins.</span></div>
     <div class="price-cta">
       <div><h3>Open an account after the price and the client both look right</h3><p>Check Ofox’s live rate, model list, payment methods and the first-top-up offer. The extra $3, if you qualify, is Ofox’s credit, not a payment from this site. No JXZNE account is required.</p></div>
       <a class="btn btn-secondary" href="case-study.html">Read the integration case</a>
