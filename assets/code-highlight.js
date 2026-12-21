@@ -9,7 +9,7 @@
     yield: 1, lambda: 1, for: 1, if: 1
   };
   var PARAMS = { base_url: 1, baseURL: 1, api_key: 1, apiKey: 1, model: 1 };
-  var URL = "https://api.ofox.ai/v1";
+  var URL = "https://api.ofox.io/v1";
   var ENV = "OFOX_API_KEY";
 
   function isWord(ch) {

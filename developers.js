@@ -239,11 +239,11 @@ function catalogFromLive(data) {
     if (!rate) return;
     byId[model.id] = Object.assign({id: model.id}, rate);
   });
-  return {mode: 'live', fetchedAt: new Date().toISOString(), source: 'https://api.ofox.ai/v1/models', byId};
+  return {mode: 'live', fetchedAt: new Date().toISOString(), source: 'https://api.ofox.io/v1/models', byId};
 }
 
 function catalogFromSnapshot(data) {
-  if (!data || !Array.isArray(data.models) || typeof data.fetchedAt !== 'string' || data.source !== 'https://api.ofox.ai/v1/models') {
+  if (!data || !Array.isArray(data.models) || typeof data.fetchedAt !== 'string' || (data.source !== 'https://api.ofox.ai/v1/models' && data.source !== 'https://api.ofox.io/v1/models')) {
     throw new Error('bad snapshot');
   }
   const byId = {};
@@ -264,7 +264,7 @@ async function loadOfoxPrices() {
   if (button) button.disabled = true;
   setStatus(t('正在读取 Ofox 公开模型目录…', 'Reading the Ofox public model catalog…'));
   try {
-    const response = await fetch('https://api.ofox.ai/v1/models', {cache: 'no-store'});
+    const response = await fetch('https://api.ofox.io/v1/models', {cache: 'no-store'});
     if (!response.ok) throw new Error('HTTP ' + response.status);
     const data = await response.json();
     if (!Array.isArray(data.data)) throw new Error('invalid catalog');

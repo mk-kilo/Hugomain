@@ -61,7 +61,8 @@
       var host = url.hostname.toLowerCase();
       var path = url.pathname.replace(/\/+$/, "") || "/";
       if (host === "www.aliyun.com" && path === "/minisite/goods" && url.searchParams.get("userCode") === "byrf6dlk") return true;
-      if (host.replace(/^www\./, "") !== "ofox.ai") return false;
+      var bare = host.replace(/^www\./, "");
+      if (bare !== "ofox.ai" && bare !== "ofox.io") return false;
       return path === "/x/jtoken" || path === "/x/itoken";
     } catch (e) {
       return false;
@@ -204,7 +205,7 @@
         });
       }
       var referral = isAffiliateHref(href);
-      if (!referral && !/ofox\.ai/i.test(href)) return;
+      if (!referral && !/ofox\.(ai|io)/i.test(href)) return;
       var position = link.getAttribute("data-cta-position") || "";
       if (referral && analyticsOn) position = annotateAffiliate(link);
       track("affiliate_click", {

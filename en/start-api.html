@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Ofox API key 2026: what Ofox is and the base URL | JXZNE</title>
-<meta name="description" content="Ofox is a multi-model API with an OpenAI-compatible base URL. Create an API key in the Ofox console and set base_url to https://api.ofox.ai/v1.">
+<meta name="description" content="Ofox is a multi-model API with an OpenAI-compatible base URL. Create an API key in the Ofox console and set base_url to https://api.ofox.io/v1.">
 <link rel="canonical" href="https://jxzne.com/en/start-api.html">
 <link rel="alternate" hreflang="zh-CN" href="https://jxzne.com/start-api.html">
 <link rel="alternate" hreflang="en" href="https://jxzne.com/en/start-api.html">
@@ -12,7 +12,7 @@
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="JXZNE AI">
 <meta property="og:title" content="Ofox API key 2026: what Ofox is and the base URL | JXZNE">
-<meta property="og:description" content="Ofox is a multi-model API with an OpenAI-compatible base URL. Create an API key in the Ofox console and set base_url to https://api.ofox.ai/v1.">
+<meta property="og:description" content="Ofox is a multi-model API with an OpenAI-compatible base URL. Create an API key in the Ofox console and set base_url to https://api.ofox.io/v1.">
 <meta property="og:url" content="https://jxzne.com/en/start-api.html">
 <link rel="stylesheet" href="../styles.css">
 </head>
@@ -23,8 +23,8 @@
 <section class="pricing-hub-hero">
 <span class="kicker">QUICKSTART</span>
 <h1>Ofox API quickstart</h1>
-<p>Ofox exposes an OpenAI-compatible API. Use the official OpenAI SDK, set the base URL to <code>https://api.ofox.ai/v1</code>, add your key, and send your first request.</p>
-<a class="btn btn-primary" href="https://ofox.ai/x/jtoken" target="_blank" rel="sponsored noopener" data-cta="start_api_signup" data-cta-position="hero" data-outbound="affiliate">Get an Ofox API key ↗</a>
+<p>Ofox exposes an OpenAI-compatible API. Use the official OpenAI SDK, set the base URL to <code>https://api.ofox.io/v1</code>, add your key, and send your first request.</p>
+<a class="btn btn-primary" href="https://ofox.io/x/jtoken" target="_blank" rel="sponsored noopener" data-cta="start_api_signup" data-cta-position="hero" data-outbound="affiliate">Get an Ofox API key ↗</a>
 <span class="affiliate-disclosure">This site participates in the Ofox partner program and the Aliyun Cloud Ambassador program (阿里云云大使). Signing up or spending through the matching link may earn a commission.</span>
 </section><aside class="sister-cta"><p>Planning an agent or coding-assistant API budget? <a href="https://tokenhubs.dev/agent-api-budget-calculator" target="_blank" rel="noopener">Agent monthly API budget calculator on tokenhubs.dev</a> (tasks per day, tokens per task, cache share; a simplified estimate from official list prices, not a quote).</p></aside>
 <section class="pricing-hub-section">
@@ -43,7 +43,7 @@ $env:OFOX_API_KEY="YOUR_API_KEY"</code></pre></div>
 import os
 
 client = OpenAI(
-    base_url="https://api.ofox.ai/v1",
+    base_url="https://api.ofox.io/v1",
     api_key=os.environ["OFOX_API_KEY"],
 )
 
@@ -60,7 +60,7 @@ print(response.choices[0].message.content)</code></pre></div>
 <div class="snippet"><div>Node<button class="copy-code" type="button" data-copy="node-snippet">Copy</button></div><pre id="node-snippet"><code>import OpenAI from "openai";
 
 const client = new OpenAI({
-  baseURL: "https://api.ofox.ai/v1",
+  baseURL: "https://api.ofox.io/v1",
   apiKey: process.env.OFOX_API_KEY,
 });
 
@@ -73,7 +73,7 @@ console.log(response.choices[0].message.content);</code></pre></div>
 </section>
 <section class="pricing-hub-section">
 <h2>4 · curl</h2>
-<div class="snippet"><div>curl<button class="copy-code" type="button" data-copy="curl-snippet">Copy</button></div><pre id="curl-snippet"><code>curl https://api.ofox.ai/v1/chat/completions \
+<div class="snippet"><div>curl<button class="copy-code" type="button" data-copy="curl-snippet">Copy</button></div><pre id="curl-snippet"><code>curl https://api.ofox.io/v1/chat/completions \
   -H "Authorization: Bearer $OFOX_API_KEY" \
   -H "Content-Type: application/json" \
   -d '{"model":"openai/gpt-5.4","messages":[{"role":"user","content":"Hello"}]}'</code></pre></div>
@@ -94,8 +94,8 @@ for chunk in stream:
 <aside class="context-cta">
 <h2>Next steps</h2>
 <p><a href="api-pricing.html">Compare model API cost</a> · <a href="api-cost-calculator.html">Monthly cost calculator</a> · <a href="guides.html">Codex / Claude Code setup guides</a> · <a href="validation.html">Integration test log</a> · <a href="compare-aggregators.html">Official API vs aggregators</a></p>
-<p>Billing follows Ofox’s <a href="https://ofox.ai/docs/develop/observability/pricing" target="_blank" rel="noopener noreferrer">pricing docs</a> and console.</p>
-<p><a class="btn btn-primary" href="https://ofox.ai/x/jtoken" target="_blank" rel="sponsored noopener" data-cta="en-start-api-mid" data-cta-position="mid-article" data-outbound="affiliate">Get an Ofox API key</a> <span class="affiliate-disclosure">This site participates in the Ofox partner program and the Aliyun Cloud Ambassador program (阿里云云大使). Signing up or spending through the matching link may earn a commission.</span></p>
+<p>Billing follows Ofox’s <a href="https://ofox.io/docs/develop/observability/pricing" target="_blank" rel="noopener noreferrer">pricing docs</a> and console.</p>
+<p><a class="btn btn-primary" href="https://ofox.io/x/jtoken" target="_blank" rel="sponsored noopener" data-cta="en-start-api-mid" data-cta-position="mid-article" data-outbound="affiliate">Get an Ofox API key</a> <span class="affiliate-disclosure">This site participates in the Ofox partner program and the Aliyun Cloud Ambassador program (阿里云云大使). Signing up or spending through the matching link may earn a commission.</span></p>
 </aside>
 </main>
 <footer><a href="./">JXZNE AI</a> · <a class="sister-footer" href="https://tokenhubs.dev/?utm_source=jxzne&utm_medium=referral&utm_campaign=footer" target="_blank" rel="noopener">tokenhubs.dev calculator</a></footer>
