@@ -48,10 +48,10 @@ function track(kind, detail) {
 document.querySelectorAll('a[href*="guides.html"]').forEach((el) => el.addEventListener('click', () => track('guide_click', el.getAttribute('href') || 'guides')));
 
 const models = {
-  gpt61: {name: 'GPT-6.1 Sol', i: 2.0, o: 10, url: 'https://platform.openai.com/docs/pricing', ids: ['openai/gpt-6.1-sol']},
+  gpt63astra: {name: 'GPT-6.3 Astra', i: 8.0, o: 40, url: 'https://developers.openai.com/api/docs/pricing', ids: ['openai/gpt-6.3-astra']},
+  gpt62sol: {name: 'GPT-6.2 Sol', i: 2.0, o: 10, url: 'https://platform.openai.com/docs/pricing', ids: ['openai/gpt-6.2-sol']},
   sonnet55: {name: 'Claude Sonnet 5.5', i: 2, o: 10, url: 'https://www.anthropic.com/pricing', ids: ['anthropic/claude-sonnet-5.5']},
   gemini4h: {name: en ? 'Gemini 4 Hydrogen' : 'Gemini 4 Hydrogen', i: 1.50, o: 7.50, url: 'https://ai.google.dev/gemini-api/docs/pricing', ids: ['google/gemini-4-hydrogen']},
-  gpt54: {name: 'GPT-5.4', i: 2.5, o: 15, url: 'https://developers.openai.com/api/docs/models/gpt-5.4', ids: ['openai/gpt-5.4']}
 };
 const REQUESTED = ['openai/gpt-6.2-sol', 'openai/gpt-6.1-sol', 'anthropic/claude-sonnet-5.5', 'google/gemini-4-hydrogen', 'google/gemini-3.8-flash'];
 const el = (id) => document.getElementById(id);
@@ -61,7 +61,7 @@ let catalog = null;
 
 function calculatePrice() {
   if (!el('price-model')) return;
-  const model = models[el('price-model').value] || models.gpt61;
+  const model = models[el('price-model').value] || models.gpt63astra;
   const official = val('price-in') * model.i + val('price-out') * model.o;
   el('price-official').textContent = fmt(official);
   el('price-model-reference').textContent = t(

@@ -748,7 +748,10 @@
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/chatgpt/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "19.99",
+      "currency": "USD",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "chatgpt",
@@ -762,7 +765,10 @@
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/chatgpt/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "29.99",
+      "currency": "AUD",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "chatgpt",
@@ -776,7 +782,10 @@
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/chatgpt/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "99.9",
+      "currency": "BRL",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "chatgpt",
@@ -790,7 +799,10 @@
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/chatgpt/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "24.99",
+      "currency": "CAD",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "chatgpt",
@@ -804,7 +816,10 @@
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/chatgpt/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "22.99",
+      "currency": "EUR",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "chatgpt",
@@ -818,7 +833,10 @@
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/chatgpt/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "179",
+      "currency": "DKK",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "chatgpt",
@@ -832,7 +850,10 @@
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/chatgpt/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "22.99",
+      "currency": "EUR",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "chatgpt",
@@ -846,7 +867,10 @@
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/chatgpt/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "19.99",
+      "currency": "GBP",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "chatgpt",
@@ -860,7 +884,10 @@
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/chatgpt/india/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "1999",
+      "currency": "INR",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "chatgpt",
@@ -874,7 +901,10 @@
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/chatgpt/japan/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "3000",
+      "currency": "JPY",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "chatgpt",
@@ -888,7 +918,10 @@
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/chatgpt/south-korea/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "29000",
+      "currency": "KRW",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "chatgpt",
@@ -902,7 +935,10 @@
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/chatgpt/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "399",
+      "currency": "MXN",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "chatgpt",
@@ -916,7 +952,10 @@
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/chatgpt/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "31500",
+      "currency": "NGN",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "chatgpt",
@@ -930,7 +969,10 @@
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/chatgpt/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "4900",
+      "currency": "PKR",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "chatgpt",
@@ -944,7 +986,10 @@
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/chatgpt/turkey/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "999.99",
+      "currency": "TRY",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "chatgpt",
@@ -958,7 +1003,10 @@
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/chatgpt/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "19.99",
+      "currency": "USD",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "claude",
@@ -1032,7 +1080,10 @@
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/claude/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "20",
+      "currency": "USD",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "claude",
@@ -1046,7 +1097,10 @@
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/claude/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "30",
+      "currency": "AUD",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "claude",
@@ -1060,7 +1114,10 @@
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/claude/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "129.9",
+      "currency": "BRL",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "claude",
@@ -1074,7 +1131,10 @@
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/claude/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "28",
+      "currency": "CAD",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "claude",
@@ -1088,7 +1148,10 @@
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/claude/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "22",
+      "currency": "EUR",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "claude",
@@ -1102,7 +1165,10 @@
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/claude/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "179",
+      "currency": "DKK",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "claude",
@@ -1116,7 +1182,10 @@
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/claude/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "999.99",
+      "currency": "EGP",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "claude",
@@ -1130,7 +1199,10 @@
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/claude/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "22",
+      "currency": "EUR",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "claude",
@@ -1144,7 +1216,10 @@
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/claude/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "20",
+      "currency": "GBP",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "claude",
@@ -1158,7 +1233,10 @@
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/claude/india/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "1999",
+      "currency": "INR",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "claude",
@@ -1172,7 +1250,10 @@
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/claude/japan/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "3000",
+      "currency": "JPY",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "claude",
@@ -1186,7 +1267,10 @@
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/claude/south-korea/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "33000",
+      "currency": "KRW",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "claude",
@@ -1200,7 +1284,10 @@
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/claude/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "399",
+      "currency": "MXN",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "claude",
@@ -1214,7 +1301,10 @@
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/claude/nigeria/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "29900",
+      "currency": "NGN",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "claude",
@@ -1228,7 +1318,10 @@
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/claude/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "4900",
+      "currency": "PKR",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "claude",
@@ -1242,7 +1335,10 @@
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/claude/turkey/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "999.99",
+      "currency": "TRY",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "claude",
@@ -1256,7 +1352,10 @@
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/claude/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "20",
+      "currency": "USD",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "gemini",
@@ -1330,7 +1429,10 @@
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/gemini/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "32.99",
+      "currency": "AUD",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "gemini",
@@ -1344,7 +1446,10 @@
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/gemini/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "96.9",
+      "currency": "BRL",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "gemini",
@@ -1358,7 +1463,10 @@
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/gemini/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "26.99",
+      "currency": "CAD",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "gemini",
@@ -1372,7 +1480,10 @@
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/gemini/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "17",
+      "currency": "CHF",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "gemini",
@@ -1386,7 +1497,10 @@
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/gemini/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "21.99",
+      "currency": "EUR",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "gemini",
@@ -1400,7 +1514,10 @@
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/gemini/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "169",
+      "currency": "DKK",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "gemini",
@@ -1414,7 +1531,10 @@
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/gemini/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "939.99",
+      "currency": "EGP",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "gemini",
@@ -1428,7 +1548,10 @@
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/gemini/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "21.99",
+      "currency": "EUR",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "gemini",
@@ -1442,7 +1565,10 @@
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/gemini/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "18.99",
+      "currency": "GBP",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "gemini",
@@ -1456,7 +1582,10 @@
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/gemini/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "1950",
+      "currency": "INR",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "gemini",
@@ -1470,7 +1599,10 @@
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/gemini/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "2900",
+      "currency": "JPY",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "gemini",
@@ -1484,7 +1616,10 @@
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/gemini/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "29000",
+      "currency": "KRW",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "gemini",
@@ -1498,7 +1633,10 @@
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/gemini/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "28500",
+      "currency": "NGN",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "gemini",
@@ -1512,7 +1650,10 @@
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/gemini/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "869.99",
+      "currency": "TRY",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "gemini",
@@ -1526,7 +1667,10 @@
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/gemini/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "19.99",
+      "currency": "USD",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "glm",
@@ -1564,7 +1708,10 @@
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/glm/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "18",
+      "currency": "USD",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "glm",
@@ -1578,7 +1725,10 @@
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/glm/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "18",
+      "currency": "USD",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "glm",
@@ -1592,7 +1742,10 @@
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/glm/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "18",
+      "currency": "USD",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "glm",
@@ -1606,7 +1759,10 @@
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/glm/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "18",
+      "currency": "USD",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "glm",
@@ -1620,7 +1776,10 @@
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/glm/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "18",
+      "currency": "USD",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "glm",
@@ -1634,7 +1793,10 @@
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/glm/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "18",
+      "currency": "USD",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "glm",
@@ -1648,7 +1810,10 @@
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/glm/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "18",
+      "currency": "USD",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "glm",
@@ -1662,7 +1827,10 @@
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/glm/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "18",
+      "currency": "USD",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "glm",
@@ -1676,7 +1844,10 @@
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/glm/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "18",
+      "currency": "USD",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "glm",
@@ -1690,7 +1861,10 @@
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/glm/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "18",
+      "currency": "USD",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "glm",
@@ -1704,7 +1878,10 @@
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/glm/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "18",
+      "currency": "USD",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "glm",
@@ -1718,7 +1895,10 @@
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/glm/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "18",
+      "currency": "USD",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "glm",
@@ -1732,7 +1912,10 @@
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/glm/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "18",
+      "currency": "USD",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "glm",
@@ -1746,7 +1929,10 @@
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/glm/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "18",
+      "currency": "USD",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "grok",
@@ -1760,7 +1946,10 @@
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/grok/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "30",
+      "currency": "USD",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "grok",
@@ -1774,7 +1963,10 @@
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/grok/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "50",
+      "currency": "AUD",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "grok",
@@ -1788,7 +1980,10 @@
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/grok/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "149.9",
+      "currency": "BRL",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "grok",
@@ -1802,7 +1997,10 @@
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/grok/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "40",
+      "currency": "CAD",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "grok",
@@ -1816,7 +2014,10 @@
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/grok/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "35",
+      "currency": "EUR",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "grok",
@@ -1830,7 +2031,10 @@
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/grok/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "249",
+      "currency": "DKK",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "grok",
@@ -1844,7 +2048,10 @@
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/grok/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "1499.99",
+      "currency": "EGP",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "grok",
@@ -1858,7 +2065,10 @@
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/grok/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "35",
+      "currency": "EUR",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "grok",
@@ -1872,7 +2082,10 @@
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/grok/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "30",
+      "currency": "GBP",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "grok",
@@ -1886,7 +2099,10 @@
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/grok/india/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "2900",
+      "currency": "INR",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "grok",
@@ -1900,7 +2116,10 @@
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/grok/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "5000",
+      "currency": "JPY",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "grok",
@@ -1914,7 +2133,10 @@
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/grok/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "44000",
+      "currency": "KRW",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "grok",
@@ -1928,7 +2150,10 @@
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/grok/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "599",
+      "currency": "MXN",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "grok",
@@ -1942,7 +2167,10 @@
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/grok/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "49900",
+      "currency": "NGN",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "grok",
@@ -1956,7 +2184,10 @@
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/grok/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "7900",
+      "currency": "PKR",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "grok",
@@ -1970,7 +2201,10 @@
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/grok/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "1299.99",
+      "currency": "TRY",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "grok",
@@ -1984,7 +2218,10 @@
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/grok/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "30",
+      "currency": "USD",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "heygen",
@@ -2274,7 +2511,10 @@
       "date": "2026-09-28",
       "source": "https://opentherank.com/ai-pricing/kimi/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "29",
+      "currency": "AUD",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "kimi",
@@ -2288,7 +2528,10 @@
       "date": "2026-09-28",
       "source": "https://opentherank.com/ai-pricing/kimi/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "119.9",
+      "currency": "BRL",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "kimi",
@@ -2302,7 +2545,10 @@
       "date": "2026-09-28",
       "source": "https://opentherank.com/ai-pricing/kimi/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "25",
+      "currency": "CAD",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "kimi",
@@ -2316,7 +2562,10 @@
       "date": "2026-09-28",
       "source": "https://opentherank.com/ai-pricing/kimi/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "20",
+      "currency": "CHF",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "kimi",
@@ -2330,7 +2579,10 @@
       "date": "2026-09-28",
       "source": "https://opentherank.com/ai-pricing/kimi/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "22",
+      "currency": "EUR",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "kimi",
@@ -2344,7 +2596,10 @@
       "date": "2026-09-28",
       "source": "https://opentherank.com/ai-pricing/kimi/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "179",
+      "currency": "DKK",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "kimi",
@@ -2358,7 +2613,10 @@
       "date": "2026-09-28",
       "source": "https://opentherank.com/ai-pricing/kimi/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "22",
+      "currency": "EUR",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "kimi",
@@ -2372,7 +2630,10 @@
       "date": "2026-09-28",
       "source": "https://opentherank.com/ai-pricing/kimi/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "19",
+      "currency": "GBP",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "kimi",
@@ -2386,7 +2647,10 @@
       "date": "2026-09-28",
       "source": "https://opentherank.com/ai-pricing/kimi/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "1999",
+      "currency": "INR",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "kimi",
@@ -2400,7 +2664,10 @@
       "date": "2026-09-28",
       "source": "https://opentherank.com/ai-pricing/kimi/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "3000",
+      "currency": "JPY",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "kimi",
@@ -2414,7 +2681,10 @@
       "date": "2026-09-28",
       "source": "https://opentherank.com/ai-pricing/kimi/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "25000",
+      "currency": "KRW",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "kimi",
@@ -2428,7 +2698,10 @@
       "date": "2026-09-28",
       "source": "https://opentherank.com/ai-pricing/kimi/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "29900",
+      "currency": "NGN",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "kimi",
@@ -2442,7 +2715,10 @@
       "date": "2026-09-28",
       "source": "https://opentherank.com/ai-pricing/kimi/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "799.99",
+      "currency": "TRY",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "kimi",
@@ -2456,7 +2732,10 @@
       "date": "2026-09-28",
       "source": "https://opentherank.com/ai-pricing/kimi/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "19",
+      "currency": "USD",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "kling-ai",
@@ -3318,7 +3597,10 @@
       "date": "2026-09-28",
       "source": "https://opentherank.com/ai-pricing/perplexity/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "30",
+      "currency": "AUD",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "perplexity",
@@ -3332,7 +3614,10 @@
       "date": "2026-09-28",
       "source": "https://opentherank.com/ai-pricing/perplexity/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "129.9",
+      "currency": "BRL",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "perplexity",
@@ -3346,7 +3631,10 @@
       "date": "2026-09-28",
       "source": "https://opentherank.com/ai-pricing/perplexity/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "25",
+      "currency": "CAD",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "perplexity",
@@ -3360,7 +3648,10 @@
       "date": "2026-09-28",
       "source": "https://opentherank.com/ai-pricing/perplexity/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "20",
+      "currency": "CHF",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "perplexity",
@@ -3374,7 +3665,10 @@
       "date": "2026-09-28",
       "source": "https://opentherank.com/ai-pricing/perplexity/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "22",
+      "currency": "EUR",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "perplexity",
@@ -3388,7 +3682,10 @@
       "date": "2026-09-28",
       "source": "https://opentherank.com/ai-pricing/perplexity/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "179",
+      "currency": "DKK",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "perplexity",
@@ -3402,7 +3699,10 @@
       "date": "2026-09-28",
       "source": "https://opentherank.com/ai-pricing/perplexity/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "22",
+      "currency": "EUR",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "perplexity",
@@ -3416,7 +3716,10 @@
       "date": "2026-09-28",
       "source": "https://opentherank.com/ai-pricing/perplexity/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "20",
+      "currency": "GBP",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "perplexity",
@@ -3430,7 +3733,10 @@
       "date": "2026-09-28",
       "source": "https://opentherank.com/ai-pricing/perplexity/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "1999",
+      "currency": "INR",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "perplexity",
@@ -3444,7 +3750,10 @@
       "date": "2026-09-28",
       "source": "https://opentherank.com/ai-pricing/perplexity/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "3000",
+      "currency": "JPY",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "perplexity",
@@ -3458,7 +3767,10 @@
       "date": "2026-09-28",
       "source": "https://opentherank.com/ai-pricing/perplexity/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "33000",
+      "currency": "KRW",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "perplexity",
@@ -3472,7 +3784,10 @@
       "date": "2026-09-28",
       "source": "https://opentherank.com/ai-pricing/perplexity/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "29900",
+      "currency": "NGN",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "perplexity",
@@ -3486,7 +3801,10 @@
       "date": "2026-09-28",
       "source": "https://opentherank.com/ai-pricing/perplexity/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "999.99",
+      "currency": "TRY",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "perplexity",
@@ -3500,7 +3818,10 @@
       "date": "2026-09-28",
       "source": "https://opentherank.com/ai-pricing/perplexity/",
       "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "20",
+      "currency": "USD",
+      "localCheckedAt": "2026-12-23"
     },
     {
       "id": "poe",
@@ -4398,5 +4719,6 @@
       "fetchedAt": "2026-10-29T15:09:43+00:00",
       "dataset": "Subscription Price Monitor / OpenTheRank"
     }
-  ]
+  ],
+  "localAmountNote": "localAmount/currency copied from the Subscription Price Monitor public API (subpriced.com/api/prices) on 2026-12-23, only for VERIFIED monthly rows whose USD amount and observation date match the stored row."
 }
