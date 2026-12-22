@@ -24,7 +24,7 @@
 </head>
 <body>
 <header class="nav">
-  <a class="brand" href="/"><span class="brand-mark" aria-hidden="true">J</span>JXZNE AI</a>
+  <a class="brand" href="/"><span class="brand-mark" aria-hidden="true">J</span> JXZNE AI</a>
   <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="site-nav"><span class="nav-toggle-bars" aria-hidden="true"></span><span class="nav-toggle-label">菜单</span></button>
   <nav id="site-nav" class="nav-links">
     <a href="openai-compatible-api.html">Python / Node / curl</a>
@@ -38,7 +38,7 @@
   </nav>
   <span class="nav-crosslink-row"><a class="nav-crosslink" href="https://tokenhubs.dev/?utm_source=jxzne" target="_blank" rel="noopener noreferrer">英文计算器 → tokenhubs.dev</a></span>
 </header>
-<div class="site-disclosure" role="note"><strong>推广说明：</strong>JXZNE AI 是独立运营的 Ofox 推荐推广网站，并非 Ofox 官方网站。通过本站 Ofox 专属链接注册或消费，本站可能获得佣金。模型价格、优惠及兼容性以服务商实际公布为准。本站同时参与 Ofox 合作伙伴计划与阿里云云大使。</div>
+<div class="site-disclosure" role="note"><strong>推广说明：</strong>JXZNE AI 是独立运营网站，并非 Ofox、阿里云或本页所涉产品的官方网站。通过本站 Ofox 或阿里云云大使链接注册或消费，本站可能获得佣金。价格、优惠与兼容性以服务商当期页面为准，仅供参考。</div>
 <main class="pricing-hub">
   <section class="pricing-hub-hero">
     <span class="kicker">BASE URL</span>
@@ -52,7 +52,7 @@
     <p>Open WebUI 的 OpenAI 兼容说明写的是：在 Settings → Connections 里管理 OpenAI API 连接，添加一条连接，URL 填服务商的 <code>/v1</code> 根地址，再填 API Key。模型列表接口不可用时，把模型 id 写进允许列表。<a href="https://docs.openwebui.com/getting-started/quick-start/connect-a-provider/starting-with-openai-compatible.md" target="_blank" rel="noopener noreferrer">Open WebUI 文档</a></p>
     <div class="snippet"><div>连接字段 · 不是已验证的 Ofox 会话<button class="copy-code" type="button" data-copy="webui-snippet">复制</button></div><pre id="webui-snippet"><code>URL: https://api.ofox.io/v1
 API Key: YOUR_API_KEY
-Model ID（自动发现失败时）: openai/gpt-5.4</code></pre></div>
+Model ID（自动发现失败时）: openai/gpt-6.2-sol</code></pre></div>
     <p>同一份文档也给出环境变量 <code>OPENAI_API_BASE_URL</code> 和 <code>OPENAI_API_KEY</code>。菜单名称会随版本变化，以你安装的那一版文档为准。</p>
   </section>
 
@@ -65,14 +65,14 @@ schema: v1
 models:
   - name: Example model
     provider: openai
-    model: openai/gpt-5.4
+    model: openai/gpt-6.2-sol
     apiBase: https://api.ofox.io/v1
     apiKey: YOUR_API_KEY
     useResponsesApi: false</code></pre></div>
     <p>同一页写着：默认情况下，Continue 对 o 系列和 gpt-5 模型使用 OpenAI 的 <code>/responses</code>。若你要走 Chat Completions，他们的文档给出 <code>useResponsesApi: false</code>。模型 id 是否同时提供 <code>/chat/completions</code> 和 <code>/responses</code>，以服务商当时的模型卡片为准。本站没有用 Continue 调用过 Ofox。</p>
   </section>
 
-  <aside class="context-cta"><h2>一个 OpenAI 兼容根地址</h2><p>Ofox 的 <a href="https://ofox.io/docs/api/openai/chat-completions" target="_blank" rel="noopener noreferrer">Chat Completions 文档</a>把根地址写成 <code>https://api.ofox.io/v1</code>。<a href="https://ofox.io/docs/develop/observability/pricing" target="_blank" rel="noopener noreferrer">计费说明</a>写的是按量付费：按实际用量结算，没有月费套餐。本站 <a href="ofox-public-prices.json">ofox-public-prices.json</a>（刷新于 2026-11-22）里的模型 id 带有不止一个提供商前缀。这里没有记录到一次已通过的付费调用。</p><p><a class="btn btn-primary" href="https://ofox.io/x/jtoken" target="_blank" rel="sponsored noopener" data-cta="zh-base-url-mid" data-cta-position="mid-article" data-outbound="affiliate">获取 Ofox API Key</a> <span class="affiliate-disclosure">本站参与 Ofox 合作伙伴计划与阿里云云大使，通过对应链接注册或消费可能获得佣金</span></p></aside><section class="pricing-hub-section" id="librechat">
+  <aside class="context-cta"><h2>一个 OpenAI 兼容根地址</h2><p>Ofox 的 <a href="https://ofox.io/docs/api/openai/chat-completions" target="_blank" rel="noopener noreferrer">Chat Completions 文档</a>把根地址写成 <code>https://api.ofox.io/v1</code>。<a href="https://ofox.io/docs/develop/observability/pricing" target="_blank" rel="noopener noreferrer">计费说明</a>写的是按量付费：按实际用量结算，没有月费套餐。本站 <a href="ofox-public-prices.json">ofox-public-prices.json</a>（刷新于 2026-11-22）里的模型 id 带有不止一个提供商前缀。这里没有记录到一次已通过的付费调用。</p><p><a class="btn btn-primary" href="https://ofox.io/x/jtoken" target="_blank" rel="sponsored noopener" data-cta="zh-base-url-mid" data-cta-position="mid-article" data-outbound="affiliate">获取 Ofox API Key</a></p></aside><section class="pricing-hub-section" id="librechat">
     <h2>LibreChat</h2>
     <p>LibreChat 的自定义端点文档写明：不设置 <code>provider</code> 时走 OpenAI 兼容客户端；<code>baseURL</code> 是 API 根地址；程序会在后面接上 <code>/chat/completions</code>。只有 <code>baseURL</code> 已经是完整的 completions 地址时，才把 <code>directEndpoint</code> 设为 true。<a href="https://www.librechat.ai/docs/configuration/librechat_yaml/object_structure/custom_endpoint" target="_blank" rel="noopener noreferrer">LibreChat 文档</a></p>
     <div class="snippet"><div>librechat.yaml · 密钥让每位用户自己填<button class="copy-code" type="button" data-copy="libre-snippet">复制</button></div><pre id="libre-snippet"><code>endpoints:
@@ -81,7 +81,7 @@ models:
       apiKey: "user_provided"
       baseURL: "https://api.ofox.io/v1"
       models:
-        default: ["openai/gpt-5.4"]
+        default: ["openai/gpt-6.2-sol"]
         fetch: true</code></pre></div>
     <p><code>user_provided</code> 是他们的文档值：每位用户在界面里输入自己的密钥，而不是把密钥写进配置文件。本站没有跑过 LibreChat。</p>
   </section>
@@ -92,7 +92,7 @@ models:
     <div class="snippet"><div>Cline 设置字段<button class="copy-code" type="button" data-copy="cline-snippet">复制</button></div><pre id="cline-snippet"><code>API Provider: OpenAI Compatible
 Base URL: https://api.ofox.io/v1
 API Key: YOUR_API_KEY
-Model ID: openai/gpt-5.4</code></pre></div>
+Model ID: openai/gpt-6.2-sol</code></pre></div>
     <p>他们的故障排查把 “Model Not Found” 解释为模型 id 或 Base URL 与该服务商不匹配。本站没有安装 Cline 去验证 Ofox。</p>
   </section>
 
@@ -102,12 +102,12 @@ Model ID: openai/gpt-5.4</code></pre></div>
     <div class="snippet"><div>Python · LiteLLM 的 openai/ 前缀<button class="copy-code" type="button" data-copy="litellm-snippet">复制</button></div><pre id="litellm-snippet"><code>import litellm
 
 response = litellm.completion(
-    model="openai/openai/gpt-5.4",
+    model="openai/openai/gpt-6.2-sol",
     api_base="https://api.ofox.io/v1",
     api_key="YOUR_API_KEY",
     messages=[{"role": "user", "content": "Hello"}],
 )</code></pre></div>
-    <p>前缀看起来重复，是因为两层名字叠在一起。开头的 <code>openai/</code> 是 LiteLLM 的路由前缀。后面的 <code>openai/gpt-5.4</code> 是 Ofox 目录里的模型 id。本站没有运行这段代码。</p>
+    <p>前缀看起来重复，是因为两层名字叠在一起。开头的 <code>openai/</code> 是 LiteLLM 的路由前缀。后面的 <code>openai/gpt-6.2-sol</code> 是 Ofox 目录里的模型 id。本站没有运行这段代码。</p>
   </section>
 
   <section class="pricing-hub-section dev-faq" id="faq">
@@ -127,11 +127,10 @@ response = litellm.completion(
     <p class="calc-note">一个 Key 调用多个厂商的模型：<a href="one-api-key-claude-gemini.html">一个 API Key 同时调用 Claude 和 Gemini</a>。</p>
     <h2>先有密钥，再往工具里填</h2>
     <p>上面的字段都要求一把属于这个根地址的密钥。开户在 Ofox 完成。</p>
-    <p><a class="btn btn-primary" href="https://ofox.io/x/jtoken" target="_blank" rel="sponsored noopener" data-cta="primary" data-cta-position="after-answer" data-outbound="affiliate">获取 Ofox API Key</a><span class="affiliate-disclosure">本站参与 Ofox 合作伙伴计划与阿里云云大使，通过对应链接注册或消费可能获得佣金</span></p>
-    <p class="affiliate-note">赞助披露：这是 Ofox 联盟／推荐链接。符合条件的注册或消费可能为 JXZNE 带来佣金。某工具的文档允许自定义地址，不等于该工具与 Ofox 的组合已经测通。本站同时参与 Ofox 合作伙伴计划与阿里云云大使。</p>
+    <p><a class="btn btn-primary" href="https://ofox.io/x/jtoken" target="_blank" rel="sponsored noopener" data-cta="primary" data-cta-position="after-answer" data-outbound="affiliate">获取 Ofox API Key</a></p>
   </section>
 </main>
-<footer><div class="brand"><span class="brand-mark" aria-hidden="true">J</span>JXZNE AI</div><p>© 2026 JXZNE AI · 文档路径，待实测</p><a href="en/openai-compatible-base-url.html" hreflang="en" lang="en">English</a> · <a href="/">首页</a> · <a class="sister-footer" href="https://tokenhubs.dev/?utm_source=jxzne&utm_medium=referral&utm_campaign=footer" target="_blank" rel="noopener">tokenhubs.dev 计算器</a></footer>
+<footer><div class="brand"><span class="brand-mark" aria-hidden="true">J</span> JXZNE AI</div><p>© 2026 JXZNE AI</p><a href="en/openai-compatible-base-url.html" hreflang="en" lang="en">English</a> · <a href="/">首页</a> · <a class="sister-footer" href="https://tokenhubs.dev/?utm_source=jxzne&utm_medium=referral&utm_campaign=footer" target="_blank" rel="noopener">tokenhubs.dev 计算器</a></footer>
 <script>try{if(new URLSearchParams(location.search).get("lang")==="zh")localStorage.setItem("jxzne-locale","zh-CN")}catch(e){}</script>
 <script src="assets/analytics-config.js"></script>
 <script src="assets/analytics.js"></script>

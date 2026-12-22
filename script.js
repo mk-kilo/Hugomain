@@ -38,7 +38,9 @@ Object.assign(i18n.en, {
   "2026-11-26 的记录": "2026-11-26 record",
   "。那次是另外三个 id 各一次 HTTP 200，不能当成这个示例已测过，也不是持续可用性或客户端兼容。": ". That pass is three HTTP 200 responses for other ids. It is not a test of this sample, and it is not sustained uptime or client compatibility.",
   "同一团队：tokenhubs.dev 计算器": "Same team: tokenhubs.dev calculator",
-  "符合条件的推荐消费可能产生推广佣金。": "A qualifying referral purchase may earn a commission."
+  "符合条件的推荐消费可能产生推广佣金。": "A qualifying referral purchase may earn a commission.",
+  "推广说明：": "Affiliate disclosure:",
+  "JXZNE AI 是独立运营网站，并非 Ofox、阿里云或本页所涉产品的官方网站。通过本站 Ofox 或阿里云云大使链接注册或消费，本站可能获得佣金。价格、优惠与兼容性以服务商当期页面为准，仅供参考。": "JXZNE AI is an independent site, not Ofox, Alibaba Cloud, or the official site of the products mentioned. Eligible signups or spend through our Ofox or Aliyun Cloud Ambassador (阿里云云大使) links may earn us a commission. Prices, offers, and compatibility follow the provider’s current page and are for reference only."
 });
 Object.assign(i18n["zh-TW"], {
   "获取 Ofox API Key": "取得 Ofox API Key",
@@ -53,7 +55,9 @@ Object.assign(i18n["zh-TW"], {
   "2026-11-26 的记录": "2026-11-26 的記錄",
   "。那次是另外三个 id 各一次 HTTP 200，不能当成这个示例已测过，也不是持续可用性或客户端兼容。": "。那次是另外三個 id 各一次 HTTP 200，不能當成這個示例已測過，也不是持續可用性或用戶端相容。",
   "同一团队：tokenhubs.dev 计算器": "同一團隊：tokenhubs.dev 計算器",
-  "符合条件的推荐消费可能产生推广佣金。": "符合條件的推薦消費可能產生推廣佣金。"
+  "符合条件的推荐消费可能产生推广佣金。": "符合條件的推薦消費可能產生推廣佣金。",
+  "推广说明：": "推廣說明：",
+  "JXZNE AI 是独立运营网站，并非 Ofox、阿里云或本页所涉产品的官方网站。通过本站 Ofox 或阿里云云大使链接注册或消费，本站可能获得佣金。价格、优惠与兼容性以服务商当期页面为准，仅供参考。": "JXZNE AI 是獨立運營網站，並非 Ofox、阿里雲或本頁所涉產品的官方網站。透過本站 Ofox 或阿里雲雲大使連結註冊或消費，本站可能獲得佣金。價格、優惠與相容性以服務商當期頁面為準，僅供參考。"
 });
 ["ja", "ko", "vi", "th"].forEach((locale) => Object.assign(i18n[locale], {
   "获取 Ofox API Key": "Get an Ofox API key",
@@ -64,6 +68,22 @@ Object.assign(i18n["zh-TW"], {
   "菜单": "Menu",
   "本站是 Ofox 联盟推广站，通过链接注册可能获得佣金": "This site is an Ofox affiliate site. Signing up through the link may earn a commission."
 }));
+Object.assign(i18n.ja, {
+  "推广说明：": "アフィリエイト開示：",
+  "JXZNE AI 是独立运营网站，并非 Ofox、阿里云或本页所涉产品的官方网站。通过本站 Ofox 或阿里云云大使链接注册或消费，本站可能获得佣金。价格、优惠与兼容性以服务商当期页面为准，仅供参考。": "JXZNE AI は独立運営のサイトであり、Ofox、Alibaba Cloud、または本ページの製品の公式サイトではありません。本サイトの Ofox または Aliyun Cloud Ambassador（阿里云云大使）リンク経由の登録や利用により、当サイトが手数料を得る場合があります。価格、特典、互換性は各事業者の最新ページが基準であり、参考情報です。"
+});
+Object.assign(i18n.ko, {
+  "推广说明：": "제휴 고지:",
+  "JXZNE AI 是独立运营网站，并非 Ofox、阿里云或本页所涉产品的官方网站。通过本站 Ofox 或阿里云云大使链接注册或消费，本站可能获得佣金。价格、优惠与兼容性以服务商当期页面为准，仅供参考。": "JXZNE AI는 독립 운영 사이트이며 Ofox, Alibaba Cloud 또는 이 페이지 제품의 공식 사이트가 아닙니다. 본 사이트의 Ofox 또는 Aliyun Cloud Ambassador(阿里云云大使) 링크로 가입하거나 이용하면 수수료를 받을 수 있습니다. 가격, 혜택, 호환성은 제공사의 현재 페이지를 따르며 참고용입니다."
+});
+Object.assign(i18n.vi, {
+  "推广说明：": "Công bố liên kết:",
+  "JXZNE AI 是独立运营网站，并非 Ofox、阿里云或本页所涉产品的官方网站。通过本站 Ofox 或阿里云云大使链接注册或消费，本站可能获得佣金。价格、优惠与兼容性以服务商当期页面为准，仅供参考。": "JXZNE AI là trang độc lập, không phải trang chính thức của Ofox, Alibaba Cloud hay sản phẩm trên trang này. Đăng ký hoặc chi tiêu qua liên kết Ofox hoặc Aliyun Cloud Ambassador (阿里云云大使) có thể mang lại hoa hồng cho trang. Giá, ưu đãi và khả năng tương thích theo trang hiện tại của nhà cung cấp và chỉ mang tính tham khảo."
+});
+Object.assign(i18n.th, {
+  "推广说明：": "การเปิดเผยพันธมิตร:",
+  "JXZNE AI 是独立运营网站，并非 Ofox、阿里云或本页所涉产品的官方网站。通过本站 Ofox 或阿里云云大使链接注册或消费，本站可能获得佣金。价格、优惠与兼容性以服务商当期页面为准，仅供参考。": "JXZNE AI เป็นเว็บไซต์อิสระ ไม่ใช่เว็บไซต์ทางการของ Ofox, Alibaba Cloud หรือผลิตภัณฑ์ในหน้านี้ การสมัครหรือใช้จ่ายผ่านลิงก์ Ofox หรือ Aliyun Cloud Ambassador (阿里云云大使) อาจทำให้เว็บไซต์ได้รับค่าคอมมิชชัน ราคา ข้อเสนอ และความเข้ากันได้ให้ยึดหน้าปัจจุบันของผู้ให้บริการ และใช้เพื่ออ้างอิงเท่านั้น"
+});
 const originalNodes = [];
 const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
 while (walker.nextNode()) {

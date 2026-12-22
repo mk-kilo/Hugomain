@@ -20,11 +20,11 @@
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="OpenAI 兼容 API 的 401、404、429 和超时怎么查 | JXZNE AI">
   <meta name="twitter:description" content="按密钥、路径、模型 id、请求频率和客户端超时排查。">
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://jxzne.com/openai-api-errors.html#webpage","url":"https://jxzne.com/openai-api-errors.html","name":"OpenAI 兼容 API 的 401、404、429 和超时怎么查 | JXZNE AI","description":"按密钥、路径、模型 id、请求频率和客户端超时排查 OpenAI 兼容 Chat Completions。","inLanguage":"zh-CN","publisher":{"@type":"Organization","name":"JXZNE AI","url":"https://jxzne.com/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://jxzne.com/"},{"@type":"ListItem","position":2,"name":"OpenAI 兼容 API 常见错误","item":"https://jxzne.com/openai-api-errors.html"}]},{"@type":"FAQPage","@id":"https://jxzne.com/openai-api-errors.html#faq","url":"https://jxzne.com/openai-api-errors.html","inLanguage":"zh-CN","mainEntity":[{"@type":"Question","name":"401 Unauthorized 先查什么？","acceptedAnswer":{"@type":"Answer","text":"确认 Authorization 是 Bearer 加一个空格再加密钥，密钥没有多余空格、换行或引号，并且这把密钥属于你填写的那个 Base URL 的账户。OpenAI 的密钥不能调用 api.ofox.io，反过来也不行。不要把密钥贴到公开页面。"}},{"@type":"Question","name":"404 或 model not found 先查什么？","acceptedAnswer":{"@type":"Answer","text":"SDK 的根地址用 https://api.ofox.io/v1，不要再加 /chat/completions。curl 的完整地址只含一次 /chat/completions。模型 id 必须来自该服务商的目录，例如 openai/gpt-5.4。只提供 Responses 的模型用 Chat Completions 去调，也可能是 404。"}},{"@type":"Question","name":"429 是不是表示价格不对？","acceptedAnswer":{"@type":"Answer","text":"不是。429 表示服务端要求降低频率或当前容量不足。先降低并发，并在响应有 Retry-After 时按那个秒数等待。余额问题看服务商控制台，本页不指定 Ofox 的欠费状态码。"}},{"@type":"Question","name":"超时是不是服务端的一种 HTTP 状态？","acceptedAnswer":{"@type":"Answer","text":"多数时候是客户端先断开。先分清客户端 timeout 和 HTTP 408 或 504。官方 SDK 可以调大 timeout，本页不给固定秒数。需要边生成边返回时，Chat Completions 有 stream 字段。"}}]}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://jxzne.com/openai-api-errors.html#webpage","url":"https://jxzne.com/openai-api-errors.html","name":"OpenAI 兼容 API 的 401、404、429 和超时怎么查 | JXZNE AI","description":"按密钥、路径、模型 id、请求频率和客户端超时排查 OpenAI 兼容 Chat Completions。","inLanguage":"zh-CN","publisher":{"@type":"Organization","name":"JXZNE AI","url":"https://jxzne.com/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://jxzne.com/"},{"@type":"ListItem","position":2,"name":"OpenAI 兼容 API 常见错误","item":"https://jxzne.com/openai-api-errors.html"}]},{"@type":"FAQPage","@id":"https://jxzne.com/openai-api-errors.html#faq","url":"https://jxzne.com/openai-api-errors.html","inLanguage":"zh-CN","mainEntity":[{"@type":"Question","name":"401 Unauthorized 先查什么？","acceptedAnswer":{"@type":"Answer","text":"确认 Authorization 是 Bearer 加一个空格再加密钥，密钥没有多余空格、换行或引号，并且这把密钥属于你填写的那个 Base URL 的账户。OpenAI 的密钥不能调用 api.ofox.io，反过来也不行。不要把密钥贴到公开页面。"}},{"@type":"Question","name":"404 或 model not found 先查什么？","acceptedAnswer":{"@type":"Answer","text":"SDK 的根地址用 https://api.ofox.io/v1，不要再加 /chat/completions。curl 的完整地址只含一次 /chat/completions。模型 id 必须来自该服务商的目录，例如 openai/gpt-6.2-sol。只提供 Responses 的模型用 Chat Completions 去调，也可能是 404。"}},{"@type":"Question","name":"429 是不是表示价格不对？","acceptedAnswer":{"@type":"Answer","text":"不是。429 表示服务端要求降低频率或当前容量不足。先降低并发，并在响应有 Retry-After 时按那个秒数等待。余额问题看服务商控制台，本页不指定 Ofox 的欠费状态码。"}},{"@type":"Question","name":"超时是不是服务端的一种 HTTP 状态？","acceptedAnswer":{"@type":"Answer","text":"多数时候是客户端先断开。先分清客户端 timeout 和 HTTP 408 或 504。官方 SDK 可以调大 timeout，本页不给固定秒数。需要边生成边返回时，Chat Completions 有 stream 字段。"}}]}]}</script>
 </head>
 <body>
 <header class="nav">
-  <a class="brand" href="/"><span class="brand-mark" aria-hidden="true">J</span>JXZNE AI</a>
+  <a class="brand" href="/"><span class="brand-mark" aria-hidden="true">J</span> JXZNE AI</a>
   <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="site-nav"><span class="nav-toggle-bars" aria-hidden="true"></span><span class="nav-toggle-label">菜单</span></button>
   <nav id="site-nav" class="nav-links">
     <a href="openai-compatible-api.html">调用示例</a>
@@ -38,7 +38,7 @@
   </nav>
   <span class="nav-crosslink-row"><a class="nav-crosslink" href="https://tokenhubs.dev/?utm_source=jxzne" target="_blank" rel="noopener noreferrer">英文计算器 → tokenhubs.dev</a></span>
 </header>
-<div class="site-disclosure" role="note"><strong>推广说明：</strong>JXZNE AI 是独立运营的 Ofox 推荐推广网站，并非 Ofox 官方网站。通过本站 Ofox 专属链接注册或消费，本站可能获得佣金。模型价格、优惠及兼容性以服务商实际公布为准。本站同时参与 Ofox 合作伙伴计划与阿里云云大使。</div>
+<div class="site-disclosure" role="note"><strong>推广说明：</strong>JXZNE AI 是独立运营网站，并非 Ofox、阿里云或本页所涉产品的官方网站。通过本站 Ofox 或阿里云云大使链接注册或消费，本站可能获得佣金。价格、优惠与兼容性以服务商当期页面为准，仅供参考。</div>
 <main class="pricing-hub">
   <section class="pricing-hub-hero">
     <span class="kicker">API ERRORS</span>
@@ -71,11 +71,11 @@
         </tbody>
       </table>
     </div>
-    <p>模型 id 用目录里的完整字符串。本站示例用 <code>openai/gpt-5.4</code>，因为 2026-11-12 的公开目录包含这个 id，不包含 <code>openai/gpt-5.6</code>。短名字或你记得的旧名字都不算数。用 <a href="list-openai-models.html">GET /v1/models</a> 核对。</p>
+    <p>模型 id 用目录里的完整字符串。本站示例用 <code>openai/gpt-6.2-sol</code>，因为 2026-12-21 的公开目录包含这个 id。短名字或你记得的旧名字都不算数。用 <a href="list-openai-models.html">GET /v1/models</a> 核对。</p>
     <p>协议也不要混。本仓库记录的 Ofox 文档说明是：<code>openai/gpt-5.4-pro</code> 和 Codex 系列只走 Responses API。对它们发 Chat Completions，可能就是 404。以 Ofox 当期文档为准：<a href="https://ofox.io/docs/api/openai/chat-completions" target="_blank" rel="noopener noreferrer">Chat Completions</a>。调用示例在 <a href="openai-compatible-api.html">Python / Node / curl</a>。</p>
   </section>
 
-  <aside class="context-cta"><h2>一个 OpenAI 兼容根地址</h2><p>Ofox 的 <a href="https://ofox.io/docs/api/openai/chat-completions" target="_blank" rel="noopener noreferrer">Chat Completions 文档</a>把根地址写成 <code>https://api.ofox.io/v1</code>。<a href="https://ofox.io/docs/develop/observability/pricing" target="_blank" rel="noopener noreferrer">计费说明</a>写的是按量付费：按实际用量结算，没有月费套餐。本站 <a href="ofox-public-prices.json">ofox-public-prices.json</a>（刷新于 2026-11-22）里的模型 id 带有不止一个提供商前缀。这里没有记录到一次已通过的付费调用。</p><p><a class="btn btn-primary" href="https://ofox.io/x/jtoken" target="_blank" rel="sponsored noopener" data-cta="zh-errors-mid" data-cta-position="mid-article" data-outbound="affiliate">获取 Ofox API Key</a> <span class="affiliate-disclosure">本站参与 Ofox 合作伙伴计划与阿里云云大使，通过对应链接注册或消费可能获得佣金</span></p></aside><section class="pricing-hub-section" id="429">
+  <aside class="context-cta"><h2>一个 OpenAI 兼容根地址</h2><p>Ofox 的 <a href="https://ofox.io/docs/api/openai/chat-completions" target="_blank" rel="noopener noreferrer">Chat Completions 文档</a>把根地址写成 <code>https://api.ofox.io/v1</code>。<a href="https://ofox.io/docs/develop/observability/pricing" target="_blank" rel="noopener noreferrer">计费说明</a>写的是按量付费：按实际用量结算，没有月费套餐。本站 <a href="ofox-public-prices.json">ofox-public-prices.json</a>（刷新于 2026-11-22）里的模型 id 带有不止一个提供商前缀。这里没有记录到一次已通过的付费调用。</p><p><a class="btn btn-primary" href="https://ofox.io/x/jtoken" target="_blank" rel="sponsored noopener" data-cta="zh-errors-mid" data-cta-position="mid-article" data-outbound="affiliate">获取 Ofox API Key</a></p></aside><section class="pricing-hub-section" id="429">
     <h2>429</h2>
     <p>429 表示服务端要求你降低请求频率，或者当前容量不够。它不是一张价目，也不能从这里读出“贵了多少”。</p>
     <ol class="step-list">
@@ -100,7 +100,7 @@
 )
 
 response = client.chat.completions.create(
-    model="openai/gpt-5.4",
+    model="openai/gpt-6.2-sol",
     messages=[{"role": "user", "content": "Hello"}],
     stream=True,
 )</code></pre></div>
@@ -115,7 +115,7 @@ response = client.chat.completions.create(
     </details>
     <details>
       <summary>404 或 model not found 先查什么？</summary>
-      <p>SDK 的根地址用 <code>https://api.ofox.io/v1</code>，不要再加 <code>/chat/completions</code>。curl 的完整地址只含一次 <code>/chat/completions</code>。模型 id 必须来自该服务商的目录，例如 <code>openai/gpt-5.4</code>。只提供 Responses 的模型用 Chat Completions 去调，也可能是 404。</p>
+      <p>SDK 的根地址用 <code>https://api.ofox.io/v1</code>，不要再加 <code>/chat/completions</code>。curl 的完整地址只含一次 <code>/chat/completions</code>。模型 id 必须来自该服务商的目录，例如 <code>openai/gpt-6.2-sol</code>。只提供 Responses 的模型用 Chat Completions 去调，也可能是 404。</p>
     </details>
     <details>
       <summary>429 是不是表示价格不对？</summary>
@@ -131,11 +131,10 @@ response = client.chat.completions.create(
     <p class="calc-note">工具侧的短说明仍在 <a href="guides.html#troubleshoot">配置教程</a>。编程工具和这里的 HTTP 调用不是同一条路径。模型 id：<a href="list-openai-models.html">列表接口</a>。请求形状：<a href="openai-compatible-api.html">Python / Node / curl</a>。</p>
     <h2>密钥本身要先能签发</h2>
     <p>401 有时只是因为还没有这把密钥。账号在 Ofox 创建。</p>
-    <p><a class="btn btn-primary" href="https://ofox.io/x/jtoken" target="_blank" rel="sponsored noopener" data-cta="primary" data-cta-position="after-answer" data-outbound="affiliate">获取 Ofox API Key</a><span class="affiliate-disclosure">本站参与 Ofox 合作伙伴计划与阿里云云大使，通过对应链接注册或消费可能获得佣金</span></p>
-    <p class="affiliate-note">赞助披露：这是 Ofox 联盟／推荐链接。符合条件的注册或消费可能为 JXZNE 带来佣金。本页不把某一次报错写成已复现的 Ofox 缺陷。本站同时参与 Ofox 合作伙伴计划与阿里云云大使。</p>
+    <p><a class="btn btn-primary" href="https://ofox.io/x/jtoken" target="_blank" rel="sponsored noopener" data-cta="primary" data-cta-position="after-answer" data-outbound="affiliate">获取 Ofox API Key</a></p>
   </section>
 </main>
-<footer><div class="brand"><span class="brand-mark" aria-hidden="true">J</span>JXZNE AI</div><p>© 2026 JXZNE AI · 排查步骤，不是错误码实测</p><a href="en/openai-api-errors.html" hreflang="en" lang="en">English</a> · <a href="/">首页</a> · <a class="sister-footer" href="https://tokenhubs.dev/?utm_source=jxzne&utm_medium=referral&utm_campaign=footer" target="_blank" rel="noopener">tokenhubs.dev 计算器</a></footer>
+<footer><div class="brand"><span class="brand-mark" aria-hidden="true">J</span> JXZNE AI</div><p>© 2026 JXZNE AI</p><a href="en/openai-api-errors.html" hreflang="en" lang="en">English</a> · <a href="/">首页</a> · <a class="sister-footer" href="https://tokenhubs.dev/?utm_source=jxzne&utm_medium=referral&utm_campaign=footer" target="_blank" rel="noopener">tokenhubs.dev 计算器</a></footer>
 <script>try{if(new URLSearchParams(location.search).get("lang")==="zh")localStorage.setItem("jxzne-locale","zh-CN")}catch(e){}</script>
 <script src="assets/analytics-config.js"></script>
 <script src="assets/analytics.js"></script>
