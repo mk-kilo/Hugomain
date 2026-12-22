@@ -24,7 +24,7 @@
 </head>
 <body>
 <header class="nav">
-  <a class="brand" href="./"><span class="brand-mark" aria-hidden="true">J</span>JXZNE AI</a>
+  <a class="brand" href="./"><span class="brand-mark" aria-hidden="true">J</span> JXZNE AI</a>
   <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="site-nav"><span class="nav-toggle-bars" aria-hidden="true"></span><span class="nav-toggle-label">Menu</span></button>
   <nav id="site-nav" class="nav-links">
     <a href="openai-compatible-api.html">Python / Node / curl</a>
@@ -38,7 +38,7 @@
   </nav>
   <span class="nav-crosslink-row"><a class="nav-crosslink" href="https://tokenhubs.dev/?utm_source=jxzne" target="_blank" rel="noopener noreferrer">English Calculator → tokenhubs.dev</a></span>
 </header>
-<div class="site-disclosure" role="note"><strong>Affiliate disclosure:</strong> JXZNE AI is an independent Ofox referral site, not Ofox and not an official model provider. Eligible signups or spend through our Ofox link may earn us a commission. Prices and compatibility follow the provider. This site also participates in the Ofox partner program and the Aliyun Cloud Ambassador program (阿里云云大使).</div>
+<div class="site-disclosure" role="note"><strong>Affiliate disclosure:</strong> JXZNE AI is an independent site, not Ofox, Alibaba Cloud, or the official site of the products mentioned. Eligible signups or spend through our Ofox or Aliyun Cloud Ambassador (阿里云云大使) links may earn us a commission. Prices, offers, and compatibility follow the provider’s current page and are for reference only.</div>
 <main class="pricing-hub">
   <section class="pricing-hub-hero">
     <span class="kicker">LOCAL CHAT</span>
@@ -54,7 +54,7 @@
 Chat path: https://api.ofox.io/v1/chat/completions
 API Key: YOUR_API_KEY
 Model IDs:
-  openai/gpt-5.4
+  openai/gpt-6.2-sol
   openai/gpt-5.4-mini
   deepseek/deepseek-v4.1-flash</code></pre></div>
   </section>
@@ -99,7 +99,7 @@ Model IDs:
       <li>Set Provider Name to a name you will recognize, such as Ofox. Put the Ofox key in API Key. The model-service settings page also describes Add API key inside the API Key field, then Save and close. <a href="https://cherryai.com/docs/en/pre-basic/settings/providers/" target="_blank" rel="noopener noreferrer">Model service settings</a></li>
       <li>Under Endpoint settings, fill the OpenAI API root. Leave the Anthropic, Gemini, and image URL fields for other protocols. This page uses the OpenAI chat endpoint. A preview of the final request path appears under the field.</li>
       <li>Click Add. On the provider page, turn on the switch in the upper right. The doc says a disabled provider’s models stay out of the model list.</li>
-      <li>Click Sync models to the right of the Models heading and add the models you will use. The + beside it takes a Model ID, Model Name, and Group Name. The Model ID is the full catalog id, such as <code>openai/gpt-5.4</code>.</li>
+      <li>Click Sync models to the right of the Models heading and add the models you will use. The + beside it takes a Model ID, Model Name, and Group Name. The Model ID is the full catalog id, such as <code>openai/gpt-6.2-sol</code>.</li>
       <li>Click Model Check to the right of API Key. The doc says the check uses the last chat model added to the list.</li>
     </ol>
     <p>Ofox’s Cherry Studio page sets the API Host for both OpenAI Chat and OpenAI Response to <code>https://api.ofox.io/v1</code>, and says not to add a trailing slash. Accessed 2026-11-26. <a href="https://ofox.io/docs/integrations/cherry-studio" target="_blank" rel="noopener noreferrer">Ofox Cherry Studio doc</a></p>
@@ -108,7 +108,7 @@ Model IDs:
     <div class="snippet"><div>Cherry Studio · API Host from the Ofox doc<button class="copy-code" type="button" data-copy="cherry-snippet">Copy</button></div><pre id="cherry-snippet"><code>Provider Name: Ofox
 API Key: YOUR_API_KEY
 API Host: https://api.ofox.io/v1
-Model ID: openai/gpt-5.4</code></pre></div>
+Model ID: openai/gpt-6.2-sol</code></pre></div>
     <p><strong>Where the chats are, and how to back them up</strong></p>
     <p>Data stays in the user directory. The documented defaults are macOS <code>/Users/yourname/Library/Application Support/CherryStudio</code>, Windows <code>C:\Users\yourname\AppData\Roaming\CherryStudio</code>, and Linux <code>/home/yourname/.config/CherryStudio</code>. Settings → Data → Data Directory shows the live path on the App Data row, and Open Directory opens it. <a href="https://cherryai.com/docs/en/pre-basic/personalization-settings/storage/" target="_blank" rel="noopener noreferrer">Storage location</a></p>
     <p>Backups are under Settings → Data. A full backup includes conversations and topics, assistants, knowledge bases, attachments, preferences, and provider configuration. API keys are included. Lite backup skips image, knowledge-base, and other data files and keeps chat history and settings. Click Backup at any time, or turn on automatic backup at the interval the screen offers. Local backup is another folder on disk. WebDAV or S3-compatible storage is the documented way to move a backup from one computer to another. The backup contains keys. Keep the file off shared drives you do not trust. <a href="https://cherryai.com/docs/en/pre-basic/data-settings/" target="_blank" rel="noopener noreferrer">Data settings</a></p>
@@ -122,7 +122,7 @@ Model ID: openai/gpt-5.4</code></pre></div>
       <li>Open Model Provider. If Ofox is not in the list, click Add at the bottom.</li>
       <li>Enter an API provider name. Choose OpenAI API compatible. The Gemini option is a different API type.</li>
       <li>Enter the API Key and API Host. The doc says the API path can usually be left alone. Its default is <code>/v1/chat/completions</code>.</li>
-      <li>Add at least one model. Capability checkboxes are optional. An unconfigured model is treated as a plain text model. Use the full catalog id, such as <code>openai/gpt-5.4</code>.</li>
+      <li>Add at least one model. Capability checkboxes are optional. An unconfigured model is treated as a plain text model. Use the full catalog id, such as <code>openai/gpt-6.2-sol</code>.</li>
       <li>Save, then click Check. The doc says a successful check reports that the connection succeeded. Go back to the home page, start a conversation, and send a message.</li>
     </ol>
     <p>Ofox’s Chatbox page sets the API Host for both OpenAI API Compatible and OpenAI Responses API Compatible to <code>https://api.ofox.io/v1</code>. Accessed 2026-11-26. <a href="https://ofox.io/docs/integrations/chatbox" target="_blank" rel="noopener noreferrer">Ofox Chatbox doc</a></p>
@@ -131,18 +131,18 @@ Model ID: openai/gpt-5.4</code></pre></div>
 Type: OpenAI API compatible
 API Key: YOUR_API_KEY
 API Host: https://api.ofox.io/v1
-Model: openai/gpt-5.4</code></pre></div>
+Model: openai/gpt-6.2-sol</code></pre></div>
     <p><strong>Where the chats are, and how to back them up</strong></p>
     <p>Chatbox’s user guide says chat history stays on the device and is not uploaded to Chatbox’s servers. Desktop paths are Windows <code>%APPDATA%\chatbox\</code>, macOS <code>~/Library/Application Support/chatbox/</code>, and Linux <code>~/.config/chatbox/</code>. iOS uses the app sandbox. Android uses app private storage. The same guide says that a third-party API receives the messages you send. A local transcript still leaves the device as the API request.</p>
     <p>Export is Settings → Data Management → Export Data. JSON is the format the guide describes for backup and recovery. Markdown is for reading and archiving. On Android the file is saved under <code>Documents/chatbox_ai_exports</code>. To restore, install Chatbox on the new device, open the same screen, choose Import Data, and pick the JSON file. The guide says there is no automatic multi-device sync, and Chatbox’s servers cannot restore a lost local history. Export the JSON before you change devices. <a href="https://chatboxai.app/en/guide/faq/data-storage" target="_blank" rel="noopener noreferrer">Data storage</a></p>
   </section>
 
-  <aside class="context-cta"><h2>The key belongs to this root</h2><p>Ofox’s <a href="https://ofox.io/docs/api/openai/chat-completions" target="_blank" rel="noopener noreferrer">Chat Completions doc</a> uses the base URL <code>https://api.ofox.io/v1</code>. The <a href="https://ofox.io/docs/develop/observability/pricing" target="_blank" rel="noopener noreferrer">pricing page</a> describes pay-as-you-go billing for what you use, with no monthly plan. Every client above needs a key for this root. These clients were not run on this site. Protocol smoke results are in the <a href="#protocols">protocols section</a>. That record does not include Codex, Claude Code, or Cursor.</p><p><a class="btn btn-primary" href="https://ofox.io/x/jtoken" target="_blank" rel="sponsored noopener" data-cta="en-chat-clients-mid" data-cta-position="mid-article" data-outbound="affiliate">Get an Ofox API key</a> <span class="affiliate-disclosure">This site participates in the Ofox partner program and the Aliyun Cloud Ambassador program (阿里云云大使). Signing up or spending through the matching link may earn a commission.</span></p></aside>
+  <aside class="context-cta"><h2>The key belongs to this root</h2><p>Ofox’s <a href="https://ofox.io/docs/api/openai/chat-completions" target="_blank" rel="noopener noreferrer">Chat Completions doc</a> uses the base URL <code>https://api.ofox.io/v1</code>. The <a href="https://ofox.io/docs/develop/observability/pricing" target="_blank" rel="noopener noreferrer">pricing page</a> describes pay-as-you-go billing for what you use, with no monthly plan. Every client above needs a key for this root. These clients were not run on this site. Protocol smoke results are in the <a href="#protocols">protocols section</a>. That record does not include Codex, Claude Code, or Cursor.</p><p><a class="btn btn-primary" href="https://ofox.io/x/jtoken" target="_blank" rel="sponsored noopener" data-cta="en-chat-clients-mid" data-cta-position="mid-article" data-outbound="affiliate">Get an Ofox API key</a></p></aside>
 
   <section class="pricing-hub-section" id="lobechat">
     <h2>LobeChat</h2>
     <p>LobeHub’s OpenAI guide says to open App Settings → AI Providers, select OpenAI, and enable the provider. Enter the API key. If you use a proxy or a compatible endpoint, enter its proxy URL. Select Check, enable the models you need, and pick one in the Agent settings. <a href="https://lobehub.com/docs/usage/providers/openai" target="_blank" rel="noopener noreferrer">LobeHub OpenAI guide</a></p>
-    <p>For a self-hosted install, <code>OPENAI_PROXY_URL</code> overrides the default <code>https://api.openai.com/v1</code>. That page says some proxies add <code>/v1</code> and some do not. If a test reply comes back empty, add <code>/v1</code> and try again. Ofox documents the root with <code>/v1</code>, so the value here is <code>https://api.ofox.io/v1</code>, with <code>OPENAI_API_KEY</code>. <code>OPENAI_MODEL_LIST</code> adds an id with a plus sign and separates items with commas, for example <code>+openai/gpt-5.4,+deepseek/deepseek-v4.1-flash</code>. <a href="https://lobehub.com/docs/self-hosting/environment-variables/model-provider" target="_blank" rel="noopener noreferrer">Model-provider environment variables</a></p>
+    <p>For a self-hosted install, <code>OPENAI_PROXY_URL</code> overrides the default <code>https://api.openai.com/v1</code>. That page says some proxies add <code>/v1</code> and some do not. If a test reply comes back empty, add <code>/v1</code> and try again. Ofox documents the root with <code>/v1</code>, so the value here is <code>https://api.ofox.io/v1</code>, with <code>OPENAI_API_KEY</code>. <code>OPENAI_MODEL_LIST</code> adds an id with a plus sign and separates items with commas, for example <code>+openai/gpt-6.2-sol,+deepseek/deepseek-v4.1-flash</code>. <a href="https://lobehub.com/docs/self-hosting/environment-variables/model-provider" target="_blank" rel="noopener noreferrer">Model-provider environment variables</a></p>
     <p>The deploy doc says LobeHub’s chat records are stored in the local browser, so redeploying the Docker image leaves those records in place. <a href="https://lobehub.com/docs/self-hosting/advanced/upstream-sync" target="_blank" rel="noopener noreferrer">Upstream sync</a> This run did not find an official page that names an export button, so this section does not name one. Keep the browser profile if you want the history. Clearing that site’s data clears the chats with it.</p>
   </section>
 
@@ -151,7 +151,7 @@ Model: openai/gpt-5.4</code></pre></div>
     <p>Open WebUI’s OpenAI-compatible guide says to open Settings → Connections (admin section), find Manage OpenAI API Connections, and click Add Connection. Set URL to the provider’s API root, set the API Key, and click Save. Verify Connection calls that host’s <code>/models</code> endpoint with a Bearer token. Saving the connection does not test it. When discovery is unavailable, type a model id under Model IDs and click +. <a href="https://docs.openwebui.com/getting-started/quick-start/connect-a-provider/starting-with-openai-compatible" target="_blank" rel="noopener noreferrer">Open WebUI docs</a></p>
     <div class="snippet"><div>Open WebUI connection fields<button class="copy-code" type="button" data-copy="webui-snippet">Copy</button></div><pre id="webui-snippet"><code>URL: https://api.ofox.io/v1
 API Key: YOUR_API_KEY
-Model ID: openai/gpt-5.4</code></pre></div>
+Model ID: openai/gpt-6.2-sol</code></pre></div>
     <p>Chats are stored in that instance’s database, <code>webui.db</code>, and the sidebar lists them. Devices signed into the same instance see the same history. <a href="https://docs.openwebui.com/features/chat-conversations/chat-features/history-search/" target="_blank" rel="noopener noreferrer">History</a> For an account export, click the profile name or avatar at the bottom left, choose Settings, open Data Controls, and click Export Chats. That downloads every conversation as JSON. Import Chats on the same tab restores a JSON file. A single chat can be downloaded from the chat menu. The full history exports as JSON. <a href="https://docs.openwebui.com/features/chat-conversations/data-controls/import-export" target="_blank" rel="noopener noreferrer">Import and export</a> A server-level copy is the database file in the instance data directory. <a href="https://docs.openwebui.com/tutorials/maintenance/database" target="_blank" rel="noopener noreferrer">Database export</a></p>
   </section>
 
@@ -204,11 +204,10 @@ Model ID: openai/gpt-5.4</code></pre></div>
     <p class="calc-note">Related: <a href="guides.html">setup guides</a> · <a href="openai-compatible-base-url.html">base URL in other tools</a> · <a href="openai-compatible-api.html">Python / Node / curl</a> · <a href="list-openai-models.html">check a model id</a> · <a href="openai-api-errors.html">401 / 404 / 429 / timeout</a></p>
     <h2>Get a key before you fill the form</h2>
     <p>Every field above needs a key for <code>https://api.ofox.io/v1</code>. The account is opened on Ofox.</p>
-    <p><a class="btn btn-primary" href="https://ofox.io/x/jtoken" target="_blank" rel="sponsored noopener" data-cta="primary" data-cta-position="after-answer" data-outbound="affiliate">Get an Ofox API key</a><span class="affiliate-disclosure">This site participates in the Ofox partner program and the Aliyun Cloud Ambassador program (阿里云云大使). Signing up or spending through the matching link may earn a commission.</span></p>
-    <p class="affiliate-note">Disclosure: this is an Ofox affiliate / referral link. Qualifying signups or spend may earn JXZNE a commission. A client doc that allows a custom URL is not a recorded test of that client with Ofox. This site also participates in the Ofox partner program and the Aliyun Cloud Ambassador program (阿里云云大使).</p>
+    <p><a class="btn btn-primary" href="https://ofox.io/x/jtoken" target="_blank" rel="sponsored noopener" data-cta="primary" data-cta-position="after-answer" data-outbound="affiliate">Get an Ofox API key</a></p>
   </section>
 </main>
-<footer><div class="brand"><span class="brand-mark" aria-hidden="true">J</span>JXZNE AI</div><p>© 2026 JXZNE AI · Doc paths, unverified against Ofox</p><a href="../ofox-chat-clients.html" hreflang="zh-CN" lang="zh-CN">中文</a> · <a href="./">Home</a> · <a class="sister-footer" href="https://tokenhubs.dev/?utm_source=jxzne&utm_medium=referral&utm_campaign=footer" target="_blank" rel="noopener">tokenhubs.dev calculator</a></footer>
+<footer><div class="brand"><span class="brand-mark" aria-hidden="true">J</span> JXZNE AI</div><p>© 2026 JXZNE AI</p><a href="../ofox-chat-clients.html" hreflang="zh-CN" lang="zh-CN">中文</a> · <a href="./">Home</a> · <a class="sister-footer" href="https://tokenhubs.dev/?utm_source=jxzne&utm_medium=referral&utm_campaign=footer" target="_blank" rel="noopener">tokenhubs.dev calculator</a></footer>
 <script>try{localStorage.setItem("jxzne-locale","en")}catch(e){}</script>
 <script src="../assets/analytics-config.js"></script>
 <script src="../assets/analytics.js"></script>

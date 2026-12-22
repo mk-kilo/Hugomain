@@ -172,3 +172,5 @@ pre code{color:#c9d4e3}
   .provider-entries .btn,.ambassador-callout .btn{width:100%}
   .ambassador-callout{flex-direction:column;align-items:stretch}
 }
+
+.matrix-cheapest{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:16px 0 8px}.matrix-cheapest article{padding:18px;background:#142138;border:1px solid #354967;border-radius:13px}.matrix-cheapest small{display:block;color:#aebfd5}.matrix-cheapest strong{display:block;margin:8px 0;font-size:22px}.matrix-cheapest p{margin:0;color:#c5d0e2;line-height:1.55;font-size:13px}@media(max-width:800px){.matrix-cheapest{grid-template-columns:1fr}}

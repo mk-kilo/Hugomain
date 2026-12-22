@@ -24,7 +24,7 @@
 </head>
 <body>
 <header class="nav">
-  <a class="brand" href="./"><span class="brand-mark" aria-hidden="true">J</span>JXZNE AI</a>
+  <a class="brand" href="./"><span class="brand-mark" aria-hidden="true">J</span> JXZNE AI</a>
   <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="site-nav"><span class="nav-toggle-bars" aria-hidden="true"></span><span class="nav-toggle-label">Menu</span></button>
   <nav id="site-nav" class="nav-links">
     <a href="openai-compatible-api.html">Python / Node / curl</a>
@@ -38,13 +38,13 @@
   </nav>
   <span class="nav-crosslink-row"><a class="nav-crosslink" href="https://tokenhubs.dev/?utm_source=jxzne" target="_blank" rel="noopener noreferrer">English Calculator → tokenhubs.dev</a></span>
 </header>
-<div class="site-disclosure" role="note"><strong>Affiliate disclosure:</strong> JXZNE AI is an independent Ofox referral site, not Ofox and not an official model provider. Eligible signups or spend through our Ofox link may earn us a commission. Prices and compatibility follow the provider. This site also participates in the Ofox partner program and the Aliyun Cloud Ambassador program (阿里云云大使).</div>
+<div class="site-disclosure" role="note"><strong>Affiliate disclosure:</strong> JXZNE AI is an independent site, not Ofox, Alibaba Cloud, or the official site of the products mentioned. Eligible signups or spend through our Ofox or Aliyun Cloud Ambassador (阿里云云大使) links may earn us a commission. Prices, offers, and compatibility follow the provider’s current page and are for reference only.</div>
 <main class="pricing-hub">
   <section class="pricing-hub-hero">
     <span class="kicker">BASE URL</span>
     <h1>OpenAI-compatible base URL: what to change and where to set it</h1>
     <p>This page covers five tools. Each tool’s own documentation describes an OpenAI-compatible API root other than <code>https://api.openai.com/v1</code>. Ofox documents the matching root as <code>https://api.ofox.io/v1</code>. Filling in that root is not a client test this site has run. Every section below is unverified.</p>
-    <p><strong>Short answer:</strong> an OpenAI-compatible base URL is the root address that the OpenAI SDK or a client app sends requests to. Moving from OpenAI to a compatible provider means pointing that root somewhere else, and replacing the key with one issued by that provider. Ofox’s quick start says it is “Compatible with the official OpenAI, Anthropic, and Gemini SDKs. Only the API address and key need to change.” (<a href="https://ofox.io/docs/develop" target="_blank" rel="noopener noreferrer">ofox.io/docs/develop</a>, read 2026-12-12). In practice the model id is the third value to check: it has to be an id from the provider’s own catalog, such as <code>openai/gpt-5.4</code> on Ofox.</p>
+    <p><strong>Short answer:</strong> an OpenAI-compatible base URL is the root address that the OpenAI SDK or a client app sends requests to. Moving from OpenAI to a compatible provider means pointing that root somewhere else, and replacing the key with one issued by that provider. Ofox’s quick start says it is “Compatible with the official OpenAI, Anthropic, and Gemini SDKs. Only the API address and key need to change.” (<a href="https://ofox.io/docs/develop" target="_blank" rel="noopener noreferrer">ofox.io/docs/develop</a>, read 2026-12-12). In practice the model id is the third value to check: it has to be an id from the provider’s own catalog, such as <code>openai/gpt-6.2-sol</code> on Ofox.</p>
     <p>This page is about <em>where</em> to put the URL in apps and tools that read it from a settings screen or a config file. If you write the code yourself with the OpenAI SDK in Python or Node, or with curl, the <a href="openai-compatible-api.html">Python, Node and curl page</a> shows the custom <code>base_url</code> in code.</p>
     <p>Cursor, Claude Code, and Codex are not on this list. Ofox marks direct Cursor use as unsuitable. Codex and Claude Code do not necessarily speak Chat Completions, and this site has not verified those clients.</p>
   </section>
@@ -71,7 +71,7 @@
     <p>Open WebUI’s OpenAI-compatible guide says to open Settings → Connections, add an OpenAI API connection, set the URL to the provider’s <code>/v1</code> root, and set the API key. If model discovery is unavailable, add model ids to the allowlist. <a href="https://docs.openwebui.com/getting-started/quick-start/connect-a-provider/starting-with-openai-compatible.md" target="_blank" rel="noopener noreferrer">Open WebUI docs</a></p>
     <div class="snippet"><div>Connection fields · not a verified Ofox session<button class="copy-code" type="button" data-copy="webui-snippet">Copy</button></div><pre id="webui-snippet"><code>URL: https://api.ofox.io/v1
 API Key: YOUR_API_KEY
-Model ID if discovery fails: openai/gpt-5.4</code></pre></div>
+Model ID if discovery fails: openai/gpt-6.2-sol</code></pre></div>
     <p>That doc also shows <code>OPENAI_API_BASE_URL</code> and <code>OPENAI_API_KEY</code>. Menu names move between versions. Follow the doc for the version you installed.</p>
   </section>
 
@@ -84,14 +84,14 @@ schema: v1
 models:
   - name: Example model
     provider: openai
-    model: openai/gpt-5.4
+    model: openai/gpt-6.2-sol
     apiBase: https://api.ofox.io/v1
     apiKey: YOUR_API_KEY
     useResponsesApi: false</code></pre></div>
     <p>The same page says Continue uses OpenAI’s <code>/responses</code> endpoint by default for o-series and gpt-5 models. Their doc shows <code>useResponsesApi: false</code> when you need Chat Completions. Whether a model id is offered on <code>/chat/completions</code>, <code>/responses</code>, or both is a provider catalog question. This site has not called Ofox from Continue.</p>
   </section>
 
-  <aside class="context-cta"><h2>One OpenAI-compatible base URL</h2><p>Ofox’s <a href="https://ofox.io/docs/api/openai/chat-completions" target="_blank" rel="noopener noreferrer">Chat Completions doc</a> uses the base URL <code>https://api.ofox.io/v1</code>. The <a href="https://ofox.io/docs/develop/observability/pricing" target="_blank" rel="noopener noreferrer">pricing page</a> describes pay-as-you-go billing for what you use, with no monthly plan. Model ids in this site’s <a href="../ofox-public-prices.json">ofox-public-prices.json</a> (refreshed 2026-11-22) use more than one provider prefix. No successful paid call is recorded here.</p><p><a class="btn btn-primary" href="https://ofox.io/x/jtoken" target="_blank" rel="sponsored noopener" data-cta="en-base-url-mid" data-cta-position="mid-article" data-outbound="affiliate">Get an Ofox API key</a> <span class="affiliate-disclosure">This site participates in the Ofox partner program and the Aliyun Cloud Ambassador program (阿里云云大使). Signing up or spending through the matching link may earn a commission.</span></p></aside><section class="pricing-hub-section" id="librechat">
+  <aside class="context-cta"><h2>One OpenAI-compatible base URL</h2><p>Ofox’s <a href="https://ofox.io/docs/api/openai/chat-completions" target="_blank" rel="noopener noreferrer">Chat Completions doc</a> uses the base URL <code>https://api.ofox.io/v1</code>. The <a href="https://ofox.io/docs/develop/observability/pricing" target="_blank" rel="noopener noreferrer">pricing page</a> describes pay-as-you-go billing for what you use, with no monthly plan. Model ids in this site’s <a href="../ofox-public-prices.json">ofox-public-prices.json</a> (refreshed 2026-11-22) use more than one provider prefix. No successful paid call is recorded here.</p><p><a class="btn btn-primary" href="https://ofox.io/x/jtoken" target="_blank" rel="sponsored noopener" data-cta="en-base-url-mid" data-cta-position="mid-article" data-outbound="affiliate">Get an Ofox API key</a></p></aside><section class="pricing-hub-section" id="librechat">
     <h2>LibreChat</h2>
     <p>LibreChat’s custom-endpoint doc says that omitting <code>provider</code> uses the OpenAI-compatible client, that <code>baseURL</code> is the API root, and that the app appends <code>/chat/completions</code>. Set <code>directEndpoint: true</code> only when <code>baseURL</code> is already the full completions URL. <a href="https://www.librechat.ai/docs/configuration/librechat_yaml/object_structure/custom_endpoint" target="_blank" rel="noopener noreferrer">LibreChat docs</a></p>
     <div class="snippet"><div>librechat.yaml · each user supplies a key<button class="copy-code" type="button" data-copy="libre-snippet">Copy</button></div><pre id="libre-snippet"><code>endpoints:
@@ -100,7 +100,7 @@ models:
       apiKey: "user_provided"
       baseURL: "https://api.ofox.io/v1"
       models:
-        default: ["openai/gpt-5.4"]
+        default: ["openai/gpt-6.2-sol"]
         fetch: true</code></pre></div>
     <p><code>user_provided</code> is their documented value: each person types a key in the UI instead of committing one. This site has not run LibreChat.</p>
   </section>
@@ -111,7 +111,7 @@ models:
     <div class="snippet"><div>Cline setting fields<button class="copy-code" type="button" data-copy="cline-snippet">Copy</button></div><pre id="cline-snippet"><code>API Provider: OpenAI Compatible
 Base URL: https://api.ofox.io/v1
 API Key: YOUR_API_KEY
-Model ID: openai/gpt-5.4</code></pre></div>
+Model ID: openai/gpt-6.2-sol</code></pre></div>
     <p>Their troubleshooting describes “Model Not Found” as a model id or Base URL that does not match that provider. This site has not installed Cline to check Ofox.</p>
   </section>
 
@@ -121,12 +121,12 @@ Model ID: openai/gpt-5.4</code></pre></div>
     <div class="snippet"><div>Python · LiteLLM’s openai/ prefix<button class="copy-code" type="button" data-copy="litellm-snippet">Copy</button></div><pre id="litellm-snippet"><code>import litellm
 
 response = litellm.completion(
-    model="openai/openai/gpt-5.4",
+    model="openai/openai/gpt-6.2-sol",
     api_base="https://api.ofox.io/v1",
     api_key="YOUR_API_KEY",
     messages=[{"role": "user", "content": "Hello"}],
 )</code></pre></div>
-    <p>The prefix looks repeated because two names are stacked. The leading <code>openai/</code> is LiteLLM’s route. The rest, <code>openai/gpt-5.4</code>, is the model id in the Ofox catalog. This site has not run this snippet.</p>
+    <p>The prefix looks repeated because two names are stacked. The leading <code>openai/</code> is LiteLLM’s route. The rest, <code>openai/gpt-6.2-sol</code>, is the model id in the Ofox catalog. This site has not run this snippet.</p>
   </section>
 
   <section class="pricing-hub-section dev-faq" id="faq">
@@ -157,11 +157,10 @@ response = litellm.completion(
     <p class="calc-note">Related: <a href="openai-compatible-api.html">custom base_url in Python, Node and curl</a> · <a href="one-api-key-claude-gemini.html">one API key for Claude and Gemini</a> · <a href="https://tokenhubs.dev/agent-api-budget-calculator" target="_blank" rel="noopener">agent API budget calculator</a> · <a href="list-openai-models.html">check a model id</a> · <a href="openai-api-errors.html">401 / 404 / 429 / timeout</a> · <a href="case-study.html">smoke record</a></p>
     <h2>Get a key before you fill the form</h2>
     <p>Every field above needs a key for this API root. The account is opened on Ofox.</p>
-    <p><a class="btn btn-primary" href="https://ofox.io/x/jtoken" target="_blank" rel="sponsored noopener" data-cta="primary" data-cta-position="after-answer" data-outbound="affiliate">Get an Ofox API key</a><span class="affiliate-disclosure">This site participates in the Ofox partner program and the Aliyun Cloud Ambassador program (阿里云云大使). Signing up or spending through the matching link may earn a commission.</span></p>
-    <p class="affiliate-note">Disclosure: this is an Ofox affiliate / referral link. Qualifying signups or spend may earn JXZNE a commission. A tool doc that allows a custom URL is not a recorded test of that tool with Ofox. This site also participates in the Ofox partner program and the Aliyun Cloud Ambassador program (阿里云云大使).</p>
+    <p><a class="btn btn-primary" href="https://ofox.io/x/jtoken" target="_blank" rel="sponsored noopener" data-cta="primary" data-cta-position="after-answer" data-outbound="affiliate">Get an Ofox API key</a></p>
   </section>
 </main>
-<footer><div class="brand"><span class="brand-mark" aria-hidden="true">J</span>JXZNE AI</div><p>© 2026 JXZNE AI · Doc paths, unverified against Ofox</p><a href="../openai-compatible-base-url.html" hreflang="zh-CN" lang="zh-CN">中文</a> · <a href="./">Home</a> · <a class="sister-footer" href="https://tokenhubs.dev/?utm_source=jxzne&utm_medium=referral&utm_campaign=footer" target="_blank" rel="noopener">tokenhubs.dev calculator</a></footer>
+<footer><div class="brand"><span class="brand-mark" aria-hidden="true">J</span> JXZNE AI</div><p>© 2026 JXZNE AI</p><a href="../openai-compatible-base-url.html" hreflang="zh-CN" lang="zh-CN">中文</a> · <a href="./">Home</a> · <a class="sister-footer" href="https://tokenhubs.dev/?utm_source=jxzne&utm_medium=referral&utm_campaign=footer" target="_blank" rel="noopener">tokenhubs.dev calculator</a></footer>
 <script>try{localStorage.setItem("jxzne-locale","en")}catch(e){}</script>
 <script src="../assets/analytics-config.js"></script>
 <script src="../assets/analytics.js"></script>
