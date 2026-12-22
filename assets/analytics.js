@@ -205,6 +205,7 @@
         });
       }
       var referral = isAffiliateHref(href);
+      if (!referral && link.getAttribute("data-outbound") === "reference") return;
       if (!referral && !/ofox\.(ai|io)/i.test(href)) return;
       var position = link.getAttribute("data-cta-position") || "";
       if (referral && analyticsOn) position = annotateAffiliate(link);
