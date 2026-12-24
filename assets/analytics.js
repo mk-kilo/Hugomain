@@ -87,7 +87,7 @@
   }
 
   function pagePath() {
-    return (window.location.pathname || "/") + (window.location.search || "");
+    return (window.location.pathname || "/");
   }
 
   function uiLang() {
@@ -183,7 +183,7 @@
             });
           }
         }
-        track("copy_code", {event_category: "engagement", event_label: labelOf(copy)});
+        track("copy_code", {event_category: "engagement", event_label: copyId === "ofox-1214" ? "ofox-1214" : labelOf(copy), page_path: pagePath()});
       }
 
       var langLink = target.closest(".lang-switch a");
@@ -205,16 +205,28 @@
         });
       }
       var referral = isAffiliateHref(href);
-      if (!referral && !/ofox\.(ai|io)/i.test(href)) return;
+      if (!referral) {
+        var step = link.getAttribute("data-step");
+        var action = "";
+        if (step === "tutorial" || step === "signup") action = "tutorial_click";
+        else if (step === "tokenhubs") action = "cross_site_click";
+        else if (link.getAttribute("data-outbound") === "reference" ||
+                 /^(www\.)?ofox\.(ai|io)$/i.test(link.hostname)) {
+          action = "reference_click";
+          step = link.hostname;
+        }
+        if (action) track(action, {page_path: pagePath(), event_label: step});
+        return;
+      }
       var position = link.getAttribute("data-cta-position") || "";
-      if (referral && analyticsOn) position = annotateAffiliate(link);
+      if (analyticsOn) position = annotateAffiliate(link);
       track("affiliate_click", {
         event_category: "affiliate",
         event_label: labelOf(link),
         page_path: pagePath().slice(0, 200),
         cta_position: position,
         cta_id: link.getAttribute("data-cta") || "unlabeled",
-        link_url: (link.href || href).split("#")[0].slice(0, 300),
+        link_url: link.origin + link.pathname,
         outbound: referral ? "affiliate" : ""
       });
     } catch (e) {}
