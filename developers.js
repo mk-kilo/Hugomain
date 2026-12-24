@@ -8,13 +8,13 @@ const toolData = {
     name: 'Codex CLI',
     anchor: 'codex',
     info: t('查阅 Responses API 端点、模型及配置格式，注意第三方 API 与官方订阅不同。', 'Read the Responses API endpoint, model id and config format. A third-party API balance is not an official Codex subscription.'),
-    caution: t('请先确认提供商支持对应模型、Responses API 和工具调用；Ofox 实际调用测试尚未完成。', 'Confirm the provider supports the model, the Responses API and tool calls. JXZNE has not finished a paid Ofox call test.')
+    caution: t('Ofox 付费调用抽测（2026-12-25）：Responses API（POST https://api.ofox.ai/v1/responses），模型 openai/gpt-5-nano，文本请求与 ping 工具调用均返回 HTTP 200，总耗时分别为 2453 ms 和 2726 ms。仅为单次低负载检查，不是 SLA；未启动 Codex CLI 客户端。', 'Paid Ofox spot check on 2026-12-25: Responses API (POST https://api.ofox.ai/v1/responses), model openai/gpt-5-nano. A text request and a ping tool call both returned HTTP 200, in 2453 ms and 2726 ms total. One low-load check, not an SLA; the Codex CLI client was not launched.')
   },
   claude: {
     name: 'Claude Code',
     anchor: 'claude-code',
     info: t('确认 Anthropic Messages 协议、API Base URL 与模型兼容，再安全设置本机环境变量。', 'Confirm Anthropic Messages compatibility, the base URL and the model id before setting local environment variables.'),
-    caution: t('第三方网关需要明确支持 Messages API 和工具调用；不要在本网站输入 API Key。', 'A third-party gateway has to support the Messages API and tool calls. Do not enter an API key on this site.')
+    caution: t('Ofox 付费调用抽测（2026-12-25）：Anthropic Messages API（POST https://api.ofox.ai/anthropic/v1/messages），模型 anthropic/claude-haiku-5.5，文本请求与 ping 工具调用均返回 HTTP 200，总耗时分别为 3412 ms 和 3998 ms。仅为单次低负载检查，不是 SLA；未启动 Claude Code 客户端。不要在本网站输入 API Key。', 'Paid Ofox spot check on 2026-12-25: Anthropic Messages API (POST https://api.ofox.ai/anthropic/v1/messages), model anthropic/claude-haiku-5.5. A text request and a ping tool call both returned HTTP 200, in 3412 ms and 3998 ms total. One low-load check, not an SLA; the Claude Code client was not launched. Do not enter an API key on this site.')
   },
   cursor: {
     name: 'Cursor',
