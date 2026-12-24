@@ -34,12 +34,16 @@ Object.assign(i18n.en, {
   "菜单": "Menu",
   "本站是 Ofox 联盟推广站，通过链接注册可能获得佣金": "This site is an Ofox affiliate site. Signing up through the link may earn a commission.",
   "推广链接，通过它注册或消费可能获得佣金": "Affiliate link. Signing up or spending through it may earn a commission.",
-  "示例里的 model 是 openai/gpt-6.2-sol。本站 2026-12-08 拉取的公开目录包含这个 id。这只是请求格式，不是一次已记录的调用。详见": "The sample model id is openai/gpt-6.2-sol. This site’s public catalog snapshot, fetched 2026-12-08, includes that id. This is the request shape, not a recorded call. See the",
+  "示例里的 model 是 openai/gpt-6.2-sol，与 tokenhubs.dev 首页默认模型一致。本仓库 Ofox 公开目录（2026-12-24）包含这个 id。官方文本单价核对日期与 tokenhubs.dev 及": "The sample model id is openai/gpt-6.2-sol, the same default example as the tokenhubs.dev homepage. This repo’s Ofox public catalog snapshot, fetched 2026-12-24, includes that id. Official text-rate check dates match tokenhubs.dev and the",
+  "开发者页": "developer page",
+  " 一致：GPT-6.2 Sol 为 2026-12-01，最近一次官方价格核对为 2026-12-13。订阅价格快照核对日期为 2026-12-24。这只是请求格式，不是一次已记录的调用。详见": ": GPT-6.2 Sol checked 2026-12-01; the latest official price check is 2026-12-13. The subscription price snapshot was reviewed 2026-12-24. This is the request shape, not a recorded call. See the",
   "2026-11-26 的记录": "2026-11-26 record",
   "。那次是另外三个 id 各一次 HTTP 200，不能当成这个示例已测过，也不是持续可用性或客户端兼容。": ". That pass is three HTTP 200 responses for other ids. It is not a test of this sample, and it is not sustained uptime or client compatibility.",
   "同一团队：tokenhubs.dev 计算器": "Same team: tokenhubs.dev calculator",
-  "符合条件的推荐消费可能产生推广佣金。": "A qualifying referral purchase may earn a commission.",
   "推广说明：": "Affiliate disclosure:",
+  "重点比较 ChatGPT、Claude、Gemini、Grok、Perplexity、Kimi 等十大产品的国家、套餐、购买渠道和历史报价。订阅价格快照核对日期：2026-12-24。": "Compare ChatGPT, Claude, Gemini, Grok, Perplexity, Kimi and other leading products by country, plan, channel and historical quotes. Subscription price snapshot reviewed 2026-12-24.",
+  "目前不会。国际多模型 API 的账户和收费在 Ofox。中国内地的发票、人民币账单和百炼（千问）在阿里云中国站。": "Not at this stage. International multi-model API accounts and billing are on Ofox. Mainland China invoices, RMB bills and Bailian (Qwen) are on Alibaba Cloud China.",
+  "按钮打开 DeepSeek 官方平台的 API Key 页面。官方文档把 “API key” 指到这个地址（查阅于 2026-12-09）。": "This button opens the API key page on DeepSeek’s official platform. Official docs point “API key” to this address (checked 2026-12-09).",
   "JXZNE AI 是独立运营网站，并非 Ofox、阿里云或本页所涉产品的官方网站。通过本站 Ofox 或阿里云云大使链接注册或消费，本站可能获得佣金。价格、优惠与兼容性以服务商当期页面为准，仅供参考。": "JXZNE AI is an independent site, not Ofox, Alibaba Cloud, or the official site of the products mentioned. Eligible signups or spend through our Ofox or Aliyun Cloud Ambassador (阿里云云大使) links may earn us a commission. Prices, offers, and compatibility follow the provider’s current page and are for reference only."
 });
 Object.assign(i18n["zh-TW"], {
@@ -51,12 +55,16 @@ Object.assign(i18n["zh-TW"], {
   "菜单": "選單",
   "本站是 Ofox 联盟推广站，通过链接注册可能获得佣金": "本站是 Ofox 聯盟推廣站，透過連結註冊可能獲得佣金",
   "推广链接，通过它注册或消费可能获得佣金": "推廣連結，透過它註冊或消費可能獲得佣金",
-  "示例里的 model 是 openai/gpt-6.2-sol。本站 2026-12-08 拉取的公开目录包含这个 id。这只是请求格式，不是一次已记录的调用。详见": "示例裡的 model 是 openai/gpt-6.2-sol。本站 2026-12-08 拉取的公開目錄包含這個 id。這只是請求格式，不是一次已記錄的呼叫。詳見",
+  "示例里的 model 是 openai/gpt-6.2-sol，与 tokenhubs.dev 首页默认模型一致。本仓库 Ofox 公开目录（2026-12-24）包含这个 id。官方文本单价核对日期与 tokenhubs.dev 及": "示例裡的 model 是 openai/gpt-6.2-sol，與 tokenhubs.dev 首頁預設模型一致。本倉庫 Ofox 公開目錄（2026-12-24）包含這個 id。官方文本單價核對日期與 tokenhubs.dev 及",
+  "开发者页": "開發者頁",
+  " 一致：GPT-6.2 Sol 为 2026-12-01，最近一次官方价格核对为 2026-12-13。订阅价格快照核对日期为 2026-12-24。这只是请求格式，不是一次已记录的调用。详见": " 一致：GPT-6.2 Sol 為 2026-12-01，最近一次官方價格核對為 2026-12-13。訂閱價格快照核對日期為 2026-12-24。這只是請求格式，不是一次已記錄的呼叫。詳見",
   "2026-11-26 的记录": "2026-11-26 的記錄",
   "。那次是另外三个 id 各一次 HTTP 200，不能当成这个示例已测过，也不是持续可用性或客户端兼容。": "。那次是另外三個 id 各一次 HTTP 200，不能當成這個示例已測過，也不是持續可用性或用戶端相容。",
   "同一团队：tokenhubs.dev 计算器": "同一團隊：tokenhubs.dev 計算器",
-  "符合条件的推荐消费可能产生推广佣金。": "符合條件的推薦消費可能產生推廣佣金。",
   "推广说明：": "推廣說明：",
+  "重点比较 ChatGPT、Claude、Gemini、Grok、Perplexity、Kimi 等十大产品的国家、套餐、购买渠道和历史报价。订阅价格快照核对日期：2026-12-24。": "重點比較 ChatGPT、Claude、Gemini、Grok、Perplexity、Kimi 等十大產品的國家、套餐、購買渠道和歷史報價。訂閱價格快照核對日期：2026-12-24。",
+  "目前不会。国际多模型 API 的账户和收费在 Ofox。中国内地的发票、人民币账单和百炼（千问）在阿里云中国站。": "目前不會。國際多模型 API 的帳戶和收費在 Ofox。中國內地的發票、人民幣帳單和百煉（千問）在阿里雲中國站。",
+  "按钮打开 DeepSeek 官方平台的 API Key 页面。官方文档把 “API key” 指到这个地址（查阅于 2026-12-09）。": "按鈕打開 DeepSeek 官方平台的 API Key 頁面。官方文件把 “API key” 指到這個地址（查閱於 2026-12-09）。",
   "JXZNE AI 是独立运营网站，并非 Ofox、阿里云或本页所涉产品的官方网站。通过本站 Ofox 或阿里云云大使链接注册或消费，本站可能获得佣金。价格、优惠与兼容性以服务商当期页面为准，仅供参考。": "JXZNE AI 是獨立運營網站，並非 Ofox、阿里雲或本頁所涉產品的官方網站。透過本站 Ofox 或阿里雲雲大使連結註冊或消費，本站可能獲得佣金。價格、優惠與相容性以服務商當期頁面為準，僅供參考。"
 });
 ["ja", "ko", "vi", "th"].forEach((locale) => Object.assign(i18n[locale], {
@@ -70,18 +78,22 @@ Object.assign(i18n["zh-TW"], {
 }));
 Object.assign(i18n.ja, {
   "推广说明：": "アフィリエイト開示：",
+  "推广链接，通过它注册或消费可能获得佣金": "アフィリエイトリンクです。登録や利用により手数料を得る場合があります。",
   "JXZNE AI 是独立运营网站，并非 Ofox、阿里云或本页所涉产品的官方网站。通过本站 Ofox 或阿里云云大使链接注册或消费，本站可能获得佣金。价格、优惠与兼容性以服务商当期页面为准，仅供参考。": "JXZNE AI は独立運営のサイトであり、Ofox、Alibaba Cloud、または本ページの製品の公式サイトではありません。本サイトの Ofox または Aliyun Cloud Ambassador（阿里云云大使）リンク経由の登録や利用により、当サイトが手数料を得る場合があります。価格、特典、互換性は各事業者の最新ページが基準であり、参考情報です。"
 });
 Object.assign(i18n.ko, {
   "推广说明：": "제휴 고지:",
+  "推广链接，通过它注册或消费可能获得佣金": "제휴 링크입니다. 가입하거나 이용하면 수수료를 받을 수 있습니다.",
   "JXZNE AI 是独立运营网站，并非 Ofox、阿里云或本页所涉产品的官方网站。通过本站 Ofox 或阿里云云大使链接注册或消费，本站可能获得佣金。价格、优惠与兼容性以服务商当期页面为准，仅供参考。": "JXZNE AI는 독립 운영 사이트이며 Ofox, Alibaba Cloud 또는 이 페이지 제품의 공식 사이트가 아닙니다. 본 사이트의 Ofox 또는 Aliyun Cloud Ambassador(阿里云云大使) 링크로 가입하거나 이용하면 수수료를 받을 수 있습니다. 가격, 혜택, 호환성은 제공사의 현재 페이지를 따르며 참고용입니다."
 });
 Object.assign(i18n.vi, {
   "推广说明：": "Công bố liên kết:",
+  "推广链接，通过它注册或消费可能获得佣金": "Liên kết tiếp thị. Đăng ký hoặc chi tiêu qua đó có thể mang lại hoa hồng.",
   "JXZNE AI 是独立运营网站，并非 Ofox、阿里云或本页所涉产品的官方网站。通过本站 Ofox 或阿里云云大使链接注册或消费，本站可能获得佣金。价格、优惠与兼容性以服务商当期页面为准，仅供参考。": "JXZNE AI là trang độc lập, không phải trang chính thức của Ofox, Alibaba Cloud hay sản phẩm trên trang này. Đăng ký hoặc chi tiêu qua liên kết Ofox hoặc Aliyun Cloud Ambassador (阿里云云大使) có thể mang lại hoa hồng cho trang. Giá, ưu đãi và khả năng tương thích theo trang hiện tại của nhà cung cấp và chỉ mang tính tham khảo."
 });
 Object.assign(i18n.th, {
   "推广说明：": "การเปิดเผยพันธมิตร:",
+  "推广链接，通过它注册或消费可能获得佣金": "ลิงก์พันธมิตร การสมัครหรือใช้จ่ายผ่านลิงก์นี้อาจทำให้ได้รับค่าคอมมิชชัน",
   "JXZNE AI 是独立运营网站，并非 Ofox、阿里云或本页所涉产品的官方网站。通过本站 Ofox 或阿里云云大使链接注册或消费，本站可能获得佣金。价格、优惠与兼容性以服务商当期页面为准，仅供参考。": "JXZNE AI เป็นเว็บไซต์อิสระ ไม่ใช่เว็บไซต์ทางการของ Ofox, Alibaba Cloud หรือผลิตภัณฑ์ในหน้านี้ การสมัครหรือใช้จ่ายผ่านลิงก์ Ofox หรือ Aliyun Cloud Ambassador (阿里云云大使) อาจทำให้เว็บไซต์ได้รับค่าคอมมิชชัน ราคา ข้อเสนอ และความเข้ากันได้ให้ยึดหน้าปัจจุบันของผู้ให้บริการ และใช้เพื่ออ้างอิงเท่านั้น"
 });
 const originalNodes = [];
