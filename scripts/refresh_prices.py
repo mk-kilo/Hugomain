@@ -60,7 +60,7 @@ def normalized(record,id,now):
  date=str(pick(item,'last_verified','lastVerified','verified_at','observed_at','date','checked_at','last_updated','updatedAt') or '')[:10]
  try:dt.date.fromisoformat(date)
  except ValueError:return None
- original=pick(item,'local_price','price_local','amount_local','local_amount')
+ original=pick(item,'local_price','price_local','amount_local','local_amount','amount')
  currency=str(pick(item,'currency','currency_code','currencyCode') or '')
  result={'id':id,'product':NAMES[id],'plan':plan,'country':COUNTRIES[country],'code':country,'channel':channel,'usd':round(usd,4),'unit':'USD/月','date':date,'source':source,'fetchedAt':now,'dataset':'Subscription Price Monitor / OpenTheRank'}
  if original is not None and currency:
@@ -122,7 +122,12 @@ def main():
  merged={(x['id'],x['plan'],x['code'],x['channel']):x for x in old.get('rows',[]) if keep(x)}
  for key,row in collected.items():
   prev=merged.get(key)
-  if prev is None or row['date']>=prev.get('date',''):merged[key]=row
+  if prev is None or row['date']>=prev.get('date',''):
+   # Keep a previously recorded local-currency amount when the same observation comes back without one.
+   if prev is not None and row['date']==prev.get('date') and float(row['usd'])==float(prev.get('usd',-1)) and 'localAmount' not in row and prev.get('localAmount') and prev.get('currency'):
+    row=dict(row);row['localAmount']=prev['localAmount'];row['currency']=prev['currency']
+    if prev.get('localCheckedAt'):row['localCheckedAt']=prev['localCheckedAt']
+   merged[key]=row
  rows=sorted(merged.values(),key=lambda x:(x['id'],x['plan'],x['code'],x['channel']))
  output={'about':'Observed, attributed, monthly subscription prices. USD equivalents are not API rates or guaranteed quotes.','lastReviewed':today,'lastSuccessfulFetch':now,'automatedRows':len(collected),'dataProvider':'Subscription Price Monitor / OpenTheRank, CC BY 4.0 (per provider statement)','dataProviderUrl':'https://subpriced.com/api-docs','rows':rows}
  HISTORY.mkdir(exist_ok=True)

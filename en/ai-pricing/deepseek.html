@@ -36,7 +36,7 @@
 </header>
 <div class="site-disclosure" role="note"><strong>Affiliate disclosure:</strong> JXZNE AI is an independent site, not Ofox, Alibaba Cloud, or the official site of the products mentioned. Eligible signups or spend through our Ofox or Aliyun Cloud Ambassador (阿里云云大使) links may earn us a commission. Prices, offers, and compatibility follow the provider’s current page and are for reference only.</div>
 <main class="pricing-detail">
-<section class="pricing-detail-hero"><span class="kicker">2026-10-30 · VERIFIED OFFICIAL PRICING</span><h1>DeepSeek official rates and country coverage</h1><p>This is the same official API snapshot as the Chinese page, with the source link kept. It is not a new scrape, and it is not a country-by-country chat price.</p><p class="calc-note">Figures checked 2026-10-30 on the Chinese page and carried over on 2026-11-01. Public list prices can change. Tax, availability, and the final bill follow DeepSeek.</p></section><aside class="sister-cta"><p><a href="https://tokenhubs.dev/?utm_source=jxzne&utm_medium=referral&utm_campaign=ai-pricing-deepseek" target="_blank" rel="noopener">Estimate your monthly API cost → tokenhubs.dev calculator</a></p></aside><section class="payg-module" id="payg"><h2>Prefer a pay-as-you-go API over a monthly subscription?</h2><p>A chat plan and a developer API are different bills. If you want usage-based calls from your own software, open the Ofox catalog, check that the model is listed, and read the rate on their page. This site does not type in an Ofox price and does not add a verified badge.</p><div class="pricing-detail-actions"><a class="btn btn-primary" href="https://ofox.io/x/jtoken" target="_blank" rel="sponsored noopener" data-cta="primary" data-outbound="affiliate">Get an Ofox API key</a></div></section><section class="pricing-hub-section"><h2>DeepSeek API: model × time × token price</h2>
+<section class="pricing-detail-hero"><span class="kicker">2026-10-30 · VERIFIED OFFICIAL PRICING</span><h1>DeepSeek official rates and country coverage</h1><p>This is the same official API snapshot as the Chinese page, with the source link kept. It is not a new scrape, and it is not a country-by-country chat price.</p><p class="calc-note">Figures checked 2026-10-30 on the Chinese page and carried over on 2026-11-01. Public list prices can change. Tax, availability, and the final bill follow DeepSeek.</p></section><aside class="sister-cta"><p><a href="https://tokenhubs.dev/?utm_source=jxzne&utm_medium=referral&utm_campaign=ai-pricing-deepseek" target="_blank" rel="noopener">Estimate your monthly API cost → tokenhubs.dev calculator</a></p></aside><section class="payg-module" id="payg"><h2>Prefer a pay-as-you-go API over a monthly subscription?</h2><p>A chat plan and a developer API are different bills. If you want usage-based calls from your own software, open the Ofox catalog, check that the model is listed, and read the rate on their page. This site does not type in an Ofox price and does not add a verified badge.</p><div class="pricing-detail-actions"><a class="btn btn-primary" href="https://ofox.io/x/jtoken" target="_blank" rel="sponsored noopener" data-cta="primary" data-outbound="affiliate">Sign up via our Ofox referral link</a><a class="btn btn-secondary" href="#deepseek-1214-setup" data-step="tutorial">Compare four 1214 setup examples</a></div></section><section class="pricing-hub-section"><h2>DeepSeek API: model × time × token price</h2>
 <p class="grok-muted">Official USD prices per 1 million tokens. Peak and off-peak hours follow DeepSeek’s own note. Cache hits and misses are far apart.</p>
 <div class="matrix-scroll"><table class="matrix-table"><thead><tr><th>Model</th><th>Window</th><th>Cache hit input</th><th>Cache miss input</th><th>Output</th></tr></thead><tbody><tr><td>deepseek-flash</td><td>Peak</td><td>$0.006</td><td>$0.30</td><td>$1.20</td></tr><tr><td>deepseek-flash</td><td>Off-peak</td><td>$0.003</td><td>$0.15</td><td>$0.60</td></tr><tr><td>deepseek-v4-pro</td><td>Peak</td><td>$0.044</td><td>$1.32</td><td>$3.96</td></tr><tr><td>deepseek-v4-pro</td><td>Off-peak</td><td>$0.022</td><td>$0.66</td><td>$1.98</td></tr></tbody></table></div>
 <p class="calc-note">Peak, on the Chinese source note: weekdays 09:00–12:00 and 14:00–18:00 Beijing time. Holidays and the exact billing rule follow the official page. Search and fetch tools may bill per call on top.</p>
@@ -58,30 +58,31 @@
 <h2>DeepSeek V4.1 Flash 1214: your first request on four routes</h2>
 <p>These examples use documented endpoints for the same model version. Set each environment variable as documented, and never paste real keys into a webpage or share them. A test request can incur charges.</p>
 <details><summary>DeepSeek direct API</summary>
-<p><a href="https://api-docs.deepseek.com/">Provider setup docs</a> · <code>DEEPSEEK_API_KEY</code></p>
+<p><a data-outbound="reference" href="https://api-docs.deepseek.com/">Provider setup docs</a> · <code>DEEPSEEK_API_KEY</code></p>
 <pre style="overflow:auto;max-width:100%;padding:12px"><code>curl --fail-with-body -sS "https://api.deepseek.com/chat/completions" \
   -H "Authorization: Bearer $DEEPSEEK_API_KEY" \
   -H "Content-Type: application/json" \
   -d '{"model":"deepseek-flash","messages":[{"role":"user","content":"Reply with OK."}]}'</code></pre>
 <p>The official deepseek-flash alias currently serves 1214. Check choices[0].message.content for the reply.</p></details>
 <details><summary>Cloudflare Workers AI</summary>
-<p><a href="https://developers.cloudflare.com/workers-ai/get-started/rest-api/">Provider setup docs</a> · <code>CLOUDFLARE_API_TOKEN, CLOUDFLARE_ACCOUNT_ID</code></p>
+<p><a data-outbound="reference" href="https://developers.cloudflare.com/workers-ai/get-started/rest-api/">Provider setup docs</a> · <code>CLOUDFLARE_API_TOKEN, CLOUDFLARE_ACCOUNT_ID</code></p>
 <pre style="overflow:auto;max-width:100%;padding:12px"><code>curl --fail-with-body -sS "https://api.cloudflare.com/client/v4/accounts/${CLOUDFLARE_ACCOUNT_ID}/ai/run/@cf/deepseek-ai/deepseek-v4.1-flash-1214" \
   -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" \
   -H "Content-Type: application/json" \
   -d '{"messages":[{"role":"user","content":"Reply with OK."}]}'</code></pre>
 <p>Create a Workers AI API token and set your account ID. This model requires Workers Paid or prepaid AI Gateway credits. Check success and result in the response.</p></details>
 <details><summary>OpenRouter (Inferact vLLM only)</summary>
-<p><a href="https://openrouter.ai/docs/guides/routing/provider-selection">Provider setup docs</a> · <code>OPENROUTER_API_KEY</code></p>
+<p><a data-outbound="reference" href="https://openrouter.ai/docs/guides/routing/provider-selection">Provider setup docs</a> · <code>OPENROUTER_API_KEY</code></p>
 <pre style="overflow:auto;max-width:100%;padding:12px"><code>curl --fail-with-body -sS "https://openrouter.ai/api/v1/chat/completions" \
   -H "Authorization: Bearer $OPENROUTER_API_KEY" \
   -H "Content-Type: application/json" \
   -d '{"model":"deepseek/deepseek-v4.1-flash-1214","messages":[{"role":"user","content":"Reply with OK."}],"provider":{"only":["inferact-vllm"],"allow_fallbacks":false}}'</code></pre>
-<p><code>only</code> restricts the provider and <code>allow_fallbacks: false</code> disables fallback. Neither locks the price. <a href="https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214/providers">Inferact vLLM rates</a> on 2026-12-22 per million input / output tokens were $0.034 / $0.46 for Standard and $0.90 / $3.65 for Fast.</p>
+<p><code>only</code> restricts the provider and <code>allow_fallbacks: false</code> disables fallback. Neither locks the price. <a data-outbound="reference" href="https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214/providers">Inferact vLLM rates</a> on 2026-12-24 per million input / output tokens were $0.034 / $0.46 for Standard and $0.90 / $3.65 for Fast.</p>
 <p>To filter by the Standard rates, optionally append the following after <code>false</code> inside <code>provider</code> <code style="overflow-wrap:anywhere">,"max_price":{"prompt":0.034,"completion":0.46}</code>. The request fails if no available endpoint qualifies. These limits do not cap cache charges or total spend. On success, check <code>choices[0].message.content</code>.</p></details>
 <details><summary>Ofox (Novita)</summary>
 <p><a href="https://ofox.io/models/deepseek/deepseek-v4.1-flash-1214" data-outbound="reference">1214 pricing</a> · <a href="https://ofox.io/docs/api/provider-routing" data-outbound="reference">Routing docs</a> · <code>OFOX_API_KEY</code></p>
 <p>Novita’s standard token rates match DeepSeek’s peak rates in the table above. Check the applicable time window before calling.</p>
+<p><a href="#payg" data-step="signup">Need an Ofox account? Go to the referral signup option</a></p>
 <button type="button" class="copy-code" data-copy="ofox-1214">Copy curl</button>
 <pre style="overflow:auto;max-width:100%;padding:12px"><code id="ofox-1214">curl --fail-with-body -sS "https://api.ofox.io/v1/chat/completions" \
   -H "Authorization: Bearer $OFOX_API_KEY" \
@@ -90,7 +91,7 @@
   -d '{"model":"deepseek/deepseek-v4.1-flash-1214","messages":[{"role":"user","content":"Reply with OK."}]}'</code></pre>
 <p>Check <code>choices[0].message.content</code> for the reply.</p></details>
 <h3>Recalculate using your own volume</h3>
-<p><a href="https://tokenhubs.dev/models/deepseek-deepseek-v4-1-flash?utm_source=jxzne&amp;utm_medium=referral&amp;utm_campaign=deepseek_1214">See model costs on TokenHubs</a> · <a href="https://pypi.org/project/tokenhubs/">Install the offline CLI</a></p>
+<p><a data-step="tokenhubs" href="https://tokenhubs.dev/models/deepseek-deepseek-v4-1-flash?utm_source=jxzne&amp;utm_medium=referral&amp;utm_campaign=deepseek_1214">See model costs on TokenHubs</a> · <a href="https://pypi.org/project/tokenhubs/">Install the offline CLI</a></p>
 <pre style="overflow:auto;max-width:100%;padding:12px"><code>tokenhubs est --model deepseek-flash --in 12000 --out 1200 --vol 4500 --unit month --cache 40</code></pre>
 <p class="calc-note">The CLI example uses its bundled DeepSeek direct rates, not live Cloudflare, OpenRouter or Ofox prices, and does not upload logs. Requests were prepared against provider documentation; no billable calls were made.</p>
 </section>

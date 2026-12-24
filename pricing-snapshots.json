@@ -1,7 +1,7 @@
 {
   "about": "Observed, attributed, monthly subscription prices. USD equivalents are not API rates or guaranteed quotes.",
-  "lastReviewed": "2026-12-22",
-  "lastSuccessfulFetch": "2026-12-22T11:43:23+00:00",
+  "lastReviewed": "2026-12-23",
+  "lastSuccessfulFetch": "2026-12-23T11:35:00+00:00",
   "automatedRows": 107,
   "dataProvider": "Subscription Price Monitor / OpenTheRank, CC BY 4.0 (per provider statement)",
   "dataProviderUrl": "https://subpriced.com/api-docs",
@@ -747,8 +747,10 @@
       "unit": "USD/月",
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/chatgpt/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "19.99",
+      "currency": "USD"
     },
     {
       "id": "chatgpt",
@@ -757,12 +759,14 @@
       "country": "澳大利亚",
       "code": "AU",
       "channel": "app_store",
-      "usd": 19.456,
+      "usd": 19.4966,
       "unit": "USD/月",
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/chatgpt/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "29.99",
+      "currency": "AUD"
     },
     {
       "id": "chatgpt",
@@ -771,12 +775,14 @@
       "country": "巴西",
       "code": "BR",
       "channel": "app_store",
-      "usd": 17.6056,
+      "usd": 17.6539,
       "unit": "USD/月",
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/chatgpt/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "99.9",
+      "currency": "BRL"
     },
     {
       "id": "chatgpt",
@@ -785,12 +791,14 @@
       "country": "加拿大",
       "code": "CA",
       "channel": "app_store",
-      "usd": 17.3703,
+      "usd": 17.4177,
       "unit": "USD/月",
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/chatgpt/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "24.99",
+      "currency": "CAD"
     },
     {
       "id": "chatgpt",
@@ -799,12 +807,14 @@
       "country": "德国",
       "code": "DE",
       "channel": "app_store",
-      "usd": 24.5979,
+      "usd": 24.6049,
       "unit": "USD/月",
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/chatgpt/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "22.99",
+      "currency": "EUR"
     },
     {
       "id": "chatgpt",
@@ -813,12 +823,14 @@
       "country": "丹麦",
       "code": "DK",
       "channel": "app_store",
-      "usd": 25.6253,
+      "usd": 25.6111,
       "unit": "USD/月",
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/chatgpt/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "179.0",
+      "currency": "DKK"
     },
     {
       "id": "chatgpt",
@@ -827,12 +839,14 @@
       "country": "法国",
       "code": "FR",
       "channel": "app_store",
-      "usd": 24.5979,
+      "usd": 24.6049,
       "unit": "USD/月",
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/chatgpt/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "22.99",
+      "currency": "EUR"
     },
     {
       "id": "chatgpt",
@@ -841,12 +855,14 @@
       "country": "英国",
       "code": "GB",
       "channel": "app_store",
-      "usd": 25.5458,
+      "usd": 25.5678,
       "unit": "USD/月",
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/chatgpt/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "19.99",
+      "currency": "GBP"
     },
     {
       "id": "chatgpt",
@@ -855,12 +871,14 @@
       "country": "印度",
       "code": "IN",
       "channel": "app_store",
-      "usd": 21.6116,
+      "usd": 21.5365,
       "unit": "USD/月",
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/chatgpt/india/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "1999.0",
+      "currency": "INR"
     },
     {
       "id": "chatgpt",
@@ -869,12 +887,14 @@
       "country": "日本",
       "code": "JP",
       "channel": "app_store",
-      "usd": 18.5545,
+      "usd": 18.5595,
       "unit": "USD/月",
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/chatgpt/japan/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "3000.0",
+      "currency": "JPY"
     },
     {
       "id": "chatgpt",
@@ -883,12 +903,14 @@
       "country": "韩国",
       "code": "KR",
       "channel": "app_store",
-      "usd": 21.7542,
+      "usd": 21.6815,
       "unit": "USD/月",
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/chatgpt/south-korea/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "29000.0",
+      "currency": "KRW"
     },
     {
       "id": "chatgpt",
@@ -897,12 +919,14 @@
       "country": "墨西哥",
       "code": "MX",
       "channel": "app_store",
-      "usd": 19.9818,
+      "usd": 19.9857,
       "unit": "USD/月",
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/chatgpt/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "399.0",
+      "currency": "MXN"
     },
     {
       "id": "chatgpt",
@@ -911,12 +935,14 @@
       "country": "尼日利亚",
       "code": "NG",
       "channel": "app_store",
-      "usd": 22.7099,
+      "usd": 22.5296,
       "unit": "USD/月",
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/chatgpt/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "31500.0",
+      "currency": "NGN"
     },
     {
       "id": "chatgpt",
@@ -925,12 +951,14 @@
       "country": "巴基斯坦",
       "code": "PK",
       "channel": "app_store",
-      "usd": 17.7183,
+      "usd": 17.7199,
       "unit": "USD/月",
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/chatgpt/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "4900.0",
+      "currency": "PKR"
     },
     {
       "id": "chatgpt",
@@ -939,12 +967,14 @@
       "country": "土耳其",
       "code": "TR",
       "channel": "app_store",
-      "usd": 19.4287,
+      "usd": 19.4233,
       "unit": "USD/月",
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/chatgpt/turkey/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "999.99",
+      "currency": "TRY"
     },
     {
       "id": "chatgpt",
@@ -957,8 +987,10 @@
       "unit": "USD/月",
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/chatgpt/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "19.99",
+      "currency": "USD"
     },
     {
       "id": "claude",
@@ -1031,8 +1063,10 @@
       "unit": "USD/月",
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/claude/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "20.0",
+      "currency": "USD"
     },
     {
       "id": "claude",
@@ -1041,12 +1075,14 @@
       "country": "澳大利亚",
       "code": "AU",
       "channel": "app_store",
-      "usd": 19.4625,
+      "usd": 19.5031,
       "unit": "USD/月",
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/claude/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "30.0",
+      "currency": "AUD"
     },
     {
       "id": "claude",
@@ -1055,12 +1091,14 @@
       "country": "巴西",
       "code": "BR",
       "channel": "app_store",
-      "usd": 22.8925,
+      "usd": 22.9554,
       "unit": "USD/月",
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/claude/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "129.9",
+      "currency": "BRL"
     },
     {
       "id": "claude",
@@ -1069,12 +1107,14 @@
       "country": "加拿大",
       "code": "CA",
       "channel": "app_store",
-      "usd": 19.4626,
+      "usd": 19.5156,
       "unit": "USD/月",
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/claude/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "28.0",
+      "currency": "CAD"
     },
     {
       "id": "claude",
@@ -1083,12 +1123,14 @@
       "country": "德国",
       "code": "DE",
       "channel": "app_store",
-      "usd": 23.5387,
+      "usd": 23.5453,
       "unit": "USD/月",
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/claude/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "22.0",
+      "currency": "EUR"
     },
     {
       "id": "claude",
@@ -1097,12 +1139,14 @@
       "country": "丹麦",
       "code": "DK",
       "channel": "app_store",
-      "usd": 25.6253,
+      "usd": 25.6111,
       "unit": "USD/月",
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/claude/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "179.0",
+      "currency": "DKK"
     },
     {
       "id": "claude",
@@ -1111,12 +1155,14 @@
       "country": "埃及",
       "code": "EG",
       "channel": "app_store",
-      "usd": 18.5417,
+      "usd": 18.5779,
       "unit": "USD/月",
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/claude/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "999.99",
+      "currency": "EGP"
     },
     {
       "id": "claude",
@@ -1125,12 +1171,14 @@
       "country": "法国",
       "code": "FR",
       "channel": "app_store",
-      "usd": 23.5387,
+      "usd": 23.5453,
       "unit": "USD/月",
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/claude/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "22.0",
+      "currency": "EUR"
     },
     {
       "id": "claude",
@@ -1139,12 +1187,14 @@
       "country": "英国",
       "code": "GB",
       "channel": "app_store",
-      "usd": 25.5586,
+      "usd": 25.5806,
       "unit": "USD/月",
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/claude/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "20.0",
+      "currency": "GBP"
     },
     {
       "id": "claude",
@@ -1153,12 +1203,14 @@
       "country": "印度",
       "code": "IN",
       "channel": "app_store",
-      "usd": 21.6116,
+      "usd": 21.5365,
       "unit": "USD/月",
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/claude/india/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "1999.0",
+      "currency": "INR"
     },
     {
       "id": "claude",
@@ -1167,12 +1219,14 @@
       "country": "日本",
       "code": "JP",
       "channel": "app_store",
-      "usd": 18.5545,
+      "usd": 18.5595,
       "unit": "USD/月",
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/claude/japan/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "3000.0",
+      "currency": "JPY"
     },
     {
       "id": "claude",
@@ -1181,12 +1235,14 @@
       "country": "韩国",
       "code": "KR",
       "channel": "app_store",
-      "usd": 24.7548,
+      "usd": 24.6721,
       "unit": "USD/月",
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/claude/south-korea/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "33000.0",
+      "currency": "KRW"
     },
     {
       "id": "claude",
@@ -1195,12 +1251,14 @@
       "country": "墨西哥",
       "code": "MX",
       "channel": "app_store",
-      "usd": 19.9818,
+      "usd": 19.9857,
       "unit": "USD/月",
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/claude/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "399.0",
+      "currency": "MXN"
     },
     {
       "id": "claude",
@@ -1209,12 +1267,14 @@
       "country": "尼日利亚",
       "code": "NG",
       "channel": "app_store",
-      "usd": 21.5564,
+      "usd": 21.3852,
       "unit": "USD/月",
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/claude/nigeria/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "29900.0",
+      "currency": "NGN"
     },
     {
       "id": "claude",
@@ -1223,12 +1283,14 @@
       "country": "巴基斯坦",
       "code": "PK",
       "channel": "app_store",
-      "usd": 17.7183,
+      "usd": 17.7199,
       "unit": "USD/月",
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/claude/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "4900.0",
+      "currency": "PKR"
     },
     {
       "id": "claude",
@@ -1237,12 +1299,14 @@
       "country": "土耳其",
       "code": "TR",
       "channel": "app_store",
-      "usd": 19.4287,
+      "usd": 19.4233,
       "unit": "USD/月",
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/claude/turkey/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "999.99",
+      "currency": "TRY"
     },
     {
       "id": "claude",
@@ -1255,8 +1319,10 @@
       "unit": "USD/月",
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/claude/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "20.0",
+      "currency": "USD"
     },
     {
       "id": "gemini",
@@ -1325,12 +1391,14 @@
       "country": "澳大利亚",
       "code": "AU",
       "channel": "app_store",
-      "usd": 21.4023,
+      "usd": 21.4469,
       "unit": "USD/月",
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/gemini/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "32.99",
+      "currency": "AUD"
     },
     {
       "id": "gemini",
@@ -1339,12 +1407,14 @@
       "country": "巴西",
       "code": "BR",
       "channel": "app_store",
-      "usd": 17.0769,
+      "usd": 17.1238,
       "unit": "USD/月",
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/gemini/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "96.9",
+      "currency": "BRL"
     },
     {
       "id": "gemini",
@@ -1353,12 +1423,14 @@
       "country": "加拿大",
       "code": "CA",
       "channel": "app_store",
-      "usd": 18.7605,
+      "usd": 18.8117,
       "unit": "USD/月",
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/gemini/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "26.99",
+      "currency": "CAD"
     },
     {
       "id": "gemini",
@@ -1367,12 +1439,14 @@
       "country": "瑞士",
       "code": "CH",
       "channel": "app_store",
-      "usd": 19.6214,
+      "usd": 19.6547,
       "unit": "USD/月",
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/gemini/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "17.0",
+      "currency": "CHF"
     },
     {
       "id": "gemini",
@@ -1381,12 +1455,14 @@
       "country": "德国",
       "code": "DE",
       "channel": "app_store",
-      "usd": 23.528,
+      "usd": 23.5346,
       "unit": "USD/月",
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/gemini/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "21.99",
+      "currency": "EUR"
     },
     {
       "id": "gemini",
@@ -1395,12 +1471,14 @@
       "country": "丹麦",
       "code": "DK",
       "channel": "app_store",
-      "usd": 24.1937,
+      "usd": 24.1804,
       "unit": "USD/月",
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/gemini/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "169.0",
+      "currency": "DKK"
     },
     {
       "id": "gemini",
@@ -1409,12 +1487,14 @@
       "country": "埃及",
       "code": "EG",
       "channel": "app_store",
-      "usd": 17.4292,
+      "usd": 17.4633,
       "unit": "USD/月",
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/gemini/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "939.99",
+      "currency": "EGP"
     },
     {
       "id": "gemini",
@@ -1423,12 +1503,14 @@
       "country": "法国",
       "code": "FR",
       "channel": "app_store",
-      "usd": 23.528,
+      "usd": 23.5346,
       "unit": "USD/月",
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/gemini/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "21.99",
+      "currency": "EUR"
     },
     {
       "id": "gemini",
@@ -1437,12 +1519,14 @@
       "country": "英国",
       "code": "GB",
       "channel": "app_store",
-      "usd": 24.2679,
+      "usd": 24.2887,
       "unit": "USD/月",
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/gemini/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "18.99",
+      "currency": "GBP"
     },
     {
       "id": "gemini",
@@ -1451,12 +1535,14 @@
       "country": "印度",
       "code": "IN",
       "channel": "app_store",
-      "usd": 21.0818,
+      "usd": 21.0086,
       "unit": "USD/月",
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/gemini/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "1950.0",
+      "currency": "INR"
     },
     {
       "id": "gemini",
@@ -1465,12 +1551,14 @@
       "country": "日本",
       "code": "JP",
       "channel": "app_store",
-      "usd": 17.936,
+      "usd": 17.9409,
       "unit": "USD/月",
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/gemini/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "2900.0",
+      "currency": "JPY"
     },
     {
       "id": "gemini",
@@ -1479,12 +1567,14 @@
       "country": "韩国",
       "code": "KR",
       "channel": "app_store",
-      "usd": 21.7542,
+      "usd": 21.6815,
       "unit": "USD/月",
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/gemini/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "29000.0",
+      "currency": "KRW"
     },
     {
       "id": "gemini",
@@ -1493,12 +1583,14 @@
       "country": "尼日利亚",
       "code": "NG",
       "channel": "app_store",
-      "usd": 20.5471,
+      "usd": 20.3839,
       "unit": "USD/月",
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/gemini/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "28500.0",
+      "currency": "NGN"
     },
     {
       "id": "gemini",
@@ -1507,12 +1599,14 @@
       "country": "土耳其",
       "code": "TR",
       "channel": "app_store",
-      "usd": 16.903,
+      "usd": 16.8983,
       "unit": "USD/月",
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/gemini/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "869.99",
+      "currency": "TRY"
     },
     {
       "id": "gemini",
@@ -1525,8 +1619,10 @@
       "unit": "USD/月",
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/gemini/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "19.99",
+      "currency": "USD"
     },
     {
       "id": "glm",
@@ -1563,8 +1659,10 @@
       "unit": "USD/月",
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/glm/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "18.0",
+      "currency": "USD"
     },
     {
       "id": "glm",
@@ -1577,8 +1675,10 @@
       "unit": "USD/月",
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/glm/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "18.0",
+      "currency": "USD"
     },
     {
       "id": "glm",
@@ -1591,8 +1691,10 @@
       "unit": "USD/月",
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/glm/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "18.0",
+      "currency": "USD"
     },
     {
       "id": "glm",
@@ -1605,8 +1707,10 @@
       "unit": "USD/月",
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/glm/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "18.0",
+      "currency": "USD"
     },
     {
       "id": "glm",
@@ -1619,8 +1723,10 @@
       "unit": "USD/月",
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/glm/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "18.0",
+      "currency": "USD"
     },
     {
       "id": "glm",
@@ -1633,8 +1739,10 @@
       "unit": "USD/月",
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/glm/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "18.0",
+      "currency": "USD"
     },
     {
       "id": "glm",
@@ -1647,8 +1755,10 @@
       "unit": "USD/月",
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/glm/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "18.0",
+      "currency": "USD"
     },
     {
       "id": "glm",
@@ -1661,8 +1771,10 @@
       "unit": "USD/月",
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/glm/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "18.0",
+      "currency": "USD"
     },
     {
       "id": "glm",
@@ -1675,8 +1787,10 @@
       "unit": "USD/月",
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/glm/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "18.0",
+      "currency": "USD"
     },
     {
       "id": "glm",
@@ -1689,8 +1803,10 @@
       "unit": "USD/月",
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/glm/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "18.0",
+      "currency": "USD"
     },
     {
       "id": "glm",
@@ -1703,8 +1819,10 @@
       "unit": "USD/月",
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/glm/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "18.0",
+      "currency": "USD"
     },
     {
       "id": "glm",
@@ -1717,8 +1835,10 @@
       "unit": "USD/月",
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/glm/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "18.0",
+      "currency": "USD"
     },
     {
       "id": "glm",
@@ -1731,8 +1851,10 @@
       "unit": "USD/月",
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/glm/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "18.0",
+      "currency": "USD"
     },
     {
       "id": "glm",
@@ -1745,8 +1867,10 @@
       "unit": "USD/月",
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/glm/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "18.0",
+      "currency": "USD"
     },
     {
       "id": "grok",
@@ -1759,8 +1883,10 @@
       "unit": "USD/月",
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/grok/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "30.0",
+      "currency": "USD"
     },
     {
       "id": "grok",
@@ -1769,12 +1895,14 @@
       "country": "澳大利亚",
       "code": "AU",
       "channel": "app_store",
-      "usd": 32.4375,
+      "usd": 32.5051,
       "unit": "USD/月",
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/grok/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "50.0",
+      "currency": "AUD"
     },
     {
       "id": "grok",
@@ -1783,12 +1911,14 @@
       "country": "巴西",
       "code": "BR",
       "channel": "app_store",
-      "usd": 26.4172,
+      "usd": 26.4897,
       "unit": "USD/月",
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/grok/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "149.9",
+      "currency": "BRL"
     },
     {
       "id": "grok",
@@ -1797,12 +1927,14 @@
       "country": "加拿大",
       "code": "CA",
       "channel": "app_store",
-      "usd": 27.8037,
+      "usd": 27.8795,
       "unit": "USD/月",
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/grok/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "40.0",
+      "currency": "CAD"
     },
     {
       "id": "grok",
@@ -1811,12 +1943,14 @@
       "country": "德国",
       "code": "DE",
       "channel": "app_store",
-      "usd": 37.4479,
+      "usd": 37.4585,
       "unit": "USD/月",
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/grok/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "35.0",
+      "currency": "EUR"
     },
     {
       "id": "grok",
@@ -1825,12 +1959,14 @@
       "country": "丹麦",
       "code": "DK",
       "channel": "app_store",
-      "usd": 35.6463,
+      "usd": 35.6267,
       "unit": "USD/月",
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/grok/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "249.0",
+      "currency": "DKK"
     },
     {
       "id": "grok",
@@ -1839,12 +1975,14 @@
       "country": "埃及",
       "code": "EG",
       "channel": "app_store",
-      "usd": 27.8127,
+      "usd": 27.867,
       "unit": "USD/月",
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/grok/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "1499.99",
+      "currency": "EGP"
     },
     {
       "id": "grok",
@@ -1853,12 +1991,14 @@
       "country": "法国",
       "code": "FR",
       "channel": "app_store",
-      "usd": 37.4479,
+      "usd": 37.4585,
       "unit": "USD/月",
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/grok/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "35.0",
+      "currency": "EUR"
     },
     {
       "id": "grok",
@@ -1867,12 +2007,14 @@
       "country": "英国",
       "code": "GB",
       "channel": "app_store",
-      "usd": 38.3379,
+      "usd": 38.3708,
       "unit": "USD/月",
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/grok/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "30.0",
+      "currency": "GBP"
     },
     {
       "id": "grok",
@@ -1881,12 +2023,14 @@
       "country": "印度",
       "code": "IN",
       "channel": "app_store",
-      "usd": 31.3525,
+      "usd": 31.2435,
       "unit": "USD/月",
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/grok/india/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "2900.0",
+      "currency": "INR"
     },
     {
       "id": "grok",
@@ -1895,12 +2039,14 @@
       "country": "日本",
       "code": "JP",
       "channel": "app_store",
-      "usd": 30.9241,
+      "usd": 30.9326,
       "unit": "USD/月",
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/grok/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "5000.0",
+      "currency": "JPY"
     },
     {
       "id": "grok",
@@ -1909,12 +2055,14 @@
       "country": "韩国",
       "code": "KR",
       "channel": "app_store",
-      "usd": 33.0064,
+      "usd": 32.8961,
       "unit": "USD/月",
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/grok/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "44000.0",
+      "currency": "KRW"
     },
     {
       "id": "grok",
@@ -1923,12 +2071,14 @@
       "country": "墨西哥",
       "code": "MX",
       "channel": "app_store",
-      "usd": 29.9977,
+      "usd": 30.0035,
       "unit": "USD/月",
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/grok/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "599.0",
+      "currency": "MXN"
     },
     {
       "id": "grok",
@@ -1937,12 +2087,14 @@
       "country": "尼日利亚",
       "code": "NG",
       "channel": "app_store",
-      "usd": 35.9754,
+      "usd": 35.6897,
       "unit": "USD/月",
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/grok/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "49900.0",
+      "currency": "NGN"
     },
     {
       "id": "grok",
@@ -1951,12 +2103,14 @@
       "country": "巴基斯坦",
       "code": "PK",
       "channel": "app_store",
-      "usd": 28.5662,
+      "usd": 28.5688,
       "unit": "USD/月",
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/grok/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "7900.0",
+      "currency": "PKR"
     },
     {
       "id": "grok",
@@ -1965,12 +2119,14 @@
       "country": "土耳其",
       "code": "TR",
       "channel": "app_store",
-      "usd": 25.2574,
+      "usd": 25.2504,
       "unit": "USD/月",
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/grok/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "1299.99",
+      "currency": "TRY"
     },
     {
       "id": "grok",
@@ -1983,8 +2139,10 @@
       "unit": "USD/月",
       "date": "2026-09-29",
       "source": "https://opentherank.com/ai-pricing/grok/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "30.0",
+      "currency": "USD"
     },
     {
       "id": "heygen",
@@ -2269,12 +2427,14 @@
       "country": "澳大利亚",
       "code": "AU",
       "channel": "app_store",
-      "usd": 18.8137,
+      "usd": 18.853,
       "unit": "USD/月",
       "date": "2026-09-28",
       "source": "https://opentherank.com/ai-pricing/kimi/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "29.0",
+      "currency": "AUD"
     },
     {
       "id": "kimi",
@@ -2283,12 +2443,14 @@
       "country": "巴西",
       "code": "BR",
       "channel": "app_store",
-      "usd": 21.1302,
+      "usd": 21.1883,
       "unit": "USD/月",
       "date": "2026-09-28",
       "source": "https://opentherank.com/ai-pricing/kimi/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "119.9",
+      "currency": "BRL"
     },
     {
       "id": "kimi",
@@ -2297,12 +2459,14 @@
       "country": "加拿大",
       "code": "CA",
       "channel": "app_store",
-      "usd": 17.3773,
+      "usd": 17.4247,
       "unit": "USD/月",
       "date": "2026-09-28",
       "source": "https://opentherank.com/ai-pricing/kimi/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "25.0",
+      "currency": "CAD"
     },
     {
       "id": "kimi",
@@ -2311,12 +2475,14 @@
       "country": "瑞士",
       "code": "CH",
       "channel": "app_store",
-      "usd": 23.0841,
+      "usd": 23.1232,
       "unit": "USD/月",
       "date": "2026-09-28",
       "source": "https://opentherank.com/ai-pricing/kimi/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "20.0",
+      "currency": "CHF"
     },
     {
       "id": "kimi",
@@ -2325,12 +2491,14 @@
       "country": "德国",
       "code": "DE",
       "channel": "app_store",
-      "usd": 23.5387,
+      "usd": 23.5453,
       "unit": "USD/月",
       "date": "2026-09-28",
       "source": "https://opentherank.com/ai-pricing/kimi/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "22.0",
+      "currency": "EUR"
     },
     {
       "id": "kimi",
@@ -2339,12 +2507,14 @@
       "country": "丹麦",
       "code": "DK",
       "channel": "app_store",
-      "usd": 25.6253,
+      "usd": 25.6111,
       "unit": "USD/月",
       "date": "2026-09-28",
       "source": "https://opentherank.com/ai-pricing/kimi/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "179.0",
+      "currency": "DKK"
     },
     {
       "id": "kimi",
@@ -2353,12 +2523,14 @@
       "country": "法国",
       "code": "FR",
       "channel": "app_store",
-      "usd": 23.5387,
+      "usd": 23.5453,
       "unit": "USD/月",
       "date": "2026-09-28",
       "source": "https://opentherank.com/ai-pricing/kimi/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "22.0",
+      "currency": "EUR"
     },
     {
       "id": "kimi",
@@ -2367,12 +2539,14 @@
       "country": "英国",
       "code": "GB",
       "channel": "app_store",
-      "usd": 24.2807,
+      "usd": 24.3015,
       "unit": "USD/月",
       "date": "2026-09-28",
       "source": "https://opentherank.com/ai-pricing/kimi/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "19.0",
+      "currency": "GBP"
     },
     {
       "id": "kimi",
@@ -2381,12 +2555,14 @@
       "country": "印度",
       "code": "IN",
       "channel": "app_store",
-      "usd": 21.6116,
+      "usd": 21.5365,
       "unit": "USD/月",
       "date": "2026-09-28",
       "source": "https://opentherank.com/ai-pricing/kimi/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "1999.0",
+      "currency": "INR"
     },
     {
       "id": "kimi",
@@ -2395,12 +2571,14 @@
       "country": "日本",
       "code": "JP",
       "channel": "app_store",
-      "usd": 18.5545,
+      "usd": 18.5595,
       "unit": "USD/月",
       "date": "2026-09-28",
       "source": "https://opentherank.com/ai-pricing/kimi/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "3000.0",
+      "currency": "JPY"
     },
     {
       "id": "kimi",
@@ -2409,12 +2587,14 @@
       "country": "韩国",
       "code": "KR",
       "channel": "app_store",
-      "usd": 18.7536,
+      "usd": 18.691,
       "unit": "USD/月",
       "date": "2026-09-28",
       "source": "https://opentherank.com/ai-pricing/kimi/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "25000.0",
+      "currency": "KRW"
     },
     {
       "id": "kimi",
@@ -2423,12 +2603,14 @@
       "country": "尼日利亚",
       "code": "NG",
       "channel": "app_store",
-      "usd": 21.5564,
+      "usd": 21.3852,
       "unit": "USD/月",
       "date": "2026-09-28",
       "source": "https://opentherank.com/ai-pricing/kimi/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "29900.0",
+      "currency": "NGN"
     },
     {
       "id": "kimi",
@@ -2437,12 +2619,14 @@
       "country": "土耳其",
       "code": "TR",
       "channel": "app_store",
-      "usd": 15.5429,
+      "usd": 15.5386,
       "unit": "USD/月",
       "date": "2026-09-28",
       "source": "https://opentherank.com/ai-pricing/kimi/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "799.99",
+      "currency": "TRY"
     },
     {
       "id": "kimi",
@@ -2455,8 +2639,10 @@
       "unit": "USD/月",
       "date": "2026-09-28",
       "source": "https://opentherank.com/ai-pricing/kimi/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "19.0",
+      "currency": "USD"
     },
     {
       "id": "kling-ai",
@@ -3313,12 +3499,14 @@
       "country": "澳大利亚",
       "code": "AU",
       "channel": "app_store",
-      "usd": 19.4625,
+      "usd": 19.5031,
       "unit": "USD/月",
       "date": "2026-09-28",
       "source": "https://opentherank.com/ai-pricing/perplexity/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "30.0",
+      "currency": "AUD"
     },
     {
       "id": "perplexity",
@@ -3327,12 +3515,14 @@
       "country": "巴西",
       "code": "BR",
       "channel": "app_store",
-      "usd": 22.8925,
+      "usd": 22.9554,
       "unit": "USD/月",
       "date": "2026-09-28",
       "source": "https://opentherank.com/ai-pricing/perplexity/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "129.9",
+      "currency": "BRL"
     },
     {
       "id": "perplexity",
@@ -3341,12 +3531,14 @@
       "country": "加拿大",
       "code": "CA",
       "channel": "app_store",
-      "usd": 17.3773,
+      "usd": 17.4247,
       "unit": "USD/月",
       "date": "2026-09-28",
       "source": "https://opentherank.com/ai-pricing/perplexity/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "25.0",
+      "currency": "CAD"
     },
     {
       "id": "perplexity",
@@ -3355,12 +3547,14 @@
       "country": "瑞士",
       "code": "CH",
       "channel": "app_store",
-      "usd": 23.0841,
+      "usd": 23.1232,
       "unit": "USD/月",
       "date": "2026-09-28",
       "source": "https://opentherank.com/ai-pricing/perplexity/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "20.0",
+      "currency": "CHF"
     },
     {
       "id": "perplexity",
@@ -3369,12 +3563,14 @@
       "country": "德国",
       "code": "DE",
       "channel": "app_store",
-      "usd": 23.5387,
+      "usd": 23.5453,
       "unit": "USD/月",
       "date": "2026-09-28",
       "source": "https://opentherank.com/ai-pricing/perplexity/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "22.0",
+      "currency": "EUR"
     },
     {
       "id": "perplexity",
@@ -3383,12 +3579,14 @@
       "country": "丹麦",
       "code": "DK",
       "channel": "app_store",
-      "usd": 25.6253,
+      "usd": 25.6111,
       "unit": "USD/月",
       "date": "2026-09-28",
       "source": "https://opentherank.com/ai-pricing/perplexity/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "179.0",
+      "currency": "DKK"
     },
     {
       "id": "perplexity",
@@ -3397,12 +3595,14 @@
       "country": "法国",
       "code": "FR",
       "channel": "app_store",
-      "usd": 23.5387,
+      "usd": 23.5453,
       "unit": "USD/月",
       "date": "2026-09-28",
       "source": "https://opentherank.com/ai-pricing/perplexity/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "22.0",
+      "currency": "EUR"
     },
     {
       "id": "perplexity",
@@ -3411,12 +3611,14 @@
       "country": "英国",
       "code": "GB",
       "channel": "app_store",
-      "usd": 25.5586,
+      "usd": 25.5806,
       "unit": "USD/月",
       "date": "2026-09-28",
       "source": "https://opentherank.com/ai-pricing/perplexity/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "20.0",
+      "currency": "GBP"
     },
     {
       "id": "perplexity",
@@ -3425,12 +3627,14 @@
       "country": "印度",
       "code": "IN",
       "channel": "app_store",
-      "usd": 21.6116,
+      "usd": 21.5365,
       "unit": "USD/月",
       "date": "2026-09-28",
       "source": "https://opentherank.com/ai-pricing/perplexity/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "1999.0",
+      "currency": "INR"
     },
     {
       "id": "perplexity",
@@ -3439,12 +3643,14 @@
       "country": "日本",
       "code": "JP",
       "channel": "app_store",
-      "usd": 18.5545,
+      "usd": 18.5595,
       "unit": "USD/月",
       "date": "2026-09-28",
       "source": "https://opentherank.com/ai-pricing/perplexity/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "3000.0",
+      "currency": "JPY"
     },
     {
       "id": "perplexity",
@@ -3453,12 +3659,14 @@
       "country": "韩国",
       "code": "KR",
       "channel": "app_store",
-      "usd": 24.7548,
+      "usd": 24.6721,
       "unit": "USD/月",
       "date": "2026-09-28",
       "source": "https://opentherank.com/ai-pricing/perplexity/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "33000.0",
+      "currency": "KRW"
     },
     {
       "id": "perplexity",
@@ -3467,12 +3675,14 @@
       "country": "尼日利亚",
       "code": "NG",
       "channel": "app_store",
-      "usd": 21.5564,
+      "usd": 21.3852,
       "unit": "USD/月",
       "date": "2026-09-28",
       "source": "https://opentherank.com/ai-pricing/perplexity/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "29900.0",
+      "currency": "NGN"
     },
     {
       "id": "perplexity",
@@ -3481,12 +3691,14 @@
       "country": "土耳其",
       "code": "TR",
       "channel": "app_store",
-      "usd": 19.4287,
+      "usd": 19.4233,
       "unit": "USD/月",
       "date": "2026-09-28",
       "source": "https://opentherank.com/ai-pricing/perplexity/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "999.99",
+      "currency": "TRY"
     },
     {
       "id": "perplexity",
@@ -3499,8 +3711,10 @@
       "unit": "USD/月",
       "date": "2026-09-28",
       "source": "https://opentherank.com/ai-pricing/perplexity/",
-      "fetchedAt": "2026-12-22T11:43:23+00:00",
-      "dataset": "Subscription Price Monitor / OpenTheRank"
+      "fetchedAt": "2026-12-23T11:35:00+00:00",
+      "dataset": "Subscription Price Monitor / OpenTheRank",
+      "localAmount": "20.0",
+      "currency": "USD"
     },
     {
       "id": "poe",
