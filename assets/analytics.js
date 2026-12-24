@@ -218,6 +218,7 @@
         if (action) track(action, {page_path: pagePath(), event_label: step});
         return;
       }
+      var position = link.getAttribute("data-cta-position") || "";
       if (analyticsOn) position = annotateAffiliate(link);
       track("affiliate_click", {
         event_category: "affiliate",
