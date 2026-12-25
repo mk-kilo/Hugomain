@@ -95,7 +95,7 @@
       <div><h3>你只用一个模型</h3><p>原厂账号更简单，企业折扣也可能更好。聚合的价值主要在“多家模型一个账单”。</p></div>
       <div><h3>你要 Cursor 的 Tab / Agent / Auto</h3><p>Ofox 已经说明这些不走自定义 API。换一家聚合也不会自动补上 Cursor 的官方功能。</p></div>
       <div><h3>合规要求直签原厂</h3><p>如果 DPA、数据驻留或发票必须和模型厂商直接签，中间商条款可能不够。先要文件，再充值。</p></div>
-      <div><h3>工具还没在你机器上跑通</h3><p>本站的 Codex CLI 和 Claude Code 目前是未验证。tests/ofox_smoke.py 没在这里记录通过，而且它本来也不启动这两个客户端。</p></div>
+      <div><h3>工具还没在你机器上跑通</h3><p>本站的 Codex CLI 和 Claude Code 目前是未验证。tests/ofox_smoke.py 不启动这两个客户端。Ofox 付费调用抽测（2026-12-25）：Responses API（openai/gpt-5-nano）文本请求与 ping 工具调用均返回 HTTP 200，总耗时分别为 2453 ms 和 2726 ms；Anthropic Messages API（anthropic/claude-haiku-5.5）文本请求与 ping 工具调用均返回 HTTP 200，总耗时分别为 3412 ms 和 3998 ms。仅为单次低负载检查，不是 SLA；未启动 Codex CLI 与 Claude Code 客户端。</p></div>
       <div><h3>标价和结算页不一致</h3><p>宣传页上的 0% 手续费、返还或赠额，都以结账时的规则为准。对不上就别按宣传页做预算。</p></div>
       <div><h3>你把聊天会员当成 API</h3><p>ChatGPT、Claude 或 Cursor 的订阅通常不能当作第三方 API 余额。买 API 额度也不会自动开通这些订阅。</p></div>
     </div>
@@ -115,7 +115,7 @@
         <thead><tr><th>你在用的东西</th><th>需要先确认的协议</th><th>本站目前能说的话</th></tr></thead>
         <tbody>
           <tr><td>自己的服务端，OpenAI SDK</td><td>Chat Completions 或 Responses，以你代码里的调用为准</td><td>Ofox 文档列出这两类 OpenAI 兼容面。某个模型是否开通，以模型卡片为准。本站没有替你打通。</td></tr>
-          <tr><td>Codex CLI</td><td>配置里的 model provider / wire_api，通常不是普通聊天接口</td><td>未验证。tests/ofox_smoke.py 不启动 Codex，仓库里也没有记录通过的付费调用。</td></tr>
+          <tr><td>Codex CLI</td><td>配置里的 model provider / wire_api，通常不是普通聊天接口</td><td>未验证。tests/ofox_smoke.py 不启动 Codex，2026-12-25 的 Responses API 抽测含 ping 工具调用并返回 HTTP 200，但没有启动 Codex CLI。</td></tr>
           <tr><td>Claude Code</td><td>Anthropic Messages 网关，含你需要的工具调用和流式</td><td>未验证。同一支冒烟脚本不启动 Claude Code。</td></tr>
           <tr><td>Cursor 里的 Tab、Agent、Auto</td><td>Cursor 自己的模型服务，不是自定义 Base URL</td><td>Ofox 兼容性说明（查阅于 2026-11-26）写明直接接入不合适。换一家聚合不会自动补上这些功能。</td></tr>
         </tbody>
