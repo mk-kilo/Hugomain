@@ -28,7 +28,9 @@ Only infer conversion percentages when both metrics share a comparable period an
 
 ## C. Verify a real client before making compatibility promises
 
-- `ofox-smoke-status.json` currently reports `overall: unverified`. Do not claim the API passes unless a real authenticated test confirms it.
+- `ofox-smoke-status.json` reports `overall: passed` for the 2026-11-26 protocol checks: Chat Completions, Responses, and Anthropic Messages each returned HTTP 200. Its `codex_cli` and `claude_code` entries are still `unverified`, because that script does not launch either client.
+- A separate paid Ofox spot check on 2026-12-25 requested `https://api.ofox.ai`. The Responses API (`openai/gpt-5-nano`) and the Anthropic Messages API (`anthropic/claude-haiku-5.5`) returned HTTP 200 for a text request and a ping tool call. The first Responses attempt, with `max_output_tokens` 16, returned HTTP 200 but stopped as incomplete; the retry with `max_output_tokens` 512 completed. One LiteLLM 1.83.9 `litellm.completion` call to `https://api.ofox.ai/v1` with `openai/qwen/qwen-flash` returned content `OK` in 1901 ms at 2026-12-25 19:39:48 JST. These are single low-load checks, not an SLA.
+- Open WebUI, Continue, LibreChat, and Cline configurations are compiled from each tool's official documentation. Those clients were not separately run. Do not describe them as tested.
 - Use a securely stored `OFOX_API_KEY` in GitHub Actions secrets; never commit it. Run `.github/workflows/ofox-smoke.yml`.
 - Distinguish Chat Completions results from Responses and Anthropic Messages; a pass for one does not prove compatibility with the other.
 - Test the actual coding clients, streaming, tool calls, and failures separately, with redacted logs.
