@@ -74,7 +74,7 @@
         </tbody>
       </table>
     </div>
-    <div class="guide-warning"><strong>未验证就是未验证。</strong>仓库里的 ofox-smoke-status.json 在真实冒烟通过之前保持 unverified。接口一旦通过，也只说明那次 HTTP 调用返回了内容，不说明 Codex 或 Claude Code 客户端可用。</div>
+    <div class="guide-warning"><strong>未验证就是未验证。</strong>仓库里的 ofox-smoke-status.json 当前记录 overall=passed（2026-11-26）。Ofox 付费调用抽测（2026-12-25）：Responses API（openai/gpt-5-nano）文本请求与 ping 工具调用均返回 HTTP 200，总耗时分别为 2453 ms 和 2726 ms；Anthropic Messages API（anthropic/claude-haiku-5.5）文本请求与 ping 工具调用均返回 HTTP 200，总耗时分别为 3412 ms 和 3998 ms。仅为单次低负载检查，不是 SLA；未启动 Codex CLI 与 Claude Code 客户端。接口一旦通过，也只说明那次 HTTP 调用返回了内容，不说明 Codex 或 Claude Code 客户端可用。</div>
   </section>
 
   <section class="pricing-hub-section">

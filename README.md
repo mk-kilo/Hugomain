@@ -47,7 +47,7 @@ export OFOX_API_KEY
 python3 scripts/ofox-smoke.py
 ```
 
-说明页：<https://jxzne.com/case-study.html> 与 <https://jxzne.com/en/case-study.html>。在真实记录出现之前，页面标明「待实测 / pending real run」。
+说明页：<https://jxzne.com/case-study.html> 与 <https://jxzne.com/en/case-study.html>。状态文件已记录 2026-11-26 的协议通过。2026-12-25 另有一次 Ofox 付费 API 低负载抽测：Responses API（openai/gpt-5-nano）与 Anthropic Messages API（anthropic/claude-haiku-5.5）的文本请求和 ping 工具调用均返回 HTTP 200。仅为单次低负载检查，不是 SLA；未启动 Codex CLI 与 Claude Code 客户端。
 
 ## 访问统计
 

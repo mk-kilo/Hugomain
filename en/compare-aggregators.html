@@ -96,7 +96,7 @@
       <div><h3>You use one model</h3><p>The lab’s account is simpler, and an enterprise discount may be better. An aggregator earns its place when several models share one bill.</p></div>
       <div><h3>You need Cursor Tab, Agent or Auto</h3><p>Ofox already says those features do not follow a custom API. Switching aggregators does not add Cursor’s official features back.</p></div>
       <div><h3>Compliance wants the lab’s signature</h3><p>If the DPA, data residency or the invoice has to be with the model vendor, a reseller’s terms may not be enough. Read the documents before you add credit.</p></div>
-      <div><h3>The tool has not run on your machine</h3><p>Codex CLI and Claude Code are unverified here. tests/ofox_smoke.py has no recorded pass in this repo, and it does not launch either client.</p></div>
+      <div><h3>The tool has not run on your machine</h3><p>Codex CLI and Claude Code are unverified here. tests/ofox_smoke.py does not launch either client. Paid Ofox spot check on 2026-12-25: the Responses API (openai/gpt-5-nano) returned HTTP 200 for a text request and a ping tool call, in 2453 ms and 2726 ms total; the Anthropic Messages API (anthropic/claude-haiku-5.5) returned HTTP 200 for a text request and a ping tool call, in 3412 ms and 3998 ms total. One low-load check, not an SLA; the Codex CLI and Claude Code clients were not launched.</p></div>
       <div><h3>The sticker and the checkout disagree</h3><p>A claimed 0% fee, credit or bonus is only as real as the rule on the checkout you are looking at. Do not budget from a marketing page that disagrees with it.</p></div>
       <div><h3>You are treating a chat plan as an API</h3><p>A ChatGPT, Claude or Cursor subscription is usually not third-party API credit. Buying API credit does not turn on those subscriptions.</p></div>
     </div>
@@ -116,7 +116,7 @@
         <thead><tr><th>What you run</th><th>Protocol to confirm first</th><th>What this site can say</th></tr></thead>
         <tbody>
           <tr><td>Your own server, OpenAI SDK</td><td>Chat Completions or Responses, whichever your code calls</td><td>Ofox docs list both OpenAI-compatible surfaces. The model card has to show the endpoint. We have not certified it for you.</td></tr>
-          <tr><td>Codex CLI</td><td>model provider / wire_api in the config, which is not a generic chat URL</td><td>Unverified. tests/ofox_smoke.py does not launch Codex, and this repo has no recorded paid pass.</td></tr>
+          <tr><td>Codex CLI</td><td>model provider / wire_api in the config, which is not a generic chat URL</td><td>Unverified. tests/ofox_smoke.py does not launch Codex, and a 2026-12-25 Responses API spot check included a ping tool call and returned HTTP 200, but it did not launch Codex CLI.</td></tr>
           <tr><td>Claude Code</td><td>An Anthropic Messages gateway, including the tool calls and streaming you need</td><td>Unverified. The same smoke script does not launch Claude Code.</td></tr>
           <tr><td>Cursor Tab, Agent, or Auto</td><td>Cursor’s own models, not a custom base URL</td><td>Ofox’s compatibility note, accessed 2026-11-26, says a direct connection is not suitable. Another aggregator does not add those features back.</td></tr>
         </tbody>
