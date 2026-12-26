@@ -1,1 +1,39 @@
-(()=>{'use strict';const ids=['register','first','active','spend','commission','prev','retained'];const get=id=>{const e=document.getElementById('f-'+id);return e.value.trim()===''?null:Math.max(0,Number(e.value)||0)};const write=(id,v)=>document.getElementById('f-'+id).textContent=v;const pct=(a,b)=>b>0&&a!==null?(100*a/b).toFixed(1)+'%':'—';const usd=x=>new Intl.NumberFormat('en-US',{style:'currency',currency:'USD',maximumFractionDigits:2}).format(x);function render(){const v=Object.fromEntries(ids.map(id=>[id,get(id)]));write('first-rate',pct(v.first,v.register));write('arppu',v.active>0?usd(v.spend/v.active):'—');write('take',pct(v.commission,v.spend));write('active-rate',pct(v.active,v.register));write('retention',v.prev>0&&v.retained!==null?pct(v.retained,v.prev):'—');write('t2',usd(Math.max(0,10000-(v.spend||0))))}ids.forEach(id=>document.getElementById('f-'+id).addEventListener('input',render));render();document.getElementById('f-export').addEventListener('click',()=>{const values=ids.map(x=>get(x));const csv='metric,value\n'+ids.map((id,i)=>id+','+(values[i]===null?'':values[i])).join('\n')+'\n';const url=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));const a=document.createElement('a');a.href=url;a.download='jxzne-partner-summary.csv';a.click();setTimeout(()=>URL.revokeObjectURL(url),500)});})();
+(() => {
+  'use strict';
+  // Keep original CSV names and order. Commission is cash received.
+  const ids = ['register', 'first', 'active', 'spend', 'commission', 'prev', 'retained', 'accrued', 'month'];
+  const field = id => document.getElementById('f-' + id);
+  function read(id) {
+    const input = field(id);
+    if (!input || !input.value || !input.validity.valid) return null;
+    if (id === 'month') return /^\d{4,}-\d{2}$/.test(input.value) ? input.value : null;
+    return Number.isFinite(input.valueAsNumber) ? input.valueAsNumber : null;
+  }
+  const money = new Intl.NumberFormat('en-US', {style: 'currency', currency: 'USD'});
+  const write = (id, value) => { field(id).textContent = value ?? '—'; };
+  const percent = (part, total) => part !== null && total > 0 && part <= total
+    ? (100 * part / total).toFixed(1) + '%' : null;
+
+  function render() {
+    const v = Object.fromEntries(ids.map(id => [id, read(id)]));
+    write('first-rate', percent(v.first, v.register));
+    write('arppu', v.active > 0 && v.spend !== null ? money.format(v.spend / v.active) : null);
+    write('take', percent(v.accrued, v.spend));
+    write('active-rate', field('month') ? v.active : null);
+    write('retention', v.active !== null && v.retained > v.active ? null : percent(v.retained, v.prev));
+    write('t2', v.spend === null ? null : money.format(Math.max(0, 10000 - v.spend)));
+  }
+  ids.forEach(id => field(id)?.addEventListener('input', render));
+  render();
+
+  field('export').addEventListener('click', () => {
+    const rows = ids.map(id => id + ',' + (read(id) ?? ''));
+    const csv = ['metric,value', ...rows, ''].join('\n');
+    const url = URL.createObjectURL(new Blob([csv], {type: 'text/csv;charset=utf-8'}));
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = 'jxzne-partner-summary.csv';
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(url), 500);
+  });
+})();
