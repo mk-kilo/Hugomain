@@ -1,37 +1,142 @@
-(()=>{'use strict';
-const $=x=>document.getElementById(x);
-const number=x=>Math.max(0,Math.min(10000000,Number(x)||0));
-const money=x=>new Intl.NumberFormat('en-US',{style:'currency',currency:'USD',maximumFractionDigits:2}).format(x);
-function calculate(){
- const base=number($('base').value);
- const fee=Math.min(100,number($('aggregate-fee').value));
- const rebate=Math.min(100,number($('ofox-rebate').value));
- const discount=Math.min(100,number($('direct-discount').value));
- const direct=base*(1-discount/100);
- const aggregation=base*(1+fee/100);
- const ofox=base*(1-rebate/100);
- $('direct-cost').textContent=money(direct);
- $('aggregate-cost').textContent=money(aggregation);
- $('ofox-cost').textContent=money(ofox);
- const diff=ofox-direct;
- $('delta').textContent=(diff>0?'+':'')+money(diff);
- $('delta').style.color=diff<=0?'#77e1b5':'#f8b09c';
-}
-['base','aggregate-fee','ofox-rebate','direct-discount'].forEach(id=>$(id).addEventListener('input',calculate));
-const makeBrief=()=>['企业 AI API 采购需求','月预算：'+$('brief-budget').value,'业务场景：'+$('brief-workload').value,'主要关注：'+$('brief-priority').value,'请提供具体模型分项价格、API 兼容性、速率限制、SLA、数据处理条款、返还条件和企业付款方式。'].join('\n');
-$('copy-brief').addEventListener('click',async()=>{
- const brief=makeBrief();
- try{await navigator.clipboard.writeText(brief);$('copy-status').textContent='需求说明已复制，可粘贴到企业邮件或供应商咨询。';}
- catch(e){$('copy-status').textContent='自动复制失败，请检查浏览器剪贴板权限。';}
-});
-$('download-brief')?.addEventListener('click',()=>{const blob=new Blob(['\ufeff'+makeBrief()],{type:'text/plain;charset=utf-8'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='JXZNE-enterprise-api-requirements.txt';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);$('copy-status').textContent='已生成本地 TXT 需求说明；未上传任何数据。';});
-function mailtoHref(){
- const subject='企业 AI API 采购咨询（来自 jxzne.com）';
- const body=['你好 JXZNE，','','我们希望咨询企业 AI API 采购（Ofox / 官方 API / 其他聚合）。','月预算：'+$('brief-budget').value,'业务场景：'+$('brief-workload').value,'主要关注：'+$('brief-priority').value,'','请协助核对分项报价、协议兼容（OpenAI / Anthropic / Gemini）、SLA、数据处理与发票。','此邮件由 jxzne.com/enterprise.html 生成，没有经过站内表单。'].join('\n');
- return 'mailto:hello@jxzne.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
-}
-function refreshMailto(){const link=$('mailto-brief'); if(link) link.href=mailtoHref();}
-['brief-budget','brief-workload','brief-priority'].forEach(id=>{const node=$(id); if(node) node.addEventListener('change',refreshMailto);});
-refreshMailto();
-calculate();
+(() => {
+  'use strict';
+  const $ = (id) => document.getElementById(id);
+  const MODELS = {
+    astra: { input: 8, cache: 0.4, output: 40 },
+    sol: { input: 2, cache: 0.1, output: 10 },
+    hydrogen: { input: 1.5, cache: 0.075, output: 7.5 },
+    flash: { input: 0.3, cache: 0.006, output: 1.2 },
+  };
+  const MIX = {
+    astra: [['astra', 1]],
+    sol: [['sol', 1]],
+    hydrogen: [['hydrogen', 1]],
+    flash: [['flash', 1]],
+    'tier-sol': [['astra', 0.2], ['sol', 0.8]],
+    'tier-flash': [['astra', 0.2], ['flash', 0.8]],
+    'tier-hydrogen': [['astra', 0.2], ['hydrogen', 0.8]],
+  };
+  const money = (n) => new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', maximumFractionDigits: 2 }).format(n);
+  const tokens = (n) => new Intl.NumberFormat('en-US', { maximumFractionDigits: 2 }).format(n) + ' M';
+  const num = (id, max) => Math.max(0, Math.min(max, Number($(id)?.value) || 0));
+
+  function costFor(mixKey, inputM, outputM, cacheShare) {
+    const parts = MIX[mixKey] || MIX.astra;
+    return parts.reduce((sum, [key, share]) => {
+      const model = MODELS[key];
+      const inShare = inputM * share;
+      const outShare = outputM * share;
+      const cached = inShare * cacheShare;
+      const uncached = inShare - cached;
+      return sum + uncached * model.input + cached * model.cache + outShare * model.output;
+    }, 0);
+  }
+
+  function calculate() {
+    if (!$('team-size')) return;
+    const people = Math.max(1, num('team-size', 200));
+    const tasks = num('tasks-day', 100000);
+    const tokIn = num('tok-in', 1000000);
+    const tokOut = num('tok-out', 1000000);
+    const cacheShare = Math.min(1, num('cache-share', 100) / 100);
+    const mix = $('mix')?.value || 'tier-sol';
+    const monthlyTasks = people * tasks * 30;
+    const inputM = (monthlyTasks * tokIn) / 1e6;
+    const outputM = (monthlyTasks * tokOut) / 1e6;
+    $('team-in').textContent = tokens(inputM);
+    $('team-out').textContent = tokens(outputM);
+    $('team-cost').textContent = money(costFor(mix, inputM, outputM, cacheShare));
+    $('team-flagship').textContent = money(costFor('astra', inputM, outputM, cacheShare));
+  }
+
+  ['team-size', 'tasks-day', 'tok-in', 'tok-out', 'cache-share', 'mix'].forEach((id) => {
+    const node = $(id);
+    if (node) node.addEventListener('input', calculate);
+    if (node) node.addEventListener('change', calculate);
+  });
+
+  const lang = document.documentElement.lang === 'en' ? 'en' : 'zh';
+  const copy = lang === 'en'
+    ? {
+        title: 'Enterprise AI API procurement brief',
+        budget: 'Monthly budget: ',
+        workload: 'Workload: ',
+        priority: 'Top priority: ',
+        ask: 'Please provide model-level list prices, cache-read rates, supported protocols, rate limits, invoice terms, and processing regions.',
+        copied: 'Brief copied. You can paste it into a supplier email.',
+        copyFail: 'Copy failed. Check clipboard permission.',
+        downloaded: 'Brief generated locally. No information was uploaded.',
+        file: 'ai-api-procurement-brief.txt',
+        mailSubject: 'Enterprise AI API enquiry (from jxzne.com)',
+        mailIntro: 'Hello JXZNE,',
+        mailAsk: 'We want to review multi-model API procurement for a team spending $1,000+/month.',
+        mailClose: 'Please help check model rates, protocol compatibility, invoices, and data handling. This email was generated by jxzne.com/en/enterprise.html and did not go through a site form.',
+      }
+    : {
+        title: '企业 AI API 采购需求',
+        budget: '月预算：',
+        workload: '业务场景：',
+        priority: '主要关注：',
+        ask: '请提供按模型列出的公开标价、缓存读取价、所需协议、速率限制、发票和数据处理地区。',
+        copied: '需求说明已复制，可粘贴到企业邮件或供应商咨询。',
+        copyFail: '自动复制失败，请检查浏览器剪贴板权限。',
+        downloaded: '已生成本地 TXT 需求说明；未上传任何数据。',
+        file: 'JXZNE-enterprise-api-requirements.txt',
+        mailSubject: '企业 AI API 采购咨询（来自 jxzne.com）',
+        mailIntro: '你好 JXZNE，',
+        mailAsk: '我们希望咨询每月 API 支出 $1,000 以上团队的多模型采购（Ofox / 官方 API / 阿里云百炼）。',
+        mailClose: '请协助核对分项标价、协议兼容、发票与数据处理。此邮件由 jxzne.com/enterprise.html 生成，没有经过站内表单。',
+      };
+
+  const makeBrief = () => [
+    copy.title,
+    copy.budget + ($('brief-budget')?.value || ''),
+    copy.workload + ($('brief-workload')?.value || ''),
+    copy.priority + ($('brief-priority')?.value || ''),
+    copy.ask,
+  ].join('\n');
+
+  $('copy-brief')?.addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(makeBrief());
+      $('copy-status').textContent = copy.copied;
+    } catch (e) {
+      $('copy-status').textContent = copy.copyFail;
+    }
+  });
+
+  $('download-brief')?.addEventListener('click', () => {
+    const blob = new Blob(['\ufeff' + makeBrief()], { type: 'text/plain;charset=utf-8' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = copy.file;
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+    $('copy-status').textContent = copy.downloaded;
+  });
+
+  function mailtoHref() {
+    const body = [
+      copy.mailIntro,
+      '',
+      copy.mailAsk,
+      copy.budget + ($('brief-budget')?.value || ''),
+      copy.workload + ($('brief-workload')?.value || ''),
+      copy.priority + ($('brief-priority')?.value || ''),
+      '',
+      copy.mailClose,
+    ].join('\n');
+    return 'mailto:hello@jxzne.com?subject=' + encodeURIComponent(copy.mailSubject) + '&body=' + encodeURIComponent(body);
+  }
+
+  function refreshMailto() {
+    const link = $('mailto-brief');
+    if (link) link.href = mailtoHref();
+  }
+  ['brief-budget', 'brief-workload', 'brief-priority'].forEach((id) => {
+    $(id)?.addEventListener('change', refreshMailto);
+  });
+  refreshMailto();
+  calculate();
 })();
