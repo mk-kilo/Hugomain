@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Cursor 和 Codex 用不了第三方 API 怎么办 | JXZNE AI</title>
-  <meta name="description" content="Ofox 将 Cursor 直接接入标为不合适。Desktop 与 CC Switch 按 Ofox 官方说法转述。Codex CLI 与 Claude Code 本站仍未验证。">
+  <title>Codex CLI 与 Claude Code 第三方 API 配置及 Cursor 限制 | JXZNE AI</title>
+  <meta name="description" content="对照 Ofox 配置 Codex CLI 的 Responses 与 Claude Code 的 Messages，检查密钥变量、模型与 401、404 错误，了解 Cursor 限制。">
   <link rel="canonical" href="https://jxzne.com/cursor-codex-third-party-api.html">
   <link rel="alternate" hreflang="zh-CN" href="https://jxzne.com/cursor-codex-third-party-api.html">
   <link rel="alternate" hreflang="en" href="https://jxzne.com/en/cursor-codex-third-party-api.html">
@@ -14,13 +14,13 @@
 <meta property="og:site_name" content="JXZNE AI">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:locale:alternate" content="en_US">
-<meta property="og:title" content="Cursor 和 Codex 用不了第三方 API 怎么办 | JXZNE AI">
-<meta property="og:description" content="Ofox 将 Cursor 直接接入标为不合适。Desktop 与 CC Switch 按 Ofox 官方说法转述。Codex CLI 与 Claude Code 本站仍未验证。">
+<meta property="og:title" content="Codex CLI 与 Claude Code 第三方 API 配置及 Cursor 限制 | JXZNE AI">
+<meta property="og:description" content="对照 Ofox 配置 Codex CLI 的 Responses 与 Claude Code 的 Messages，检查密钥变量、模型与 401、404 错误，了解 Cursor 限制。">
 <meta property="og:url" content="https://jxzne.com/cursor-codex-third-party-api.html">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Cursor 和 Codex 用不了第三方 API 怎么办 | JXZNE AI">
-<meta name="twitter:description" content="Ofox 将 Cursor 直接接入标为不合适。Desktop 与 CC Switch 按 Ofox 官方说法转述。Codex CLI 与 Claude Code 本站仍未验证。">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://jxzne.com/cursor-codex-third-party-api.html#webpage","url":"https://jxzne.com/cursor-codex-third-party-api.html","name":"Cursor 和 Codex 用不了第三方 API 怎么办 | JXZNE AI","description":"Ofox 将 Cursor 直接接入标为不合适。Desktop 与 CC Switch 按 Ofox 官方说法转述。Codex CLI 与 Claude Code 本站仍未验证。","inLanguage":"zh-CN","publisher":{"@type":"Organization","name":"JXZNE AI","url":"https://jxzne.com/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://jxzne.com/"},{"@type":"ListItem","position":2,"name":"Cursor 和 Codex 用不了第三方 API 怎么办","item":"https://jxzne.com/cursor-codex-third-party-api.html"}]},{"@type":"FAQPage","@id":"https://jxzne.com/cursor-codex-third-party-api.html#faq","url":"https://jxzne.com/cursor-codex-third-party-api.html","inLanguage":"zh-CN","mainEntity":[{"@type":"Question","name":"为什么充了 API 额度，Cursor Tab 还是不动？","acceptedAnswer":{"@type":"Answer","text":"Tab、Background Agent 和 Auto 按 Ofox 的说明不走自定义供应商。额度买的是 API 调用，不是这些编辑器功能。"}},{"@type":"Question","name":"能不能把一份 Ofox 的 Codex 配置直接贴进 config.toml？","acceptedAnswer":{"@type":"Answer","text":"下一节转述 Ofox 写明的字段，包括 ~/.codex/config.toml 的 base_url https://api.ofox.io/v1，以及 wire_api 的值 responses。本站没有运行 Codex CLI，所以仍是未验证。字段对不上就会报错。Ofox 还写明：仅凭一条回复，不能确定是哪一家供应商处理了这次请求；文本响应也不是工具兼容性测试。"}},{"@type":"Question","name":"Claude Code 是不是已经测通了？","acceptedAnswer":{"@type":"Answer","text":"没有，仍是未验证。tests/ofox_smoke.py 不启动 Claude Code。Ofox 把 Claude Code 写成客户端工具，基址是 https://api.ofox.io/anthropic，认证变量是 ANTHROPIC_AUTH_TOKEN。只支持 OpenAI 的 /v1 不能填进 ANTHROPIC_BASE_URL。Ofox 的 Claude Code 文档写明：仅凭一条回复，不能确定是哪一家供应商处理了这次请求；文本响应也不是工具兼容性测试。"}}]}]}</script>
+<meta name="twitter:title" content="Codex CLI 与 Claude Code 第三方 API 配置及 Cursor 限制 | JXZNE AI">
+<meta name="twitter:description" content="对照 Ofox 配置 Codex CLI 的 Responses 与 Claude Code 的 Messages，检查密钥变量、模型与 401、404 错误，了解 Cursor 限制。">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://jxzne.com/cursor-codex-third-party-api.html#webpage","url":"https://jxzne.com/cursor-codex-third-party-api.html","name":"Codex CLI 与 Claude Code 第三方 API 配置及 Cursor 限制 | JXZNE AI","description":"对照 Ofox 配置 Codex CLI 的 Responses 与 Claude Code 的 Messages，检查密钥变量、模型与 401、404 错误，了解 Cursor 限制。","inLanguage":"zh-CN","publisher":{"@type":"Organization","name":"JXZNE AI","url":"https://jxzne.com/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://jxzne.com/"},{"@type":"ListItem","position":2,"name":"Codex CLI 与 Claude Code 第三方 API 配置及 Cursor 限制","item":"https://jxzne.com/cursor-codex-third-party-api.html"}]},{"@type":"FAQPage","@id":"https://jxzne.com/cursor-codex-third-party-api.html#faq","url":"https://jxzne.com/cursor-codex-third-party-api.html","inLanguage":"zh-CN","mainEntity":[{"@type":"Question","name":"为什么充了 API 额度，Cursor Tab 还是不动？","acceptedAnswer":{"@type":"Answer","text":"Tab、Background Agent 和 Auto 按 Ofox 的说明不走自定义供应商。额度买的是 API 调用，不是这些编辑器功能。"}},{"@type":"Question","name":"能不能把一份 Ofox 的 Codex 配置直接贴进 config.toml？","acceptedAnswer":{"@type":"Answer","text":"下一节转述 Ofox 写明的字段，包括 ~/.codex/config.toml 的 base_url https://api.ofox.io/v1，以及 wire_api 的值 responses。本站没有运行 Codex CLI，所以仍是未验证。字段对不上就会报错。Ofox 还写明：仅凭一条回复，不能确定是哪一家供应商处理了这次请求；文本响应也不是工具兼容性测试。"}},{"@type":"Question","name":"Claude Code 是不是已经测通了？","acceptedAnswer":{"@type":"Answer","text":"没有，仍是未验证。tests/ofox_smoke.py 不启动 Claude Code。Ofox 把 Claude Code 写成客户端工具，基址是 https://api.ofox.io/anthropic，认证变量是 ANTHROPIC_AUTH_TOKEN。只支持 OpenAI 的 /v1 不能填进 ANTHROPIC_BASE_URL。Ofox 的 Claude Code 文档写明：仅凭一条回复，不能确定是哪一家供应商处理了这次请求；文本响应也不是工具兼容性测试。"}}]}]}</script>
 </head>
 <body>
 <header class="nav">
@@ -42,13 +42,14 @@
 <main class="pricing-hub">
   <section class="pricing-hub-hero">
     <span class="kicker">CURSOR · CODEX · THIRD-PARTY API</span>
-    <h1>Cursor 和 Codex 用不了第三方 API 怎么办</h1>
-    <p>先分清是哪一个接不上。Cursor 的 Tab、Background Agent 和 Auto，Ofox 已经写明不会走自定义供应商。Codex 官方允许配置模型提供商，但“有一个 OpenAI 兼容的聊天接口”不等于 Codex 能用。下面一节按 Ofox 官方说法转述 Desktop、CC Switch 和手工字段。本站没有运行 Codex CLI 或 Claude Code，这两项仍是未验证。</p>
+    <h1>Codex CLI 与 Claude Code 第三方 API 配置及 Cursor 限制</h1>
+    <p>Codex CLI 用 Responses，Claude Code 用 Messages。先确认模型支持对应协议，再决定是否充值。下方是文档配置示例，本站只抽测过 API，未运行这两个客户端。</p>
+    <div class="pricing-hub-actions"><a class="btn btn-primary" data-step="tutorial" href="#codex-cli">配置 Codex CLI</a><a class="btn btn-secondary" data-step="tutorial" href="#claude-code">配置 Claude Code</a></div>
     <div class="pricing-hub-actions">
       <a class="btn btn-primary" href="guides.html#cursor">从 Cursor 的限制读起 →</a>
       <a class="btn btn-secondary" href="validation.html">查看验证矩阵 →</a>
     </div>
-  </section><aside class="sister-cta"><p>在规划 Agent 或编程助手的 API 预算？可以用 <a href="https://tokenhubs.dev/agent-api-budget-calculator" target="_blank" rel="noopener">tokenhubs.dev 的 Agent 月度 API 预算计算器</a>（输入每日任务数、每次任务的 Token 数和缓存占比；基于官方标价的简化估算，不是报价）。</p></aside>
+  </section><aside class="sister-cta"><p>在规划 Agent 或编程助手的 API 预算？可以用 <a data-step="tokenhubs" href="https://tokenhubs.dev/agent-api-budget-calculator?utm_source=jxzne&amp;utm_medium=referral&amp;utm_campaign=codex_claude" target="_blank" rel="noopener">tokenhubs.dev 的 Agent 月度 API 预算计算器</a>（输入每日任务数、每次任务的 Token 数和缓存占比；基于官方标价的简化估算，不是报价）。</p></aside>
 
   <section class="pricing-hub-section">
     <h2>三种接不上，三种下一步</h2>
@@ -113,7 +114,8 @@
     <p>同一页还写了 macOS 的 .dmg、Windows 的 .msi，以及 Linux 的 deb、rpm、AppImage。CC Switch 的系统要求是 macOS 12+、Windows 10+、Ubuntu 22.04+ / Debian 11+ / Fedora 34+。</p>
     <p>Codex 在 CC Switch 里切到 Codex 标签。请求地址是 <code>https://api.ofox.io/v1</code>，末尾不加斜杠，API 格式选 OpenAI Compatible，并写入全局 <code>config.toml</code>。Claude Code 在这里只作为客户端工具：请求地址是 <code>https://api.ofox.io/anthropic</code>，末尾不加斜杠，格式保持 Anthropic Messages (Native)，认证字段保持 <code>ANTHROPIC_AUTH_TOKEN</code>，CC Switch 写入 <code>~/.claude/settings.json</code>。通用 CC-Switch 页把另一处 API Base URL 写成 <code>https://api.ofox.io/v1</code>；Claude Code 专页和集成说明写的是 <code>https://api.ofox.io/anthropic</code>。按正在配置的客户端对照专页。</p>
 
-    <h3>手工字段，供对照</h3>
+    <h3 id="codex-cli" style="scroll-margin-top:100px">Codex CLI · Responses</h3>
+    <p>先备份配置文件。将下方顶层设置放在第一个 TOML 表之前。已有同名字段或表时就地修改，避免重复。用本机密钥管理器设置 <code>OFOXAI_API_KEY</code>，再重启客户端。 <a data-outbound="reference" href="https://ofox.io/docs/integrations/codex/model-provider">核对提供商配置</a></p>
     <p>Ofox 集成说明把 Codex 的文件写成 <code>~/.codex/config.toml</code>。下面把该说明里的提供商字段，和正文里的 <code>wire_api = "responses"</code> 放在一起。Codex 指南同样写明 CLI 使用 OpenAI Responses API，而且不是每个模型都支持这个格式。示例里的具体模型 id 没有照抄。Codex CLI 仍是未验证。</p>
     <div class="snippet"><pre><code>model_provider = "ofoxai"
 
@@ -123,9 +125,15 @@ base_url = "https://api.ofox.io/v1"
 env_key = "OFOXAI_API_KEY"
 wire_api = "responses"</code></pre></div>
     <p><code>env_key</code> 是环境变量名。密钥留在本机环境里，不写进公开页面。</p>
-    <p>同一份集成说明里的 Claude Code 环境变量，和 CC Switch 专页的请求地址、认证字段一致：</p>
-    <div class="snippet"><pre><code>export ANTHROPIC_BASE_URL=https://api.ofox.io/anthropic
-export ANTHROPIC_AUTH_TOKEN=&lt;OFOXAI_API_KEY&gt;</code></pre></div>
+    <h3 id="claude-code" style="scroll-margin-top:100px">Claude Code · Messages</h3>
+    <p>在新的 Bash 或 zsh 终端中，用本机密钥管理器设置 <code>OFOXAI_API_KEY</code>。确认使用第三方网关后，在同一终端运行以下命令，再启动 Claude Code。关闭该终端即可结束临时配置。 <a data-outbound="reference" href="https://ofox.io/docs/integrations/claude-code/model-provider">核对认证字段</a></p>
+    <div class="snippet"><pre><code>if [ -n "${OFOXAI_API_KEY:-}" ]; then
+  export ANTHROPIC_BASE_URL=https://api.ofox.io/anthropic
+  export ANTHROPIC_AUTH_TOKEN="$OFOXAI_API_KEY"
+else
+  echo "Set OFOXAI_API_KEY first" >&amp;2
+fi</code></pre></div>
+    <p>若提示缺少密钥，请先停止。遇到 401 时检查当前终端的认证变量，遇到 404 时核对协议路径和模型 ID。不要打印密钥。 <a href="openai-api-errors.html">排查 API 错误</a> · <a data-outbound="reference" href="https://ofox.io/models">查看模型与价格</a> · 文档核对 2026-12-27</p>
     <p>Claude Code 是 Anthropic 的编码客户端。这里不指定 Claude 模型。模型 id 以目录里该协议实际列出的为准。</p>
     <div class="guide-warning"><strong>Ofox 自己的核对界限。</strong> Claude Code 文档写明：仅凭一条回复，不能确定是哪一家供应商处理了这次请求；如果需要工具调用，要在一次性项目里单独测试，文本响应不是工具兼容性测试。Codex Desktop 指南写的是：回复加上对得上的用量记录，只核对这条请求路径，并不能单独证明模型身份，也不能证明工具调用、图片输入或结构化输出。</div>
     <p class="calc-note">来源（2026-11-26）：<a href="https://ofox.io/desktop" target="_blank" rel="noopener noreferrer">Desktop</a> · <a href="https://github.com/ofoxai/ofox-desktop#compatibility" target="_blank" rel="noopener noreferrer">Desktop README</a> · <a href="https://ofox.io/docs/integrations/codex" target="_blank" rel="noopener noreferrer">Codex</a> · <a href="https://ofox.io/docs/integrations/codex/model-provider" target="_blank" rel="noopener noreferrer">Codex 提供商</a> · <a href="https://ofox.io/docs/integrations/codex/desktop-app" target="_blank" rel="noopener noreferrer">Codex Desktop</a> · <a href="https://ofox.io/docs/integrations/claude-code" target="_blank" rel="noopener noreferrer">Claude Code</a> · <a href="https://ofox.io/docs/integrations/claude-code/model-provider" target="_blank" rel="noopener noreferrer">Claude Code 提供商</a> · <a href="https://ofox.io/docs/integrations/cc-switch" target="_blank" rel="noopener noreferrer">CC-Switch</a> · <a href="https://ofox.io/docs/integrations/cursor" target="_blank" rel="noopener noreferrer">Cursor</a> · <a href="https://ofox.io/llms-full.txt" target="_blank" rel="noopener noreferrer">llms-full.txt</a></p>
