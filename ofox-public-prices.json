@@ -1,6 +1,6 @@
 {
   "source": "https://api.ofox.ai/v1/models",
-  "fetchedAt": "2026-12-27T12:03:57+00:00",
+  "fetchedAt": "2026-12-28T14:49:42+00:00",
   "catalogCount": 154,
   "note": "Public unauthenticated catalog prices observed at fetchedAt. USD per million tokens. Not a transaction quote, invoice, confirmation of model compatibility, or guarantee that checkout matches.",
   "requested": [
