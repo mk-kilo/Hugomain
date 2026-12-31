@@ -127,7 +127,7 @@
       '',
       copy.mailClose,
     ].join('\n');
-    return 'mailto:hello@jxzne.com?subject=' + encodeURIComponent(copy.mailSubject) + '&body=' + encodeURIComponent(body);
+    return 'mailto:mark@jxzne.com?subject=' + encodeURIComponent(copy.mailSubject) + '&body=' + encodeURIComponent(body);
   }
 
   function refreshMailto() {
