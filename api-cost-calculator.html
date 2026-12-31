@@ -97,6 +97,14 @@
     </details>
   </section>
 
+  <section class="pricing-hub-section" id="tokenhubs-mcp">
+    <h2>用 tokenhubs.dev 或命令行重算月度预算</h2>
+    <p>本页两个方案要你自己填单价。若要按官方公开标价测算，可以打开 <a href="https://tokenhubs.dev/?utm_source=jxzne&utm_medium=referral&utm_campaign=tutorial_calc" target="_blank" rel="noopener noreferrer">tokenhubs.dev 计算器</a>，或安装 <code>tokenhubs-cli</code> / <code>tokenhubs-mcp</code> 在本机重算。选定模型或档位前先算一遍。2027 年起部分官方标价会变，见 <a href="https://tokenhubs.dev/2027-pricing?utm_source=jxzne&utm_medium=referral&utm_campaign=tutorial_calc" target="_blank" rel="noopener noreferrer">tokenhubs.dev 2027 价格变动</a>。</p>
+    <div class="snippet"><div>安装 tokenhubs-cli / tokenhubs-mcp<button class="copy-code" type="button" data-copy="th-install">复制</button></div><pre id="th-install"><code>pip install tokenhubs
+tokenhubs est -m claude-sonnet-5-5 --in 8000 --out 1500 --vol 3000 --unit month --cache 35</code></pre></div>
+    <p>MCP 安装说明：<a href="https://tokenhubs.dev/mcp?utm_source=jxzne&utm_medium=referral&utm_campaign=tutorial_mcp" target="_blank" rel="noopener noreferrer">tokenhubs.dev/mcp</a>。</p>
+  </section>
+
   <section class="pricing-hub-section">
     <h2>数字核对完，再去开户</h2>
     <p>计算器不创建密钥。需要调用时，账号在 Ofox。</p>

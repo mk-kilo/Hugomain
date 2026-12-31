@@ -182,6 +182,14 @@ for chunk in stream:
     </details>
   </section>
 
+  <section class="pricing-hub-section" id="tokenhubs-mcp">
+    <h2>Estimate the monthly bill from published list prices first</h2>
+    <p>Before you send the sample request, <code>tokenhubs-cli</code> can estimate a monthly cost for the same workload, or you can attach <code>tokenhubs-mcp</code> to the editor. The MCP tools are <code>estimate_monthly_cost</code>, <code>compare_models</code>, and <code>list_models</code>. Figures are estimated from published official list prices, not an invoice.</p>
+    <div class="snippet"><div>Install tokenhubs-cli / tokenhubs-mcp<button class="copy-code" type="button" data-copy="th-install">Copy</button></div><pre id="th-install"><code>pip install tokenhubs
+tokenhubs est -m claude-sonnet-5-5 --in 8000 --out 1500 --vol 3000 --unit month --cache 35</code></pre></div>
+    <p>Install notes: <a href="https://tokenhubs.dev/mcp?utm_source=jxzne&utm_medium=referral&utm_campaign=tutorial_mcp" target="_blank" rel="noopener noreferrer">tokenhubs.dev/mcp</a>. Recalculate the monthly API budget: <a href="https://tokenhubs.dev/?utm_source=jxzne&utm_medium=referral&utm_campaign=tutorial_calc" target="_blank" rel="noopener noreferrer">tokenhubs.dev calculator</a> · <a href="https://tokenhubs.dev/2027-pricing?utm_source=jxzne&utm_medium=referral&utm_campaign=tutorial_calc" target="_blank" rel="noopener noreferrer">2027 pricing</a>.</p>
+  </section>
+
   <section class="pricing-hub-section" id="ofox">
     <h2>Open an account when you need a key</h2>
     <p>The samples can send a request only after you have a key for that root. The account, the top-up, and the key live on Ofox, not on this static page.</p>

@@ -151,6 +151,27 @@ export ANTHROPIC_AUTH_TOKEN="YOUR_API_KEY"</code></pre></div>
     </div>
   </section>
 
+  <section class="guide-section" id="tokenhubs-mcp">
+    <span class="kicker">COST CHECK IN THE EDITOR</span>
+    <h2>Check model cost while you set up the coding tool</h2>
+    <p>Claude Code, Cursor, and Codex can load <code>tokenhubs-mcp</code>. After that, the editor assistant can call <code>estimate_monthly_cost</code>, <code>compare_models</code>, and <code>list_models</code>. The same data is also available as <code>tokenhubs-cli</code>. Figures are estimated from published official list prices, not an invoice.</p>
+    <div class="snippet"><div>Install tokenhubs-cli / tokenhubs-mcp<button class="copy-code" type="button" data-copy="th-install">Copy</button></div><pre id="th-install"><code>pip install tokenhubs
+# or: pipx install tokenhubs</code></pre></div>
+    <div class="snippet"><div>Claude Code · tokenhubs-mcp<button class="copy-code" type="button" data-copy="th-mcp-claude">Copy</button></div><pre id="th-mcp-claude"><code>claude mcp add tokenhubs -- uvx --from tokenhubs tokenhubs-mcp</code></pre></div>
+    <div class="snippet"><div>Cursor · ~/.cursor/mcp.json<button class="copy-code" type="button" data-copy="th-mcp-cursor">Copy</button></div><pre id="th-mcp-cursor"><code>{
+  "mcpServers": {
+    "tokenhubs": {
+      "command": "uvx",
+      "args": ["--from", "tokenhubs", "tokenhubs-mcp"]
+    }
+  }
+}</code></pre></div>
+    <div class="snippet"><div>Codex · ~/.codex/config.toml<button class="copy-code" type="button" data-copy="th-mcp-codex">Copy</button></div><pre id="th-mcp-codex"><code>[mcp_servers.tokenhubs]
+command = "uvx"
+args = ["--from", "tokenhubs", "tokenhubs-mcp"]</code></pre></div>
+    <p>Install notes: <a href="https://tokenhubs.dev/mcp?utm_source=jxzne&utm_medium=referral&utm_campaign=tutorial_mcp" target="_blank" rel="noopener noreferrer">tokenhubs.dev/mcp</a>. Before you commit to a model or tier, recalculate the monthly API budget on the <a href="https://tokenhubs.dev/?utm_source=jxzne&utm_medium=referral&utm_campaign=tutorial_calc" target="_blank" rel="noopener noreferrer">tokenhubs.dev calculator</a>. Announced 2027 list-price changes are on <a href="https://tokenhubs.dev/2027-pricing?utm_source=jxzne&utm_medium=referral&utm_campaign=tutorial_calc" target="_blank" rel="noopener noreferrer">tokenhubs.dev 2027 pricing</a>.</p>
+  </section>
+
   <section class="guide-bottom">
     <span class="kicker">READY TO EXPLORE?</span>
     <h2>Check compatibility, then open an API account</h2>

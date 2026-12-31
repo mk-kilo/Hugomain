@@ -26,6 +26,14 @@
 <p>Ofox exposes an OpenAI-compatible API. Use the official OpenAI SDK, set the base URL to <code>https://api.ofox.io/v1</code>, add your key, and send your first request.</p>
 <a class="btn btn-primary" href="https://ofox.io/x/jtoken" target="_blank" rel="sponsored noopener" data-cta="start_api_signup" data-cta-position="hero" data-outbound="affiliate">Get an Ofox API key ↗</a>
 </section><aside class="sister-cta"><p>Planning an agent or coding-assistant API budget? <a href="https://tokenhubs.dev/agent-api-budget-calculator" target="_blank" rel="noopener">Agent monthly API budget calculator on tokenhubs.dev</a> (tasks per day, tokens per task, cache share; a simplified estimate from official list prices, not a quote).</p></aside>
+<section class="pricing-hub-section" id="tokenhubs-mcp">
+<h2>Check the monthly bill before the first request</h2>
+<p>Before you pick a model, <code>tokenhubs-cli</code> can estimate a monthly cost on your machine from published official list prices, or you can attach <code>tokenhubs-mcp</code> to Claude Code, Cursor, or Codex. The MCP tools are <code>estimate_monthly_cost</code>, <code>compare_models</code>, and <code>list_models</code>. The figure is not an invoice.</p>
+<div class="snippet"><div>Install tokenhubs-cli / tokenhubs-mcp<button class="copy-code" type="button" data-copy="th-install">Copy</button></div><pre id="th-install"><code>pip install tokenhubs
+tokenhubs est -m claude-sonnet-5-5 --in 8000 --out 1500 --vol 3000 --unit month --cache 35</code></pre></div>
+<div class="snippet"><div>Claude Code · tokenhubs-mcp<button class="copy-code" type="button" data-copy="th-mcp-claude">Copy</button></div><pre id="th-mcp-claude"><code>claude mcp add tokenhubs -- uvx --from tokenhubs tokenhubs-mcp</code></pre></div>
+<p>Install notes: <a href="https://tokenhubs.dev/mcp?utm_source=jxzne&utm_medium=referral&utm_campaign=tutorial_mcp" target="_blank" rel="noopener noreferrer">tokenhubs.dev/mcp</a>. Recalculate the monthly API budget: <a href="https://tokenhubs.dev/?utm_source=jxzne&utm_medium=referral&utm_campaign=tutorial_calc" target="_blank" rel="noopener noreferrer">tokenhubs.dev calculator</a> · <a href="https://tokenhubs.dev/2027-pricing?utm_source=jxzne&utm_medium=referral&utm_campaign=tutorial_calc" target="_blank" rel="noopener noreferrer">2027 pricing</a>.</p>
+</section>
 <section class="pricing-hub-section">
 <h2>1 · Set your API key</h2>
 <p>Create a key in the Ofox console and put it in an environment variable. Keep it out of your repository and browser code.</p>

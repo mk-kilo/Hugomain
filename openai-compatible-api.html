@@ -127,6 +127,14 @@ console.log(response.choices[0].message.content);</code></pre></div>
     </details>
   </section>
 
+  <section class="pricing-hub-section" id="tokenhubs-mcp">
+    <h2>调用前先按官方公开标价测算月费</h2>
+    <p>示例请求发出去之前，可以用 <code>tokenhubs-cli</code> 估算同一工作负载的月费，或把 <code>tokenhubs-mcp</code> 接到编辑器。MCP 工具是 <code>estimate_monthly_cost</code>、<code>compare_models</code>、<code>list_models</code>。数字按官方公开标价测算，不是账单。</p>
+    <div class="snippet"><div>安装 tokenhubs-cli / tokenhubs-mcp<button class="copy-code" type="button" data-copy="th-install">复制</button></div><pre id="th-install"><code>pip install tokenhubs
+tokenhubs est -m claude-sonnet-5-5 --in 8000 --out 1500 --vol 3000 --unit month --cache 35</code></pre></div>
+    <p>安装说明：<a href="https://tokenhubs.dev/mcp?utm_source=jxzne&utm_medium=referral&utm_campaign=tutorial_mcp" target="_blank" rel="noopener noreferrer">tokenhubs.dev/mcp</a>。重算月度 API 预算：<a href="https://tokenhubs.dev/?utm_source=jxzne&utm_medium=referral&utm_campaign=tutorial_calc" target="_blank" rel="noopener noreferrer">tokenhubs.dev 计算器</a> · <a href="https://tokenhubs.dev/2027-pricing?utm_source=jxzne&utm_medium=referral&utm_campaign=tutorial_calc" target="_blank" rel="noopener noreferrer">2027 价格变动</a>。</p>
+  </section>
+
   <section class="pricing-hub-section" id="ofox">
     <h2>需要密钥时再去开户</h2>
     <p>上面的代码在你有该根地址的密钥之后才能发出请求。账号、充值和密钥都在 Ofox，不在这个静态页面。</p>
