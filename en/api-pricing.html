@@ -48,6 +48,13 @@
     </div>
     <p class="calc-note">There is no separate Chinese copy of this calculator. The Chinese explanation is on the developer page. The 中文 switch opens that section. A different tool, with two blank-rate scenarios, is the <a href="api-cost-calculator.html">monthly cost calculator</a> (<a href="../api-cost-calculator.html" hreflang="zh-CN" lang="zh-CN">中文</a>).</p>
   </section><aside class="sister-cta"><p><a href="https://tokenhubs.dev/?utm_source=jxzne&utm_medium=referral&utm_campaign=api-pricing" target="_blank" rel="noopener">Estimate your monthly API cost → tokenhubs.dev calculator</a></p></aside>
+  <section class="pricing-hub-section" id="tokenhubs-mcp">
+    <h2>Recalculate before you commit to a model or tier</h2>
+    <p>API billing is separate from a chat plan. Before you pick a model, recalculate the monthly budget on the <a href="https://tokenhubs.dev/?utm_source=jxzne&utm_medium=referral&utm_campaign=tutorial_calc" target="_blank" rel="noopener noreferrer">tokenhubs.dev calculator</a>, or install <code>tokenhubs-cli</code> / <code>tokenhubs-mcp</code> and check the same published official list prices in your editor. Figures are estimated from published official list prices, not an invoice. Announced 2027 list-price changes are on <a href="https://tokenhubs.dev/2027-pricing?utm_source=jxzne&utm_medium=referral&utm_campaign=tutorial_calc" target="_blank" rel="noopener noreferrer">tokenhubs.dev 2027 pricing</a>.</p>
+    <div class="snippet"><div>Install tokenhubs-cli / tokenhubs-mcp<button class="copy-code" type="button" data-copy="th-install">Copy</button></div><pre id="th-install"><code>pip install tokenhubs
+tokenhubs est -m claude-sonnet-5-5 --in 8000 --out 1500 --vol 3000 --unit month --cache 35</code></pre></div>
+    <p>MCP install notes: <a href="https://tokenhubs.dev/mcp?utm_source=jxzne&utm_medium=referral&utm_campaign=tutorial_mcp" target="_blank" rel="noopener noreferrer">tokenhubs.dev/mcp</a>.</p>
+  </section>
 
   <section class="pricing-hub-section" id="two-bills">
     <h2>Two bills</h2>

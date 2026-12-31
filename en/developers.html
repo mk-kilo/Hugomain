@@ -67,6 +67,29 @@
     </div>
   </section>
   <aside class="sister-cta"><p><a href="https://tokenhubs.dev/?utm_source=jxzne&utm_medium=referral&utm_campaign=developers" target="_blank" rel="noopener">Estimate your monthly API cost → tokenhubs.dev calculator</a></p></aside>
+  <section class="section" id="tokenhubs-mcp">
+    <span class="kicker">TOKENHUBS-CLI / TOKENHUBS-MCP</span>
+    <h2>Check model cost inside your coding workflow</h2>
+    <p><code>tokenhubs</code> is a stdlib-only Python package on PyPI. It includes <code>tokenhubs-cli</code> and <code>tokenhubs-mcp</code>. After install you can estimate a monthly bill, compare models, or attach the MCP server to Claude Code, Cursor, or Codex. The MCP tools are <code>estimate_monthly_cost</code>, <code>compare_models</code>, and <code>list_models</code>. Figures are estimated from published official list prices, not an invoice or a live quote.</p>
+    <div class="snippet"><div>Install tokenhubs-cli / tokenhubs-mcp<button class="copy-code" type="button" data-copy="th-install">Copy</button></div><pre id="th-install"><code>pip install tokenhubs
+# or: pipx install tokenhubs</code></pre></div>
+    <div class="snippet"><div>tokenhubs-cli monthly estimate<button class="copy-code" type="button" data-copy="th-cli">Copy</button></div><pre id="th-cli"><code>tokenhubs est -m claude-sonnet-5-5 --in 8000 --out 1500 --vol 3000 --unit month --cache 35
+tokenhubs models</code></pre></div>
+    <div class="snippet"><div>Claude Code · tokenhubs-mcp<button class="copy-code" type="button" data-copy="th-mcp-claude">Copy</button></div><pre id="th-mcp-claude"><code>claude mcp add tokenhubs -- uvx --from tokenhubs tokenhubs-mcp</code></pre></div>
+    <div class="snippet"><div>Cursor · ~/.cursor/mcp.json<button class="copy-code" type="button" data-copy="th-mcp-cursor">Copy</button></div><pre id="th-mcp-cursor"><code>{
+  "mcpServers": {
+    "tokenhubs": {
+      "command": "uvx",
+      "args": ["--from", "tokenhubs", "tokenhubs-mcp"]
+    }
+  }
+}</code></pre></div>
+    <div class="snippet"><div>Codex · ~/.codex/config.toml<button class="copy-code" type="button" data-copy="th-mcp-codex">Copy</button></div><pre id="th-mcp-codex"><code>[mcp_servers.tokenhubs]
+command = "uvx"
+args = ["--from", "tokenhubs", "tokenhubs-mcp"]</code></pre></div>
+    <p>Install notes: <a href="https://tokenhubs.dev/mcp?utm_source=jxzne&utm_medium=referral&utm_campaign=tutorial_mcp" target="_blank" rel="noopener noreferrer">tokenhubs.dev/mcp</a>. Package: <a href="https://pypi.org/project/tokenhubs/" target="_blank" rel="noopener noreferrer">tokenhubs on PyPI</a>.</p>
+    <p>Before you commit to a model or tier, recalculate the monthly API budget on the <a href="https://tokenhubs.dev/?utm_source=jxzne&utm_medium=referral&utm_campaign=tutorial_calc" target="_blank" rel="noopener noreferrer">tokenhubs.dev calculator</a>. For announced 2027 list-price changes, see <a href="https://tokenhubs.dev/2027-pricing?utm_source=jxzne&utm_medium=referral&utm_campaign=tutorial_calc" target="_blank" rel="noopener noreferrer">tokenhubs.dev 2027 pricing</a>.</p>
+  </section>
   <section class="section copy-config" id="copy-config">
     <span class="kicker">OPENAI-COMPATIBLE</span>
     <h2>Copy a generic OpenAI-compatible config</h2>
@@ -253,7 +276,7 @@ console.log(response.choices[0].message.content);</code></pre></div>
 <tr><td><code>volcengine/doubao-seed-2.1-pro</code></td><td>$0.884</td><td>$0.7072</td><td>$4.42</td><td>$3.536</td></tr>
 <tr><td><code>volcengine/doubao-seed-2.1-turbo</code></td><td>$0.442</td><td>$0.3536</td><td>$2.212</td><td>$1.7696</td></tr>
 </tbody></table></div>
-    <p class="calc-note" id="gemini-38-official-note">About <code>google/gemini-3.8-flash</code>: Google’s official Gemini API pricing page (<a href="https://ai.google.dev/gemini-api/docs/pricing" target="_blank" rel="noopener noreferrer">ai.google.dev/gemini-api/docs/pricing</a>, checked 2026-12-23) lists the official paid-tier price as <strong>$0.75 input / $3.75 output per 1M tokens through 2026-12-31</strong>, and <strong>$1.50 / $7.50 from 2027-01-01</strong>. The “official” columns above are copied from Ofox’s best-value page as checked on 2026-12-06 and show $1.5 / $7.5, which is Google’s standard rate from 2027-01-01, not Google’s official price through 2026-12-31. Ofox’s best-value page (re-checked 2026-12-23) shows Ofox at $0.75 / $3.75, the same as Google’s official price through 2026-12-31, so for this model that is not an Ofox-only discount on the current official price. See also <a href="https://tokenhubs.dev/2027-pricing" target="_blank" rel="noopener noreferrer">tokenhubs.dev 2027 pricing changes</a>.</p>
+    <p class="calc-note" id="gemini-38-official-note">About <code>google/gemini-3.8-flash</code>: Google’s official Gemini API pricing page (<a href="https://ai.google.dev/gemini-api/docs/pricing" target="_blank" rel="noopener noreferrer">ai.google.dev/gemini-api/docs/pricing</a>, checked 2026-12-23) lists the official paid-tier price as <strong>$0.75 input / $3.75 output per 1M tokens through 2026-12-31</strong>, and <strong>$1.50 / $7.50 from 2027-01-01</strong>. The “official” columns above are copied from Ofox’s best-value page as checked on 2026-12-06 and show $1.5 / $7.5, which is Google’s standard rate from 2027-01-01, not Google’s official price through 2026-12-31. Ofox’s best-value page (re-checked 2026-12-23) shows Ofox at $0.75 / $3.75, the same as Google’s official price through 2026-12-31, so for this model that is not an Ofox-only discount on the current official price. See also <a href="https://tokenhubs.dev/2027-pricing?utm_source=jxzne&utm_medium=referral&utm_campaign=tutorial_calc" target="_blank" rel="noopener noreferrer">tokenhubs.dev 2027 pricing changes</a>.</p>
     <div class="pricing-detail-actions"><a class="btn btn-primary" href="https://ofox.io/x/jtoken" target="_blank" rel="sponsored noopener" data-cta="en-developers-ofox-table" data-cta-position="mid-article" data-outbound="affiliate">Get an Ofox API key</a></div>
   </section>
 

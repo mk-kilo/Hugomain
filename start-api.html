@@ -28,6 +28,14 @@
 <p class="calc-note">更新日期：2026-12-07。</p>
 <a class="btn btn-primary" href="https://ofox.io/x/jtoken" target="_blank" rel="sponsored noopener" data-cta="start_api_signup" data-cta-position="hero" data-outbound="affiliate">获取 Ofox API Key ↗</a>
 </section><aside class="sister-cta"><p>在规划 Agent 或编程助手的 API 预算？可以用 <a href="https://tokenhubs.dev/agent-api-budget-calculator" target="_blank" rel="noopener">tokenhubs.dev 的 Agent 月度 API 预算计算器</a>（输入每日任务数、每次任务的 Token 数和缓存占比；基于官方标价的简化估算，不是报价）。</p></aside>
+<section class="pricing-hub-section" id="tokenhubs-mcp">
+<h2>发出第一次请求前，先核对月费</h2>
+<p>选定模型前，可用 <code>tokenhubs-cli</code> 在本机按官方公开标价测算月费，或把 <code>tokenhubs-mcp</code> 接到 Claude Code、Cursor、Codex。MCP 工具是 <code>estimate_monthly_cost</code>、<code>compare_models</code>、<code>list_models</code>。结果不是账单。</p>
+<div class="snippet"><div>安装 tokenhubs-cli / tokenhubs-mcp<button class="copy-code" type="button" data-copy="th-install">复制</button></div><pre id="th-install"><code>pip install tokenhubs
+tokenhubs est -m claude-sonnet-5-5 --in 8000 --out 1500 --vol 3000 --unit month --cache 35</code></pre></div>
+<div class="snippet"><div>Claude Code 接入 tokenhubs-mcp<button class="copy-code" type="button" data-copy="th-mcp-claude">复制</button></div><pre id="th-mcp-claude"><code>claude mcp add tokenhubs -- uvx --from tokenhubs tokenhubs-mcp</code></pre></div>
+<p>安装说明：<a href="https://tokenhubs.dev/mcp?utm_source=jxzne&utm_medium=referral&utm_campaign=tutorial_mcp" target="_blank" rel="noopener noreferrer">tokenhubs.dev/mcp</a>。重算月度 API 预算：<a href="https://tokenhubs.dev/?utm_source=jxzne&utm_medium=referral&utm_campaign=tutorial_calc" target="_blank" rel="noopener noreferrer">tokenhubs.dev 计算器</a> · <a href="https://tokenhubs.dev/2027-pricing?utm_source=jxzne&utm_medium=referral&utm_campaign=tutorial_calc" target="_blank" rel="noopener noreferrer">2027 价格变动</a>。</p>
+</section>
 <section class="pricing-hub-section">
 <h2>1 · 设置 API Key</h2>
 <p>在 Ofox 控制台创建 Key，放进环境变量。不要把 Key 写进代码仓库或前端页面。</p>
