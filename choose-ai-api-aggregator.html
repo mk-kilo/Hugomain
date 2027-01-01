@@ -20,7 +20,7 @@
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="第三方 AI API 聚合商怎么选 | JXZNE AI">
 <meta name="twitter:description" content="按账单数量、协议和合规要求选择官方 API 或聚合商。对照表引用公开页面，不把 Ofox 写成更便宜或已验证。">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://jxzne.com/choose-ai-api-aggregator.html#webpage","url":"https://jxzne.com/choose-ai-api-aggregator.html","name":"第三方 AI API 聚合商怎么选 | JXZNE AI","description":"按账单数量、协议和合规要求选择官方 API 或聚合商。对照表引用公开页面，不把 Ofox 写成更便宜或已验证。","inLanguage":"zh-CN","publisher":{"@type":"Organization","name":"JXZNE AI","url":"https://jxzne.com/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://jxzne.com/"},{"@type":"ListItem","position":2,"name":"第三方 AI API 聚合商怎么选","item":"https://jxzne.com/choose-ai-api-aggregator.html"}]},{"@type":"FAQPage","@id":"https://jxzne.com/choose-ai-api-aggregator.html#faq","url":"https://jxzne.com/choose-ai-api-aggregator.html","inLanguage":"zh-CN","mainEntity":[{"@type":"Question","name":"聚合商是不是一定比官方 API 便宜？","acceptedAnswer":{"@type":"Answer","text":"不一定。Ofox 自己的说法是按厂商标价计费、平台手续费 0%。原厂仍可能给你合同折扣。本站没有审过你的账单，所以不写“更便宜”。"}},{"@type":"Question","name":"OpenRouter 的平台费能直接套到 Ofox 上吗？","acceptedAnswer":{"@type":"Answer","text":"不能。对照页把 OpenRouter 定价页上的档位记成他们自己的公开价目，并写明查阅日。每家的手续费分开看。"}},{"@type":"Question","name":"选了聚合商，Cursor 的 Agent 就会跟着走吗？","acceptedAnswer":{"@type":"Answer","text":"Ofox 写明不会。Tab、Background Agent 和 Auto 不走自定义供应商。换一家聚合商也不会自动补上 Cursor 的这些功能。"}}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://jxzne.com/choose-ai-api-aggregator.html#webpage","url":"https://jxzne.com/choose-ai-api-aggregator.html","name":"第三方 AI API 聚合商怎么选 | JXZNE AI","description":"按账单数量、协议和合规要求选择官方 API 或聚合商。对照表引用公开页面，不把 Ofox 写成更便宜或已验证。","inLanguage":"zh-CN","publisher":{"@type":"Organization","name":"JXZNE AI","url":"https://jxzne.com/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://jxzne.com/"},{"@type":"ListItem","position":2,"name":"第三方 AI API 聚合商怎么选","item":"https://jxzne.com/choose-ai-api-aggregator.html"}]},{"@type":"FAQPage","@id":"https://jxzne.com/choose-ai-api-aggregator.html#faq","url":"https://jxzne.com/choose-ai-api-aggregator.html","inLanguage":"zh-CN","mainEntity":[{"@type":"Question","name":"聚合商是不是一定比官方 API 便宜？","acceptedAnswer":{"@type":"Answer","text":"不一定。Ofox 当前页面写明：按已发布的模型及供应商价格计费；部分官方直连（Direct）和 Early Access 报价包含 5% 服务费；自助充值为 0% 手续费。原厂仍可能给你合同折扣。本站没有审过你的账单，所以不写“更便宜”。"}},{"@type":"Question","name":"OpenRouter 的平台费能直接套到 Ofox 上吗？","acceptedAnswer":{"@type":"Answer","text":"不能。对照页把 OpenRouter 定价页上的档位记成他们自己的公开价目，并写明查阅日。每家的手续费分开看。"}},{"@type":"Question","name":"选了聚合商，Cursor 的 Agent 就会跟着走吗？","acceptedAnswer":{"@type":"Answer","text":"Ofox 写明不会。Tab、Background Agent 和 Auto 不走自定义供应商。换一家聚合商也不会自动补上 Cursor 的这些功能。"}}]}]}</script>
 </head>
 <body>
 <header class="nav">
@@ -54,8 +54,8 @@
     <div class="grok-checks">
       <div><h3>1 · 数模型，不数广告</h3><p>长期只用一个模型：留在原厂，企业折扣也可能更好。经常在 GPT、Claude、Gemini 之间切换：再把聚合账号放进候选。便利要靠你自己的调用清单证明，不靠首页上的模型数量。</p></div>
       <div><h3>2 · 写下客户端要的协议</h3><p>自己的 OpenAI SDK 程序、Codex、Claude Code、Cursor，要的接口不是同一个。Ofox 文档列出 OpenAI 兼容（Chat Completions / Responses）、Anthropic Messages 和 Gemini generateContent。某个模型有没有那个端点，以模型卡片为准。本站没有替你打通。</p></div>
-      <div><h3>3 · 把 Cursor 的功能单独划出去</h3><p>Ofox 兼容性说明（查阅于 2026-11-26）把直接接入 Cursor 标成不合适。Tab、Background Agent、Auto 不会跟着自定义供应商走。选聚合商解决不了这个限制。细节在 <a href="cursor-codex-third-party-api.html">Cursor / Codex 用不了第三方 API 怎么办</a>。</p></div>
-      <div><h3>4 · 核对账单和文件，再充值</h3><p>对照页记录的是 2026-10-29 读到的公开说法：Ofox 称按厂商标价、平台手续费 0%，并有返还档位说明；OpenRouter 定价页当时写了另一套平台费。这些是他们的页面，不是本站审过的发票。DPA、数据驻留或发票必须跟原厂签时，先要文件。</p></div>
+      <div><h3>3 · 把 Cursor 的功能单独划出去</h3><p>Ofox 兼容性说明（查阅于 2027-01-01）把直接接入 Cursor 标成不合适。Tab、Background Agent、Auto 不会跟着自定义供应商走。选聚合商解决不了这个限制。细节在 <a href="cursor-codex-third-party-api.html">Cursor / Codex 用不了第三方 API 怎么办</a>。</p></div>
+      <div><h3>4 · 核对账单和文件，再充值</h3><p>对照页记录的是 Ofox 于 2027-01-01 复核的公开说法：Ofox 称按已发布的模型及供应商价格计费；部分官方直连（Direct）和 Early Access 报价包含 5% 服务费；自助充值为 0% 手续费；旧的月消费返还档位现已过期；OpenRouter 定价页 2026-10-29 查阅时写了另一套平台费。这些是他们的页面，不是本站审过的发票。DPA、数据驻留或发票必须跟原厂签时，先要文件。</p></div>
     </div>
   </section>
 
@@ -66,7 +66,7 @@
         <thead><tr><th>你已经确定的事</th><th>下一页</th></tr></thead>
         <tbody>
           <tr><td>要看三家公开页面怎么写</td><td><a href="compare-aggregators.html">官方 API、Ofox、OpenRouter 对照</a></td></tr>
-          <tr><td>要看 2026-11-23 重新核对过的 Ofox 与 OpenRouter</td><td><a href="openrouter-alternative.html">Ofox 与 OpenRouter</a>。没核对到的格子写“未验证”。</td></tr>
+          <tr><td>要看 Ofox 文档于 2027-01-01 复核、OpenRouter 仍为 2026-11-23 查阅的对照</td><td><a href="openrouter-alternative.html">Ofox 与 OpenRouter</a>。没核对到的格子写“未验证”。</td></tr>
           <tr><td>要填单价、算自己的用量</td><td><a href="developers.html#price-compare">开发者价格比较</a>。没填 Ofox 单价时，页面不算差额。两个方案都由你填单价时用 <a href="api-cost-calculator.html">月费计算器</a>。</td></tr>
           <tr><td>要自己发 Chat Completions</td><td><a href="openai-compatible-api.html">Python / Node / curl</a> · <a href="list-openai-models.html">查模型 id</a> · <a href="openai-api-errors.html">401 / 404 / 429 / 超时</a></td></tr>
           <tr><td>要确认冒烟测试和客户端</td><td><a href="validation.html">验证状态</a>。Codex CLI 和 Claude Code 仍是未验证。</td></tr>
@@ -90,7 +90,7 @@
     <h2>常见问题</h2>
     <details open>
       <summary>聚合商是不是一定比官方 API 便宜？</summary>
-      <p>不一定。Ofox 自己的说法是按厂商标价计费、平台手续费 0%。原厂仍可能给你合同折扣。本站没有审过你的账单，所以不写“更便宜”。</p>
+      <p>不一定。Ofox 当前页面写明：按已发布的模型及供应商价格计费；部分官方直连（Direct）和 Early Access 报价包含 5% 服务费；自助充值为 0% 手续费。原厂仍可能给你合同折扣。本站没有审过你的账单，所以不写“更便宜”。</p>
     </details>
     <details>
       <summary>OpenRouter 的平台费能直接套到 Ofox 上吗？</summary>
@@ -102,7 +102,7 @@
     </details>
   </section>
 </main>
-<footer><div class="brand"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" focusable="false" aria-hidden="true"><path fill="currentColor" d="M13.55 2.75h4.05v12.05c0 3.72-2.48 6.2-6.4 6.2-3.55 0-6.02-2.02-6.38-5.18h3.62c.28 1.28 1.22 2.02 2.7 2.02 1.68 0 2.61-1.02 2.61-2.88V2.75z"/></svg></span> JXZNE AI</div><p>© 2026 JXZNE AI</p><a href="en/choose-ai-api-aggregator.html" hreflang="en" lang="en">English</a> · <a href="/">首页</a> · <a class="sister-footer" href="https://tokenhubs.dev/?utm_source=jxzne&utm_medium=referral&utm_campaign=footer" target="_blank" rel="noopener">tokenhubs.dev 计算器</a></footer>
+<footer><div class="brand"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" focusable="false" aria-hidden="true"><path fill="currentColor" d="M13.55 2.75h4.05v12.05c0 3.72-2.48 6.2-6.4 6.2-3.55 0-6.02-2.02-6.38-5.18h3.62c.28 1.28 1.22 2.02 2.7 2.02 1.68 0 2.61-1.02 2.61-2.88V2.75z"/></svg></span> JXZNE AI</div><p>© 2026–2027 JXZNE AI</p><a href="en/choose-ai-api-aggregator.html" hreflang="en" lang="en">English</a> · <a href="/">首页</a> · <a class="sister-footer" href="https://tokenhubs.dev/?utm_source=jxzne&utm_medium=referral&utm_campaign=footer" target="_blank" rel="noopener">tokenhubs.dev 计算器</a></footer>
 <script>try{if(new URLSearchParams(location.search).get('lang')==='zh')localStorage.setItem('jxzne-locale','zh-CN')}catch(e){}</script>
 <script src="assets/analytics-config.js"></script>
 <script src="assets/analytics.js"></script>
