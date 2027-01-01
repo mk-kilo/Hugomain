@@ -47,10 +47,10 @@
     <p>给已经在调用多个模型的开发者：什么时候一个聚合账号更省事，什么时候应该留在原厂。费用和兼容性以对方当期页面为准。本页不把任何一家写成“一定更便宜”。</p>
     <div class="pricing-hub-actions">
       <a class="btn btn-primary" href="developers.html#price-compare">去填真实 API 单价 →</a>
-      <a class="btn btn-secondary" href="openrouter-alternative.html">Ofox 与 OpenRouter，查阅于 2026-11-23 →</a>
+      <a class="btn btn-secondary" href="openrouter-alternative.html">Ofox 与 OpenRouter，Ofox 文档 2027-01-01 复核 →</a>
       <a class="btn btn-secondary" href="case-study.html">查看接入实测</a>
     </div>
-    <p class="calc-note">$3 是 Ofox 对推荐渠道新用户首次充值的赠额，由 Ofox 承担，不从推荐佣金扣除，本站不支付。查阅于 2026-10-29：<a href="https://ofox.io/partner" target="_blank" rel="noopener noreferrer">Ofox Partner</a>。</p>
+    <p class="calc-note">$3 是 Ofox 对推荐渠道新用户首次充值的赠额，由 Ofox 承担，不从推荐佣金扣除，本站不支付。查阅于 2027-01-01：<a href="https://ofox.io/partner" target="_blank" rel="noopener noreferrer">Ofox Partner</a>。</p>
   </section><aside class="sister-cta"><p><a href="https://tokenhubs.dev/?utm_source=jxzne&utm_medium=referral&utm_campaign=compare-aggregators" target="_blank" rel="noopener">算一下你的月成本 → tokenhubs.dev 计算器</a></p></aside>
 
   <section class="pricing-hub-section">
@@ -68,7 +68,7 @@
           <tr>
             <td>计费</td>
             <td>厂商标价。企业折扣、批处理和缓存要单独问。没有中间平台手续费，但你要自己管多家账单。</td>
-            <td>Ofox 企业页和更新日志称：按厂商标价计费，平台手续费 0%。日志另有按月消费返还的档位说明（最高写到 7%）。这些都是 Ofox 的规则原文，不是本站保证，也不是我们已经拿到的折扣。</td>
+            <td>Ofox 企业页和定价页写明：按已发布的模型及供应商价格计费；部分官方直连（Direct）和 Early Access 报价包含 5% 服务费；自助充值为 0% 手续费。更新日志里 v1.0.54 的月消费返还档位（最高写到 7%）现已标为过期促销，不能计入当前预算。这些是 Ofox 的公开说明，不是本站保证，也不是我们已经拿到的折扣。</td>
             <td>2026-10-29 查阅的定价页：Free 平台费写 N/A，Standard 5.5%，Business 8%，Enterprise 写可谈折扣。这是他们公布的价目，不是我们的实测账单。会变。</td>
           </tr>
           <tr>
@@ -80,7 +80,7 @@
           <tr>
             <td>Cursor 直接接入</td>
             <td>Cursor 允许为部分官方提供商保存 Key。Tab 等功能仍可能走 Cursor 自己的模型。</td>
-            <td>Ofox 兼容性说明（查阅于 2026-11-26）写明：直接接 Cursor 不合适。Tab、Background Agent、Auto 不会跟着自定义供应商走。建议在 Cursor 终端里用 Codex CLI 或 Claude Code。这两项客户端本站仍是未验证。</td>
+            <td>Ofox 兼容性说明（查阅于 2027-01-01）写明：直接接 Cursor 不合适。Tab、Background Agent、Auto 不会跟着自定义供应商走。建议在 Cursor 终端里用 Codex CLI 或 Claude Code。这两项客户端本站仍是未验证。</td>
             <td>不要默认另一家聚合能接上 Cursor。同时核对 Cursor 当前版本文档和该聚合的兼容说明。</td>
           </tr>
         </tbody>
@@ -96,7 +96,7 @@
       <div><h3>你要 Cursor 的 Tab / Agent / Auto</h3><p>Ofox 已经说明这些不走自定义 API。换一家聚合也不会自动补上 Cursor 的官方功能。</p></div>
       <div><h3>合规要求直签原厂</h3><p>如果 DPA、数据驻留或发票必须和模型厂商直接签，中间商条款可能不够。先要文件，再充值。</p></div>
       <div><h3>工具还没在你机器上跑通</h3><p>本站的 Codex CLI 和 Claude Code 目前是未验证。tests/ofox_smoke.py 不启动这两个客户端。Ofox 付费调用抽测（2026-12-25）：Responses API（openai/gpt-5-nano）文本请求与 ping 工具调用均返回 HTTP 200，总耗时分别为 2453 ms 和 2726 ms；Anthropic Messages API（anthropic/claude-haiku-5.5）文本请求与 ping 工具调用均返回 HTTP 200，总耗时分别为 3412 ms 和 3998 ms。仅为单次低负载检查，不是 SLA；未启动 Codex CLI 与 Claude Code 客户端。</p></div>
-      <div><h3>标价和结算页不一致</h3><p>宣传页上的 0% 手续费、返还或赠额，都以结账时的规则为准。对不上就别按宣传页做预算。</p></div>
+      <div><h3>标价和结算页不一致</h3><p>宣传页上的手续费、已过期返还或赠额，都以结账时的规则为准。对不上就别按宣传页做预算。</p></div>
       <div><h3>你把聊天会员当成 API</h3><p>ChatGPT、Claude 或 Cursor 的订阅通常不能当作第三方 API 余额。买 API 额度也不会自动开通这些订阅。</p></div>
     </div>
   </section>
@@ -117,7 +117,7 @@
           <tr><td>自己的服务端，OpenAI SDK</td><td>Chat Completions 或 Responses，以你代码里的调用为准</td><td>Ofox 文档列出这两类 OpenAI 兼容面。某个模型是否开通，以模型卡片为准。本站没有替你打通。</td></tr>
           <tr><td>Codex CLI</td><td>配置里的 model provider / wire_api，通常不是普通聊天接口</td><td>未验证。tests/ofox_smoke.py 不启动 Codex，2026-12-25 的 Responses API 抽测含 ping 工具调用并返回 HTTP 200，但没有启动 Codex CLI。</td></tr>
           <tr><td>Claude Code</td><td>Anthropic Messages 网关，含你需要的工具调用和流式</td><td>未验证。同一支冒烟脚本不启动 Claude Code。</td></tr>
-          <tr><td>Cursor 里的 Tab、Agent、Auto</td><td>Cursor 自己的模型服务，不是自定义 Base URL</td><td>Ofox 兼容性说明（查阅于 2026-11-26）写明直接接入不合适。换一家聚合不会自动补上这些功能。</td></tr>
+          <tr><td>Cursor 里的 Tab、Agent、Auto</td><td>Cursor 自己的模型服务，不是自定义 Base URL</td><td>Ofox 兼容性说明（查阅于 2027-01-01）写明直接接入不合适。换一家聚合不会自动补上这些功能。</td></tr>
         </tbody>
       </table>
     </div>
@@ -125,12 +125,12 @@
   </section>
 
   <section class="pricing-hub-section">
-    <h2>来源（查阅日 2026-10-29）</h2>
+    <h2>来源（Ofox 2027-01-01 复核；OpenRouter 定价页仍为 2026-10-29 查阅）</h2>
     <ul class="checklist compare-sources">
-      <li><a href="https://ofox.io/enterprise" target="_blank" rel="noopener noreferrer">Ofox 企业页</a>：0% 平台手续费、厂商标价的说法</li>
-      <li><a href="https://ofox.io/docs/changelog" target="_blank" rel="noopener noreferrer">Ofox 更新日志</a>：标价、0% 手续费、返还档位、推荐首充 $3</li>
+      <li><a href="https://ofox.io/enterprise" target="_blank" rel="noopener noreferrer">Ofox 企业页</a>：厂商标价，以及部分 Direct / Early Access 含 5% 服务费、自助充值 0% 手续费的说法</li>
+      <li><a href="https://ofox.io/docs/changelog" target="_blank" rel="noopener noreferrer">Ofox 更新日志</a>：标价、历史 0% 手续费原文、已过期返还档位、推荐首充 $3</li>
       <li><a href="https://ofox.io/partner" target="_blank" rel="noopener noreferrer">Ofox Partner</a>：$3 由 Ofox 承担，不从佣金扣除</li>
-      <li><a href="https://ofox.io/docs/integrations/cursor" target="_blank" rel="noopener noreferrer">Ofox Cursor 说明</a>：直接接入不合适，查阅于 2026-11-26</li>
+      <li><a href="https://ofox.io/docs/integrations/cursor" target="_blank" rel="noopener noreferrer">Ofox Cursor 说明</a>：直接接入不合适，查阅于 2027-01-01</li>
       <li><a href="https://ofox.io/docs/develop/observability/pricing" target="_blank" rel="noopener noreferrer">Ofox 计费文档</a></li>
       <li><a href="https://openrouter.ai/pricing" target="_blank" rel="noopener noreferrer">OpenRouter 定价页</a>：平台费档位</li>
       <li><a href="https://docs.cursor.com/settings/api-keys" target="_blank" rel="noopener noreferrer">Cursor API keys 文档</a></li>
@@ -142,7 +142,7 @@
     </div>
   </section>
 </main>
-<footer><div class="brand"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" focusable="false" aria-hidden="true"><path fill="currentColor" d="M13.55 2.75h4.05v12.05c0 3.72-2.48 6.2-6.4 6.2-3.55 0-6.02-2.02-6.38-5.18h3.62c.28 1.28 1.22 2.02 2.7 2.02 1.68 0 2.61-1.02 2.61-2.88V2.75z"/></svg></span> JXZNE AI</div><p>© 2026 JXZNE AI</p><a href="/">首页</a> · <a class="sister-footer" href="https://tokenhubs.dev/?utm_source=jxzne&utm_medium=referral&utm_campaign=footer" target="_blank" rel="noopener">tokenhubs.dev 计算器</a></footer>
+<footer><div class="brand"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" focusable="false" aria-hidden="true"><path fill="currentColor" d="M13.55 2.75h4.05v12.05c0 3.72-2.48 6.2-6.4 6.2-3.55 0-6.02-2.02-6.38-5.18h3.62c.28 1.28 1.22 2.02 2.7 2.02 1.68 0 2.61-1.02 2.61-2.88V2.75z"/></svg></span> JXZNE AI</div><p>© 2026–2027 JXZNE AI</p><a href="/">首页</a> · <a class="sister-footer" href="https://tokenhubs.dev/?utm_source=jxzne&utm_medium=referral&utm_campaign=footer" target="_blank" rel="noopener">tokenhubs.dev 计算器</a></footer>
 <script>
 try{if(new URLSearchParams(location.search).get('lang')==='zh')localStorage.setItem('jxzne-locale','zh-CN')}catch(e){}
 fetch('ofox-public-prices.json',{cache:'no-store'}).then(function(r){return r.ok?r.json():null}).then(function(data){

@@ -59,7 +59,7 @@
         <tbody>
           <tr>
             <td>Cursor 的 Tab、Agent 或 Auto 不用你的 Key</td>
-            <td>Ofox 兼容性说明（查阅于 2026-11-26）写明直接接入不合适。这些功能留在 Cursor 自己的服务里。</td>
+            <td>Ofox 兼容性说明（查阅于 2027-01-01）写明直接接入不合适。这些功能留在 Cursor 自己的服务里。</td>
             <td>继续用 Cursor 官方支持的模型。不要换一家聚合商来补这个功能。说明：<a href="https://ofox.io/docs/integrations/cursor" target="_blank" rel="noopener noreferrer">Ofox Cursor 文档 ↗</a> · <a href="https://docs.cursor.com/settings/api-keys" target="_blank" rel="noopener noreferrer">Cursor API keys ↗</a></td>
           </tr>
           <tr>
@@ -98,14 +98,14 @@
   </section>
 
   <section class="pricing-hub-section" id="ofox-desktop">
-    <span class="kicker">OFOX 官方说法 · 查阅于 2026-11-26</span>
+    <span class="kicker">OFOX 官方说法 · 查阅于 2027-01-01</span>
     <h2>Ofox Desktop 与 CC Switch</h2>
     <p>这一节只转述当天重新打开的 Ofox 页面。Codex CLI 和 Claude Code 在本站仍是未验证。<code>scripts/ofox-smoke.py</code> 和 <code>tests/ofox_smoke.py</code> 都不启动这两个客户端。Cursor 直接接入仍然不兼容，也不在 Desktop 的十个工具里。</p>
 
     <h3>Ofox Desktop</h3>
     <p><a href="https://ofox.io/desktop" target="_blank" rel="noopener noreferrer">Ofox Desktop</a> 写的是：登录后选择已经安装的工具，点 Connect。Ofox 为每个选中的工具管理专用密钥，并写入该工具自己的接入设置。页面标题区点名 Claude Code、Codex、ChatGPT、OpenClaw，并说这些工具共用一个账户和一张账单。</p>
-    <p>兼容表在页面上标成 README · 1.5.0，同日打开的 <a href="https://github.com/ofoxai/ofox-desktop#compatibility" target="_blank" rel="noopener noreferrer">GitHub README</a> 也写「Supported in 1.5.0」。十个工具的一键接入都是勾：Claude Code、Codex、ChatGPT（Codex 模式）、OpenCode、Gemini CLI、OpenClaw、Hermes、WorkBuddy、DeepSeek Harness（dsh）、Pi。ChatGPT 这一行只覆盖 Codex 模式，和 Codex 共用配置与本地会话；普通 ChatGPT 云端对话不在这次接入里。</p>
-    <p>下载要求：macOS 12+、Apple Silicon，官方包已签名并公证；Windows 10/11 x64，安装包当前未签名，出现 SmartScreen 提示时先核对来源。同一页的 SoftwareApplication 结构化数据把 softwareVersion 写成 v1.5.3，和兼容表上的 1.5.0 是两个字段。Desktop 的下载表没有 Linux。应用本身免费，许可证是 MIT。模型、搜索和媒体按各自价格计费。</p>
+    <p>兼容表在页面上标成 README · 1.5.0，2027-01-01 打开的 <a href="https://github.com/ofoxai/ofox-desktop#compatibility" target="_blank" rel="noopener noreferrer">GitHub README</a> 写「Supported in 1.5.7」。兼容表标题仍标 README · 1.5.0。十个工具的一键接入都是勾：Claude Code、Codex、ChatGPT（Codex 模式）、OpenCode、Gemini CLI、OpenClaw、Hermes、WorkBuddy、DeepSeek Harness（dsh）、Pi。ChatGPT 这一行只覆盖 Codex 模式，和 Codex 共用配置与本地会话；普通 ChatGPT 云端对话不在这次接入里。</p>
+    <p>下载要求：macOS 12+、Apple Silicon，官方包已签名并公证；Windows 10/11 x64，安装包当前未签名，出现 SmartScreen 提示时先核对来源。同一页当前写 Ofox Desktop v1.5.7。SoftwareApplication 的 softwareVersion 按该页记为 v1.5.7，和兼容表上的 README · 1.5.0 仍是两个字段。Desktop 的下载表没有 Linux。应用本身免费，许可证是 MIT。模型、搜索和媒体按各自价格计费。</p>
     <p>Codex 的桌面应用指南写明：Ofox Desktop 和 Codex Desktop 是两个应用。一次只用一种配置工具，避免设置被互相覆盖。装上配置工具本身，并不等于 API 已经接通。</p>
 
     <h3>CC Switch</h3>
@@ -133,10 +133,10 @@ wire_api = "responses"</code></pre></div>
 else
   echo "Set OFOXAI_API_KEY first" >&amp;2
 fi</code></pre></div>
-    <p>若提示缺少密钥，请先停止。遇到 401 时检查当前终端的认证变量，遇到 404 时核对协议路径和模型 ID。不要打印密钥。 <a href="openai-api-errors.html">排查 API 错误</a> · <a data-outbound="reference" href="https://ofox.io/models">查看模型与价格</a> · 文档核对 2026-12-27</p>
+    <p>若提示缺少密钥，请先停止。遇到 401 时检查当前终端的认证变量，遇到 404 时核对协议路径和模型 ID。不要打印密钥。 <a href="openai-api-errors.html">排查 API 错误</a> · <a data-outbound="reference" href="https://ofox.io/models">查看模型与价格</a> · 文档核对 2027-01-01</p>
     <p>Claude Code 是 Anthropic 的编码客户端。这里不指定 Claude 模型。模型 id 以目录里该协议实际列出的为准。</p>
     <div class="guide-warning"><strong>Ofox 自己的核对界限。</strong> Claude Code 文档写明：仅凭一条回复，不能确定是哪一家供应商处理了这次请求；如果需要工具调用，要在一次性项目里单独测试，文本响应不是工具兼容性测试。Codex Desktop 指南写的是：回复加上对得上的用量记录，只核对这条请求路径，并不能单独证明模型身份，也不能证明工具调用、图片输入或结构化输出。</div>
-    <p class="calc-note">来源（2026-11-26）：<a href="https://ofox.io/desktop" target="_blank" rel="noopener noreferrer">Desktop</a> · <a href="https://github.com/ofoxai/ofox-desktop#compatibility" target="_blank" rel="noopener noreferrer">Desktop README</a> · <a href="https://ofox.io/docs/integrations/codex" target="_blank" rel="noopener noreferrer">Codex</a> · <a href="https://ofox.io/docs/integrations/codex/model-provider" target="_blank" rel="noopener noreferrer">Codex 提供商</a> · <a href="https://ofox.io/docs/integrations/codex/desktop-app" target="_blank" rel="noopener noreferrer">Codex Desktop</a> · <a href="https://ofox.io/docs/integrations/claude-code" target="_blank" rel="noopener noreferrer">Claude Code</a> · <a href="https://ofox.io/docs/integrations/claude-code/model-provider" target="_blank" rel="noopener noreferrer">Claude Code 提供商</a> · <a href="https://ofox.io/docs/integrations/cc-switch" target="_blank" rel="noopener noreferrer">CC-Switch</a> · <a href="https://ofox.io/docs/integrations/cursor" target="_blank" rel="noopener noreferrer">Cursor</a> · <a href="https://ofox.io/llms-full.txt" target="_blank" rel="noopener noreferrer">llms-full.txt</a></p>
+    <p class="calc-note">来源（2027-01-01）：<a href="https://ofox.io/desktop" target="_blank" rel="noopener noreferrer">Desktop</a> · <a href="https://github.com/ofoxai/ofox-desktop#compatibility" target="_blank" rel="noopener noreferrer">Desktop README</a> · <a href="https://ofox.io/docs/integrations/codex" target="_blank" rel="noopener noreferrer">Codex</a> · <a href="https://ofox.io/docs/integrations/codex/model-provider" target="_blank" rel="noopener noreferrer">Codex 提供商</a> · <a href="https://ofox.io/docs/integrations/codex/desktop-app" target="_blank" rel="noopener noreferrer">Codex Desktop</a> · <a href="https://ofox.io/docs/integrations/claude-code" target="_blank" rel="noopener noreferrer">Claude Code</a> · <a href="https://ofox.io/docs/integrations/claude-code/model-provider" target="_blank" rel="noopener noreferrer">Claude Code 提供商</a> · <a href="https://ofox.io/docs/integrations/cc-switch" target="_blank" rel="noopener noreferrer">CC-Switch</a> · <a href="https://ofox.io/docs/integrations/cursor" target="_blank" rel="noopener noreferrer">Cursor</a> · <a href="https://ofox.io/llms-full.txt" target="_blank" rel="noopener noreferrer">llms-full.txt</a></p>
   </section>
 
   <section class="pricing-hub-section dev-faq" id="faq">
@@ -155,7 +155,7 @@ fi</code></pre></div>
     </details>
   </section>
 </main>
-<footer><div class="brand"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" focusable="false" aria-hidden="true"><path fill="currentColor" d="M13.55 2.75h4.05v12.05c0 3.72-2.48 6.2-6.4 6.2-3.55 0-6.02-2.02-6.38-5.18h3.62c.28 1.28 1.22 2.02 2.7 2.02 1.68 0 2.61-1.02 2.61-2.88V2.75z"/></svg></span> JXZNE AI</div><p>© 2026 JXZNE AI</p><a href="en/cursor-codex-third-party-api.html" hreflang="en" lang="en">English</a> · <a href="/">首页</a> · <a class="sister-footer" href="https://tokenhubs.dev/?utm_source=jxzne&utm_medium=referral&utm_campaign=footer" target="_blank" rel="noopener">tokenhubs.dev 计算器</a></footer>
+<footer><div class="brand"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" focusable="false" aria-hidden="true"><path fill="currentColor" d="M13.55 2.75h4.05v12.05c0 3.72-2.48 6.2-6.4 6.2-3.55 0-6.02-2.02-6.38-5.18h3.62c.28 1.28 1.22 2.02 2.7 2.02 1.68 0 2.61-1.02 2.61-2.88V2.75z"/></svg></span> JXZNE AI</div><p>© 2026–2027 JXZNE AI</p><a href="en/cursor-codex-third-party-api.html" hreflang="en" lang="en">English</a> · <a href="/">首页</a> · <a class="sister-footer" href="https://tokenhubs.dev/?utm_source=jxzne&utm_medium=referral&utm_campaign=footer" target="_blank" rel="noopener">tokenhubs.dev 计算器</a></footer>
 <script>try{if(new URLSearchParams(location.search).get('lang')==='zh')localStorage.setItem('jxzne-locale','zh-CN')}catch(e){}</script>
 <script src="assets/analytics-config.js"></script>
 <script src="assets/analytics.js"></script>
