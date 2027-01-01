@@ -47,6 +47,7 @@
 <section class="enterprise-hero">
 <span class="kicker">TEAM API PROCUREMENT · $1,000+/MONTH</span>
 <h1>每月 $1,000 以上的团队<br><span>先把多模型 API 账算清楚</span></h1>
+<a class="text-link" style="display:inline-block;margin-bottom:16px" href="#procurement-brief">生成采购需求说明 ↓</a>
 <p>给工程负责人、中小研发团队，以及同时跑 Codex、Claude Code 的重度编程 Agent 团队。聊天席位、官方按量 API、统一网关和国内账单是不同采购。本页用官方公开标价做可复核的月费情景。分档测算按本页假设给出标价差额，不是报价，也不是按真实账单核对后的节省，更不把任何一家写成一定更便宜。</p>
 <div class="hero-actions">
 <a class="btn btn-primary" href="#spend-tiers">看 $1,000 / $5,000 / $10,000 分档测算 ↓</a>
@@ -96,6 +97,7 @@
 <section class="enterprise-section" id="spend-tiers">
 <span class="kicker">SPEND-TIER ESTIMATES</span>
 <h2>每月 $1,000 / $5,000 / $10,000 的分档省钱测算</h2>
+<p class="calc-note">三档金额均为优化前的假设月度 API 预算，按官方标价估算。它们不能用来认定符合 Ofox 返佣条件的实际消费或计算佣金。</p>
 <p class="enterprise-intro">三张卡片分别从每月 $1,000、$5,000、$10,000 的基线账单出发。基线是全员 GPT-6.3 Astra、Standard 短上下文标价、缓存 0%，任务形状与下方团队情景相同：每任务 12,000 输入 + 1,200 输出。Token 量按基线刚好等于该档来取：输入百万数 = 月消耗 / 12，输出百万数 = 月消耗 / 120，因为 10 × $8.00 + 1 × $40.00 = $120。优化后的测算再叠加三条规划假设：输入的 40% 走缓存读取，20% 任务留在 Astra、80% 改走 GPT-6.2 Sol，以及 20% 的 token 量改走 Batch。其余 80% 仍按 Standard 计，对应交互式编程 Agent。这些数字是官方公开标价的算术差额，不是报价，也不是按真实账单核对后的节省。</p>
 <p class="calc-note">按官方公开标价测算。未计入缓存写入、存储、长上下文加价、工具费、税费和商务合同价。40% 缓存、20/80 分档和 20% Batch 都是规划假设，请换成你们自己的日志。如果团队没有可延迟的请求，请看“缓存 + 分档”那一列，不要计入 Batch。</p>
 <div class="spend-tier-grid">
@@ -160,6 +162,8 @@
 <h3>同一 token 量上的离峰对照</h3>
 <p>如果 80% 任务改走 DeepSeek V4.1 Flash 而不是 Sol，仍按缓存 40%、Astra 20%，则 $1,000 基线的 token 量在 Flash 高峰价下测算为 $169.49，在 Flash 离峰价下测算为 $159.41。$5,000 档是高峰 $847.47、离峰 $797.07。$10,000 档是高峰 $1,694.93、离峰 $1,594.13。这是可延迟或离峰工作的标价对照，不是质量比较，也不是上面三张卡片的主数字。</p>
 <p class="calc-note">按官方公开标价测算。离峰时段以 DeepSeek 官方说明为准。用你自己的请求量和缓存比例重算：<a href="https://tokenhubs.dev/?utm_source=jxzne&amp;utm_medium=referral&amp;utm_campaign=enterprise-spend-tiers" target="_blank" rel="noopener">tokenhubs.dev</a>。</p>
+<p>比较供应商时，可把预算、使用场景和采购重点整理成一份说明。</p>
+<a class="btn btn-secondary" href="#procurement-brief">生成采购需求说明 ↓</a>
 </section>
 
 <section class="enterprise-section" id="scenarios">
@@ -305,7 +309,7 @@
 <p class="calc-note">勾选状态只留在当前页面，不会上传。</p>
 </section>
 
-<section class="enterprise-section">
+<section class="enterprise-section" id="procurement-brief" tabindex="-1">
 <span class="kicker">REQUEST A COMPARISON</span>
 <h2>生成采购需求说明</h2>
 <p>这里不收集密钥或用量日志。选预算、场景和关注点后，可复制给供应商，或发到本站邮箱。</p>
@@ -314,10 +318,10 @@
 <label>主要场景<select id="brief-workload"><option>多模型 Agent / 自动化</option><option>AI 编程 / 软件研发</option><option>客服 / 企业知识库</option><option>批量数据处理</option></select></label>
 <label>主要采购关注<select id="brief-priority"><option>成本与用量结构</option><option>稳定性与支持条款</option><option>数据与发票</option><option>多模型可用性</option></select></label>
 </div>
-<button class="btn btn-secondary" type="button" id="copy-brief">复制需求说明</button>
-<button class="btn btn-secondary" type="button" id="download-brief">下载采购需求 TXT</button>
+<button class="btn btn-secondary" type="button" id="copy-brief" style="color:inherit">复制需求说明</button>
+<button class="btn btn-secondary" type="button" id="download-brief" style="color:inherit">下载采购需求 TXT</button>
 <a class="btn btn-primary" id="mailto-brief" href="mailto:mark@jxzne.com">把采购需求发到 mark@jxzne.com</a>
-<p class="calc-note">点击后打开你的邮件客户端。本站不会把这些选项发到服务器。</p>
+<p class="calc-note">复制和下载均在本机完成。邮件按钮只打开草稿，确认内容后请自行发送。本站不会上传这些选项。</p>
 <p id="copy-status" class="calc-note" role="status"></p>
 </section>
 

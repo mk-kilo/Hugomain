@@ -45,6 +45,7 @@
 <section class="enterprise-hero">
 <span class="kicker">TEAM API PROCUREMENT · $1,000+/MONTH</span>
 <h1>Teams over $1,000 a month<br><span>should price the API bill first</span></h1>
+<a class="text-link" style="display:inline-block;margin-bottom:16px" href="#procurement-brief">Build a procurement comparison brief ↓</a>
 <p>For engineering leads, small and mid-size AI teams, and heavy Codex / Claude Code users. Chat seats, official pay-as-you-go APIs, a unified gateway, and a domestic invoice are separate purchases. This page estimates monthly totals from published official list prices. The spend-tier section shows list-price differences under stated cache, routing, and batch assumptions. Those differences are not a quote, not a measured saving, and not a ranking of providers.</p>
 <div class="hero-actions">
 <a class="btn btn-primary" href="#spend-tiers">See $1,000 / $5,000 / $10,000 estimates ↓</a>
@@ -94,6 +95,7 @@
 <section class="enterprise-section" id="spend-tiers">
 <span class="kicker">SPEND-TIER ESTIMATES</span>
 <h2>$1,000 / $5,000 / $10,000 a month: cache, routing, and batch</h2>
+<p class="calc-note">Each tier models a hypothetical monthly API budget before optimization at official list prices. These estimates do not establish eligible Ofox spend or commissions.</p>
 <p class="enterprise-intro">Each card starts from a baseline monthly bill of $1,000, $5,000, or $10,000. The baseline is all GPT-6.3 Astra on Standard short-context rates, 0% cache, and the same 12,000 input + 1,200 output token shape used in the team scenarios. Token volume is chosen so that baseline equals the tier: input millions = spend / 12, output millions = spend / 120, because 10 × $8.00 + 1 × $40.00 = $120. The optimized estimate then applies three planning assumptions: 40% of input served from cache, 20% of tasks remaining on Astra and 80% moving to GPT-6.2 Sol, and 20% of token volume moving to Batch. The other 80% stays on Standard rates, which is the interactive coding-agent case. These figures are arithmetic differences from published official list prices. They are not a quote and not a measured saving.</p>
 <p class="calc-note">Estimated from published official list prices. Cache writes, storage, long-context surcharges, tool fees, tax, and negotiated contracts are excluded. The 40% cache share, 20/80 task split, and 20% batch share are planning assumptions. Replace them with your own logs. Teams with no delay-tolerant work should use the cache + routing row and leave Batch out.</p>
 <div class="spend-tier-grid">
@@ -158,6 +160,8 @@
 <h3>Off-peak illustration on the same token volumes</h3>
 <p>If the 80% slice moves to DeepSeek V4.1 Flash instead of Sol, still with 40% cache and 20% Astra, the $1,000 baseline token volume estimates to $169.49 at Flash peak rates and $159.41 at Flash off-peak rates. The $5,000 tier is $847.47 peak and $797.07 off-peak. The $10,000 tier is $1,694.93 peak and $1,594.13 off-peak. This is a list-price illustration for delay-tolerant or off-peak work. It is not a quality comparison, and it is not the headline card.</p>
 <p class="calc-note">Estimated from published official list prices. Off-peak hours follow DeepSeek’s own note. Recompute your request volume and cache ratio at <a href="https://tokenhubs.dev/?utm_source=jxzne&amp;utm_medium=referral&amp;utm_campaign=enterprise-spend-tiers" target="_blank" rel="noopener">tokenhubs.dev</a>.</p>
+<p>Summarize your budget, workload and priorities to compare providers.</p>
+<a class="btn btn-secondary" href="#procurement-brief">Build a procurement comparison brief ↓</a>
 </section>
 
 <section class="enterprise-section" id="scenarios">
@@ -303,19 +307,19 @@
 <p class="calc-note">Checkbox state stays on this page and is not uploaded.</p>
 </section>
 
-<section class="enterprise-section">
+<section class="enterprise-section" id="procurement-brief" tabindex="-1">
 <span class="kicker">REQUEST A COMPARISON</span>
-<h2>Generate a procurement brief</h2>
+<h2>Build a procurement comparison brief</h2>
 <p>This form does not collect keys or usage logs. Choose a budget, workload, and concern, then copy the brief or email this site.</p>
 <div class="brief-grid">
 <label>Monthly API budget<select id="brief-budget"><option>$1,000–$5,000</option><option>$5,000–$20,000</option><option>$20,000–$100,000</option><option>$100,000+</option></select></label>
 <label>Workload<select id="brief-workload"><option>Multi-model agents and automation</option><option>AI coding and software development</option><option>Knowledge base and customer support</option><option>Batch data processing</option></select></label>
 <label>Primary concern<select id="brief-priority"><option>Cost and usage mix</option><option>Reliability and support terms</option><option>Data handling and invoices</option><option>Multi-model availability</option></select></label>
 </div>
-<button class="btn btn-secondary" type="button" id="copy-brief">Copy brief</button>
-<button class="btn btn-secondary" type="button" id="download-brief">Download brief (TXT)</button>
+<button class="btn btn-secondary" type="button" id="copy-brief" style="color:inherit">Copy brief</button>
+<button class="btn btn-secondary" type="button" id="download-brief" style="color:inherit">Download brief (TXT)</button>
 <a class="btn btn-primary" id="mailto-brief" href="mailto:mark@jxzne.com">Email the brief to mark@jxzne.com</a>
-<p class="calc-note">The button opens your mail client. This site does not upload these choices.</p>
+<p class="calc-note">Copying and downloading happen locally. The email link opens a draft for you to review and send. This site does not upload your selections.</p>
 <p id="copy-status" class="calc-note" role="status"></p>
 </section>
 
