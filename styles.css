@@ -190,7 +190,9 @@ footer:has(.footer-disclosure){flex-direction:column;align-items:center;gap:12px
 .home-page .section h2,.home-page .home-value h2,.home-page .cta h2,.home-page .section-head h2{font-size:clamp(28px,2.8vw,34px);text-wrap:balance}
 .home-page .home-value h2{max-width:none}
 .home-quickstart{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:36px;align-items:center}
-.home-quickstart .code-card{margin:0;max-width:none}
+.home-quickstart > *{min-width:0;max-width:100%}
+.home-quickstart .code-card{margin:0;width:100%;max-width:100%;min-width:0}
+.home-quickstart .code-card pre{max-width:100%;overflow-x:auto}
 .home-quickstart-copy p{color:#b8c6db;line-height:1.85}
 .home-page .nav-links{gap:22px}
 .home-page header.nav{flex-wrap:nowrap}
@@ -205,7 +207,7 @@ footer:has(.footer-disclosure){flex-direction:column;align-items:center;gap:12px
   .home-page .nav-right > .btn{order:6}
 }
 @media(max-width:800px){
-  .home-quickstart{grid-template-columns:1fr;gap:22px}
+  .home-quickstart{grid-template-columns:minmax(0,1fr);gap:22px}
 }
 
 /* Homepage restructure: eight bands, alternating surfaces, left-aligned headings. */
