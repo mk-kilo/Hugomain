@@ -116,7 +116,7 @@
 
     <h3 id="codex-cli" style="scroll-margin-top:100px">Codex CLI · Responses</h3>
     <p>先备份配置文件。将下方顶层设置放在第一个 TOML 表之前。已有同名字段或表时就地修改，避免重复。用本机密钥管理器设置 <code>OFOXAI_API_KEY</code>，再重启客户端。 <a data-outbound="reference" href="https://ofox.io/docs/integrations/codex/model-provider">核对提供商配置</a></p>
-    <p>Ofox 集成说明把 Codex 的文件写成 <code>~/.codex/config.toml</code>。下面把该说明里的提供商字段，和正文里的 <code>wire_api = "responses"</code> 放在一起。Codex 指南同样写明 CLI 使用 OpenAI Responses API，而且不是每个模型都支持这个格式。示例里的具体模型 id 没有照抄。Codex CLI 仍是未验证。</p>
+    <p>逐步配置在 <a href="codex-third-party-api.html">Codex 第三方 API</a>。Ofox 集成说明把 Codex 的文件写成 <code>~/.codex/config.toml</code>。下面把该说明里的提供商字段，和正文里的 <code>wire_api = "responses"</code> 放在一起。Codex 指南同样写明 CLI 使用 OpenAI Responses API，而且不是每个模型都支持这个格式。示例里的具体模型 id 没有照抄。Codex CLI 仍是未验证。</p>
     <div class="snippet"><pre><code>model_provider = "ofoxai"
 
 [model_providers.ofoxai]
@@ -126,6 +126,7 @@ env_key = "OFOXAI_API_KEY"
 wire_api = "responses"</code></pre></div>
     <p><code>env_key</code> 是环境变量名。密钥留在本机环境里，不写进公开页面。</p>
     <h3 id="claude-code" style="scroll-margin-top:100px">Claude Code · Messages</h3>
+    <p>逐步配置在 <a href="claude-code-third-party-api.html">Claude Code 第三方 API</a>。</p>
     <p>在新的 Bash 或 zsh 终端中，用本机密钥管理器设置 <code>OFOXAI_API_KEY</code>。确认使用第三方网关后，在同一终端运行以下命令，再启动 Claude Code。关闭该终端即可结束临时配置。 <a data-outbound="reference" href="https://ofox.io/docs/integrations/claude-code/model-provider">核对认证字段</a></p>
     <div class="snippet"><pre><code>if [ -n "${OFOXAI_API_KEY:-}" ]; then
   export ANTHROPIC_BASE_URL=https://api.ofox.io/anthropic

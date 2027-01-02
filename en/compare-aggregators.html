@@ -102,6 +102,39 @@
     </div>
   </section>
 
+  <section class="pricing-hub-section" id="billing-payment">
+    <h2>Fees, billing currency, and payment methods</h2>
+    <p>Only items an official page showed on 2027-01-02 are filled in. Anything else stays unchecked.</p>
+    <div class="matrix-scroll">
+      <table class="matrix-table compare-table">
+        <thead><tr><th>Item</th><th>Lab official API</th><th>Ofox</th><th>OpenRouter</th></tr></thead>
+        <tbody>
+          <tr>
+            <td>Platform fee</td>
+            <td>No intermediary platform fee. Ask the lab about enterprise discounts.</td>
+            <td>The enterprise page says self-service top-ups have a 0% fee. Selected official Direct and Early Access quotes include a 5% service fee.</td>
+            <td>The pricing page charges 5.5% on Standard credit purchases and 8% on Business. Tokens follow the provider list price.</td>
+          </tr>
+          <tr>
+            <td>Billing currency</td>
+            <td>Follow each lab’s checkout. This page does not assign a currency for them.</td>
+            <td>The balance API returns <code>currency</code> fixed to <code>USD</code>. The changelog says Stripe can charge USD, CNY, SGD, and more, with the exchange-rate snapshot stored on the order.</td>
+            <td>The pricing page lists USD. The FAQ says prices exclude tax; VAT/GST may be added.</td>
+          </tr>
+          <tr>
+            <td>Payment methods</td>
+            <td>Follow each lab’s checkout.</td>
+            <td>Changelog: Stripe multi-currency, plus Airwallex. The methods on the checkout page at payment time are the ones that apply.</td>
+            <td>Pricing FAQ: Standard and Business accept credit and debit cards and AliPay. Enterprise uses invoicing and purchase orders.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Ofox downsides: intermediary terms do not replace a lab contract; some routes add a service fee; a shared bill does not fix a protocol mismatch. OpenRouter downsides: Standard and Business charge when credits are bought; this page did not find the same Anthropic or Gemini native base-URL notes in the OpenRouter docs that Ofox publishes. Official API downside: several models mean several accounts and several bills.</p>
+    <p>Who each option is not for: one model, or a contract that must be with the lab, stays on the official API. If you cannot accept a fee on credit purchases, do not judge OpenRouter by token list prices alone. If you need a domestic invoice, read the <a href="aliyun-bailian.html">domestic option</a> instead of treating an international aggregator as that bill.</p>
+    <p>Sources: <a href="https://ofox.io/enterprise" target="_blank" rel="noopener noreferrer">Ofox enterprise</a> · <a href="https://ofox.io/docs/api/openapi/balance" target="_blank" rel="noopener noreferrer">Ofox balance API</a> · <a href="https://ofox.io/docs/changelog" target="_blank" rel="noopener noreferrer">Ofox changelog</a> · <a href="https://openrouter.ai/pricing" target="_blank" rel="noopener noreferrer">OpenRouter Pricing</a>. The coding-agent scenario is on <a href="coding-agent-api-cost.html">the official list-price estimate</a>.</p>
+  </section>
+
   <section class="pricing-hub-section" id="how-to-choose">
     <h2>Decide with three questions</h2>
     <p>The table above is what each public page said. This section is which column to read first. It adds no price, and it does not mark Ofox verified or cheaper.</p>
@@ -139,7 +172,9 @@
     </ul>
     <div class="pricing-hub-actions">
       <a class="btn btn-primary" href="https://ofox.io/x/jtoken" target="_blank" rel="sponsored noopener" data-cta="primary" data-outbound="affiliate">Get an Ofox API key</a>
+      <span class="affiliate-disclosure">Affiliate link. Signing up or spending through it may earn a commission.</span>
       <a class="btn btn-secondary" href="guides.html">Read the setup limits →</a>
+      <a class="btn btn-secondary" href="coding-agent-api-cost.html">Estimate monthly cost from list prices →</a>
     </div>
   </section>
 </main>

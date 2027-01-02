@@ -116,7 +116,7 @@
 
     <h3 id="codex-cli" style="scroll-margin-top:100px">Codex CLI · Responses</h3>
     <p>Back up your config. Put the top-level setting before the first TOML table. Edit existing keys and tables in place to avoid duplicates. Use a local secret manager to set <code>OFOXAI_API_KEY</code> and restart the client. <a data-outbound="reference" href="https://ofox.io/docs/integrations/codex/model-provider">Check provider settings</a></p>
-    <p>Ofox’s integration overview says Codex reads <code>~/.codex/config.toml</code>. The block below places that overview’s provider fields next to the <code>wire_api = "responses"</code> line from the same overview’s prose. The Codex guide says the CLI uses the OpenAI Responses API, and that not every model supports that format. The sample model id from Ofox’s example is omitted here. Codex CLI stays unverified.</p>
+    <p>Step-by-step setup is on <a href="codex-third-party-api.html">Codex third-party API</a>. Ofox’s integration overview says Codex reads <code>~/.codex/config.toml</code>. The block below places that overview’s provider fields next to the <code>wire_api = "responses"</code> line from the same overview’s prose. The Codex guide says the CLI uses the OpenAI Responses API, and that not every model supports that format. The sample model id from Ofox’s example is omitted here. Codex CLI stays unverified.</p>
     <div class="snippet"><pre><code>model_provider = "ofoxai"
 
 [model_providers.ofoxai]
@@ -126,6 +126,7 @@ env_key = "OFOXAI_API_KEY"
 wire_api = "responses"</code></pre></div>
     <p><code>env_key</code> is the environment-variable name. Keep the key in the local environment, off public pages.</p>
     <h3 id="claude-code" style="scroll-margin-top:100px">Claude Code · Messages</h3>
+    <p>Step-by-step setup is on <a href="claude-code-third-party-api.html">Claude Code third-party API</a>.</p>
     <p>In a new Bash or zsh session, use your local secret manager to set <code>OFOXAI_API_KEY</code>. If you intend to use this gateway, run these commands and launch Claude Code in the same terminal. Close the session to discard the temporary settings. <a data-outbound="reference" href="https://ofox.io/docs/integrations/claude-code/model-provider">Check authentication settings</a></p>
     <div class="snippet"><pre><code>if [ -n "${OFOXAI_API_KEY:-}" ]; then
   export ANTHROPIC_BASE_URL=https://api.ofox.io/anthropic

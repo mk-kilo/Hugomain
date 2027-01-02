@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Coding-agent monthly cost from official list prices | JXZNE AI</title>
+  <meta name="description" content="Monthly coding-agent cost estimated from official published list prices. Scenario: 40 requests a day, 8,000 input and 1,500 output tokens, 22 days. Rates checked on OpenAI, Anthropic, and Google pages on 2027-01-02.">
+  <link rel="canonical" href="https://jxzne.com/en/coding-agent-api-cost.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://jxzne.com/coding-agent-api-cost.html">
+  <link rel="alternate" hreflang="en" href="https://jxzne.com/en/coding-agent-api-cost.html">
+  <link rel="alternate" hreflang="x-default" href="https://jxzne.com/en/coding-agent-api-cost.html">
+  <link rel="stylesheet" href="../styles.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"Coding-agent monthly cost from official list prices","dateModified":"2027-01-02","inLanguage":"en","publisher":{"@type":"Organization","name":"JXZNE AI","url":"https://jxzne.com/"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Are these monthly figures an invoice?","acceptedAnswer":{"@type":"Answer","text":"No. They are estimates from official published list prices. The request counts and token sizes are assumptions, not a usage log."}},{"@type":"Question","name":"Why leave out cache and tool calls?","acceptedAnswer":{"@type":"Answer","text":"Cache, long-context premiums, tool calls, and tax change the bill. This page uses only standard short-context input and output list prices."}}]}]}</script>
+</head>
+<body>
+<header class="nav">
+  <a class="brand" href="./"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" focusable="false" aria-hidden="true"><path fill="currentColor" d="M13.55 2.75h4.05v12.05c0 3.72-2.48 6.2-6.4 6.2-3.55 0-6.02-2.02-6.38-5.18h3.62c.28 1.28 1.22 2.02 2.7 2.02 1.68 0 2.61-1.02 2.61-2.88V2.75z"/></svg></span> JXZNE AI</a>
+  <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="site-nav"><span class="nav-toggle-bars" aria-hidden="true"></span><span class="nav-toggle-label">Menu</span></button>
+  <nav id="site-nav" class="nav-links">
+    <a href="developers.html">Developers</a>
+    <a href="compare-aggregators.html">Compare aggregators</a>
+    <a href="api-cost-calculator.html">Calculator</a>
+    <a href="claude-code-third-party-api.html">Claude Code</a>
+  </nav>
+  <nav class="lang-switch" aria-label="Language">
+    <a href="../coding-agent-api-cost.html" hreflang="zh-CN" lang="zh-CN">中文</a>
+    <a href="coding-agent-api-cost.html" hreflang="en" lang="en" aria-current="page">EN</a>
+  </nav>
+</header>
+<div class="site-disclosure" role="note"><strong>Affiliate disclosure:</strong> JXZNE AI is an independent site, not Ofox, Alibaba Cloud, or the official site of the products mentioned. Eligible signups or spend through our Ofox or Aliyun Cloud Ambassador (阿里云云大使) links may earn us a commission. Prices, offers, and compatibility follow the provider’s current page and are for reference only.</div>
+<main class="intent-page">
+  <section class="intent-hero intent-band-a">
+    <span class="kicker">OFFICIAL LIST PRICE · 2027-01-02</span>
+    <h1>What a coding agent can cost in a month</h1>
+    <p>Every figure below is an estimate from official published list prices. Scenario assumption: 40 requests each working day, 8,000 input tokens and 1,500 output tokens per request, 22 working days a month. Those usage numbers are assumptions, not a usage log. The Chinese page labels the same estimate <strong>按官方公开标价测算</strong>.</p>
+  </section>
+  <section class="intent-band intent-band-b">
+    <h2>The arithmetic</h2>
+    <p>Monthly input = 40 × 8,000 × 22 = 7,040,000 tokens. Monthly output = 40 × 1,500 × 22 = 1,320,000 tokens. Monthly cost = input millions × input rate + output millions × output rate.</p>
+    <p>OpenAI’s pricing page uses Short rates for requests with up to 272,000 input tokens. This scenario uses 8,000 input tokens per request, so Short / standard rates apply. Cache, Batch, Fast, tool calls, tax, and platform fees are excluded.</p>
+  </section>
+  <section class="intent-band intent-band-a">
+    <h2>List prices and estimated monthly cost</h2>
+    <div class="matrix-scroll">
+      <table class="matrix-table">
+        <caption>USD per 1M tokens. Checked 2027-01-02. Monthly figures are estimates from official published list prices.</caption>
+        <thead><tr><th>Model</th><th>Input</th><th>Output</th><th>Estimated month</th><th>Source</th></tr></thead>
+        <tbody>
+          <tr><td>GPT-6.2 Sol</td><td>$2.00</td><td>$10.00</td><td>$27.28</td><td><a href="https://platform.openai.com/docs/pricing" target="_blank" rel="noopener noreferrer">OpenAI Pricing</a></td></tr>
+          <tr><td>GPT-6.3 Astra</td><td>$8.00</td><td>$40.00</td><td>$109.12</td><td><a href="https://platform.openai.com/docs/pricing" target="_blank" rel="noopener noreferrer">OpenAI Pricing</a></td></tr>
+          <tr><td>Claude Sonnet 5.5</td><td>$2.00</td><td>$10.00</td><td>$27.28</td><td><a href="https://platform.claude.com/docs/en/about-claude/pricing" target="_blank" rel="noopener noreferrer">Anthropic Pricing</a></td></tr>
+          <tr><td>Gemini 4 Hydrogen</td><td>$1.50</td><td>$7.50</td><td>$20.46</td><td><a href="https://ai.google.dev/gemini-api/docs/pricing" target="_blank" rel="noopener noreferrer">Gemini Pricing</a></td></tr>
+          <tr><td>Gemini 3.8 Flash</td><td>$1.50</td><td>$7.50</td><td>$20.46</td><td><a href="https://ai.google.dev/gemini-api/docs/pricing" target="_blank" rel="noopener noreferrer">Gemini Pricing</a></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Check: GPT-6.2 Sol is 7.04 × 2 + 1.32 × 10 = 27.28. GPT-6.3 Astra is 7.04 × 8 + 1.32 × 40 = 109.12. The two Gemini rows are 7.04 × 1.50 + 1.32 × 7.50 = 20.46. Google’s page lists Gemini 3.8 Flash at $1.50 input and $7.50 output from 2027-01-01.</p>
+    <p>The same ids appear in this site’s <a href="../ofox-public-prices.json">ofox-public-prices.json</a> (fetchedAt 2027-01-01T13:56:36+00:00) at the same text rates. A catalog observation is not an invoice. Ofox’s enterprise page also says selected Direct and Early Access quotes include a 5% service fee.</p>
+  </section>
+  <section class="intent-band intent-band-b">
+    <h2>Ofox, OpenRouter, and the official APIs</h2>
+    <p>The full comparison stays on <a href="compare-aggregators.html">official API vs Ofox vs OpenRouter</a>. This table lists billing facts that official pages showed on 2027-01-02.</p>
+    <div class="matrix-scroll">
+      <table class="matrix-table">
+        <thead><tr><th>Item</th><th>Official API</th><th>Ofox</th><th>OpenRouter</th></tr></thead>
+        <tbody>
+          <tr><td>Model charge</td><td>Each lab’s own list price</td><td>Published model and provider rates; selected Direct / Early Access quotes include 5%</td><td>Token rates follow the provider list price; the platform fee is charged when credits are bought</td></tr>
+          <tr><td>Platform fee</td><td>No intermediary platform fee</td><td>Self-service top-up fee 0% (enterprise page)</td><td>Standard 5.5%, Business 8%</td></tr>
+          <tr><td>Billing currency</td><td>Follow each lab’s checkout</td><td>Balance API <code>currency</code> is fixed to USD</td><td>Pricing page lists USD; tax is extra</td></tr>
+          <tr><td>Payment methods</td><td>Follow each lab’s checkout</td><td>Changelog: Stripe multi-currency including USD, CNY, and SGD, plus Airwallex</td><td>Pricing FAQ: credit and debit cards, AliPay; Enterprise invoicing</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Ofox is a poor fit if you use one model, must contract with the lab, or need a client protocol the route does not expose. OpenRouter is a poor fit if you cannot accept a fee on credit purchases, or if you need the Anthropic or Gemini native bases that Ofox documents and the other docs do not state the same way. This monthly table is a poor fit if your real usage is far from the assumption.</p>
+    <p>If an agent or RAG flow also scrapes pages, that crawl cost is separate from the model-token estimate above. Use the <a href="https://tokenhubs.dev/firecrawl-pricing" target="_blank" rel="noopener noreferrer">Firecrawl scraping cost calculator</a>. tokenhubs.dev is run by the same owner and contains affiliate links. This site does not place a Firecrawl referral link.</p>
+    <p>Sources: <a href="https://ofox.io/enterprise" target="_blank" rel="noopener noreferrer">Ofox enterprise</a> · <a href="https://ofox.io/docs/api/openapi/balance" target="_blank" rel="noopener noreferrer">Ofox balance API</a> · <a href="https://ofox.io/docs/changelog" target="_blank" rel="noopener noreferrer">Ofox changelog</a> · <a href="https://openrouter.ai/pricing" target="_blank" rel="noopener noreferrer">OpenRouter Pricing</a>. The enterprise page and changelog were opened on 2027-01-02; the changelog header still says Last updated 2026-12-30.</p>
+  </section>
+  <section class="intent-band intent-band-a">
+    <div class="intent-cta">
+      <h2>Recalculate with your own usage, then choose an account</h2>
+      <p>The calculator that takes your own token counts is <a href="api-cost-calculator.html">the monthly calculator</a>.</p>
+      <a class="btn btn-primary" href="https://ofox.io/x/jtoken" target="_blank" rel="sponsored noopener" data-cta="primary" data-outbound="affiliate">Get an Ofox API key</a>
+      <span class="affiliate-disclosure">Affiliate link. Signing up or spending through it may earn a commission.</span>
+      <div class="intent-actions">
+        <a class="btn btn-secondary" href="compare-aggregators.html">Aggregator comparison →</a>
+        <a class="btn btn-secondary" href="claude-code-third-party-api.html">Claude Code setup →</a>
+        <a class="btn btn-secondary" href="codex-third-party-api.html">Codex setup →</a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><div class="brand"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" focusable="false" aria-hidden="true"><path fill="currentColor" d="M13.55 2.75h4.05v12.05c0 3.72-2.48 6.2-6.4 6.2-3.55 0-6.02-2.02-6.38-5.18h3.62c.28 1.28 1.22 2.02 2.7 2.02 1.68 0 2.61-1.02 2.61-2.88V2.75z"/></svg></span> JXZNE AI</div><a href="../coding-agent-api-cost.html" hreflang="zh-CN" lang="zh-CN">中文</a> · <a href="./">Home</a></footer>
+<script src="../assets/analytics-config.js"></script>
+<script src="../assets/analytics.js"></script>
+</body>
+</html>

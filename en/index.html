@@ -124,8 +124,8 @@ response = client.chat.completions.create(
       </ol>
       <div class="home-value-links">
         <a class="btn btn-secondary" href="start-api.html" data-cta="en_quick_start">Quickstart →</a>
-        <a class="btn btn-secondary" href="case-study.html">View access records</a>
-        <a class="btn btn-secondary" href="guides.html">Setup guides</a>
+        <a class="btn btn-secondary" href="openai-api-errors.html">Fix 401 / 404 / 429</a>
+        <a class="btn btn-secondary" href="coding-agent-api-cost.html">Estimate monthly cost</a>
       </div>
     </div>
     <div class="code-card">
@@ -170,8 +170,8 @@ response = client.chat.completions.create(
       <p>Read how each tool accepts a third-party endpoint before you buy credit.</p>
     </div>
     <div class="coding-grid">
-      <article class="coding-card"><div class="coding-title"><span class="coding-logo logo-codex">⌘</span><h3>Codex</h3></div><p>Codex reads custom model providers from its config file. Ofox publishes a Codex setup guide; test it in your own project before you rely on it.</p><div class="coding-actions"><a class="btn btn-secondary" href="guides.html#codex">Setup guide →</a><a class="btn btn-secondary" href="case-study.html">View access records</a></div></article>
-      <article class="coding-card"><div class="coding-title"><span class="coding-logo logo-claude">✳</span><h3>Claude Code</h3></div><p>Claude Code talks to an Anthropic-format gateway. Ofox publishes a Claude Code guide; check streaming and tool calls in your own workflow.</p><div class="coding-actions"><a class="btn btn-secondary" href="guides.html#claude-code">Setup guide →</a><a class="btn btn-secondary" href="case-study.html">View access records</a></div></article>
+      <article class="coding-card"><div class="coding-title"><span class="coding-logo logo-codex">⌘</span><h3>Codex</h3></div><p>Codex reads custom model providers from its config file. Ofox publishes a Codex setup guide; test it in your own project before you rely on it.</p><div class="coding-actions"><a class="btn btn-secondary" href="codex-third-party-api.html">Codex third-party API →</a><a class="btn btn-secondary" href="guides.html#codex">Setup guide →</a></div></article>
+      <article class="coding-card"><div class="coding-title"><span class="coding-logo logo-claude">✳</span><h3>Claude Code</h3></div><p>Claude Code talks to an Anthropic-format gateway. Ofox publishes a Claude Code guide; check streaming and tool calls in your own workflow.</p><div class="coding-actions"><a class="btn btn-secondary" href="claude-code-third-party-api.html">Claude Code third-party API →</a><a class="btn btn-secondary" href="guides.html#claude-code">Setup guide →</a></div></article>
       <article class="coding-card"><div class="coding-title"><span class="coding-logo logo-cursor">◈</span><h3>Cursor</h3></div><p>Ofox marks a direct connection as unsuitable. Use the terminal CLIs if you configure them, and do not expect Tab or Auto to follow Ofox.</p><div class="coding-actions"><a class="btn btn-secondary" href="guides.html#cursor">Read the limit →</a><a class="btn btn-secondary" href="compare-aggregators.html">Why this matters →</a></div></article>
     </div>
     <div class="home-tool-builder">
@@ -262,6 +262,9 @@ response = client.chat.completions.create(
     <a href="openai-compatible-api.html">Python / Node / curl</a>
     <a href="openai-compatible-base-url.html">Custom base URL tools</a>
     <a href="openai-api-errors.html">401 / 404 / 429 / timeout</a>
+    <a href="claude-code-third-party-api.html">Claude Code third-party API</a>
+    <a href="codex-third-party-api.html">Codex third-party API</a>
+    <a href="coding-agent-api-cost.html">Coding-agent monthly cost</a>
     <a href="list-openai-models.html">Look up a model id</a>
     <a href="cheaper-model-by-task.html">Compare cost by task</a>
     <a href="api-cost-calculator.html">Monthly calculator</a>

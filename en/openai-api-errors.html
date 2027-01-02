@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Fix 401, 404, 429, and timeouts on an OpenAI-compatible API | JXZNE AI</title>
-  <meta name="description" content="Check the key, path, model id, request rate, and client timeout for OpenAI-compatible chat completions. No invented Ofox status codes or wait times. A paid Ofox API spot check was recorded on 2026-12-25.">
+  <title>Fix 401, 404, 429, timeouts, and context limits on a third-party API | JXZNE AI</title>
+  <meta name="description" content="Fix third-party endpoint errors from official docs: 401 invalid key, 404 model id, 429 rate limit, a base URL missing /v1, timeouts and proxy settings, and context length exceeded. Sources opened 2027-01-02.">
   <link rel="canonical" href="https://jxzne.com/en/openai-api-errors.html">
   <link rel="alternate" hreflang="zh-CN" href="https://jxzne.com/openai-api-errors.html">
   <link rel="alternate" hreflang="en" href="https://jxzne.com/en/openai-api-errors.html">
@@ -14,11 +14,11 @@
   <meta property="og:site_name" content="JXZNE AI">
   <meta property="og:locale" content="en_US">
   <meta property="og:locale:alternate" content="zh_CN">
-  <meta property="og:title" content="Fix 401, 404, 429, and timeouts on an OpenAI-compatible API | JXZNE AI">
+  <meta property="og:title" content="Fix 401, 404, 429, timeouts, and context limits on a third-party API | JXZNE AI">
   <meta property="og:description" content="Check the key, path, model id, request rate, and client timeout for OpenAI-compatible chat completions.">
   <meta property="og:url" content="https://jxzne.com/en/openai-api-errors.html">
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Fix 401, 404, 429, and timeouts on an OpenAI-compatible API | JXZNE AI">
+  <meta name="twitter:title" content="Fix 401, 404, 429, timeouts, and context limits on a third-party API | JXZNE AI">
   <meta name="twitter:description" content="Check the key, path, model id, request rate, and client timeout.">
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://jxzne.com/en/openai-api-errors.html#webpage","url":"https://jxzne.com/en/openai-api-errors.html","name":"Fix 401, 404, 429, and timeouts on an OpenAI-compatible API | JXZNE AI","description":"Check the key, path, model id, request rate, and client timeout for OpenAI-compatible chat completions.","inLanguage":"en","publisher":{"@type":"Organization","name":"JXZNE AI","url":"https://jxzne.com/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://jxzne.com/en/"},{"@type":"ListItem","position":2,"name":"OpenAI-compatible API errors","item":"https://jxzne.com/en/openai-api-errors.html"}]},{"@type":"FAQPage","@id":"https://jxzne.com/en/openai-api-errors.html#faq","url":"https://jxzne.com/en/openai-api-errors.html","inLanguage":"en","mainEntity":[{"@type":"Question","name":"What should I check on a 401?","acceptedAnswer":{"@type":"Answer","text":"Confirm Authorization is Bearer, one space, then the key. Remove extra spaces, newlines, and quotes. The key has to belong to the account for the base URL you set. A key for api.openai.com will not authorize api.ofox.io, or the reverse. Do not paste the key into a public page."}},{"@type":"Question","name":"What should I check on a 404 or model not found?","acceptedAnswer":{"@type":"Answer","text":"SDK roots use https://api.ofox.io/v1 with no extra /chat/completions. curl includes /chat/completions once. The model id has to come from that provider's catalog, for example openai/gpt-6.2-sol. A Responses-only model called through Chat Completions can also 404."}},{"@type":"Question","name":"Does a 429 mean the price is wrong?","acceptedAnswer":{"@type":"Answer","text":"No. A 429 means the server asked you to slow down or is short on capacity. Lower concurrency, and honor Retry-After when that header is present. Billing questions belong in the provider console. This page does not assign Ofox a billing status code."}},{"@type":"Question","name":"Is a timeout an HTTP status from the server?","acceptedAnswer":{"@type":"Answer","text":"Usually the client gave up first. Separate a client timeout from HTTP 408 or 504. The official SDK accepts a timeout value. This page does not prescribe a number of seconds. Chat Completions also has a stream field when you want tokens as they are produced."}}]}]}</script>
 </head>
@@ -73,9 +73,17 @@
     </div>
     <p>Use the full id from the catalog. These pages use <code>openai/gpt-6.2-sol</code> because the public catalog fetched 2026-12-21 included that id. A short name or an id you remember is not a substitute. Check with <a href="list-openai-models.html">GET /v1/models</a>.</p>
     <p>Do not mix protocols. This repo’s note of the Ofox docs says <code>openai/gpt-5.4-pro</code> and the Codex series are Responses-only. Calling them through Chat Completions can 404. The current Ofox page is the authority: <a href="https://ofox.io/docs/api/openai/chat-completions" target="_blank" rel="noopener noreferrer">Chat Completions</a>. Request shapes are on <a href="openai-compatible-api.html">Python / Node / curl</a>.</p>
+    <p>Ofox error docs describe 404 as a missing model or resource: check the model id, and do not retry the same bad request. Claude Code 404s if <code>ANTHROPIC_BASE_URL</code> is the OpenAI <code>/v1</code> root. Codex 404s if the model does not support <code>/v1/responses</code>.</p>
   </section>
 
-  <aside class="context-cta"><h2>One OpenAI-compatible base URL</h2><p>Ofox’s <a href="https://ofox.io/docs/api/openai/chat-completions" target="_blank" rel="noopener noreferrer">Chat Completions doc</a> uses the base URL <code>https://api.ofox.io/v1</code>. The <a href="https://ofox.io/docs/develop/observability/pricing" target="_blank" rel="noopener noreferrer">pricing page</a> describes pay-as-you-go billing for what you use, with no monthly plan. Model ids in this site’s <a href="../ofox-public-prices.json">ofox-public-prices.json</a> (current file fetchedAt 2027-01-01; 2026-11-22 was an earlier refresh) use more than one provider prefix. Paid Ofox spot check on 2026-12-25: the Responses API (openai/gpt-5-nano) returned HTTP 200 for a text request and a ping tool call, in 2453 ms and 2726 ms total; the Anthropic Messages API (anthropic/claude-haiku-5.5) returned HTTP 200 for a text request and a ping tool call, in 3412 ms and 3998 ms total. One low-load check, not an SLA; the Codex CLI and Claude Code clients were not launched.</p><p><a class="btn btn-primary" href="https://ofox.io/x/jtoken" target="_blank" rel="sponsored noopener" data-cta="en-errors-mid" data-cta-position="mid-article" data-outbound="affiliate">Get an Ofox API key</a></p></aside><section class="pricing-hub-section" id="429">
+  <section class="pricing-hub-section" id="missing-v1">
+    <h2>Base URL missing /v1, or /v1 written twice</h2>
+    <p>Ofox documents the OpenAI-compatible root as <code>https://api.ofox.io/v1</code>. SDK <code>base_url</code> uses that string. curl then adds <code>/chat/completions</code> or <code>/responses</code>. A root that stops at <code>https://api.ofox.io</code> hits a missing path. A root that already includes <code>/v1</code>, plus a client that adds it again, also 404s.</p>
+    <p>The Ofox Claude Code base URL is <code>https://api.ofox.io/anthropic</code>. Do not replace it with the OpenAI <code>/v1</code> root. Anthropic’s check request appends <code>/v1/messages</code> itself. Codex <code>base_url</code> in the Ofox docs is also <code>https://api.ofox.io/v1</code>; do not append <code>/responses</code>.</p>
+    <p>Sources: <a href="https://ofox.io/docs/develop/guides/error-handling" target="_blank" rel="noopener noreferrer">Ofox Error Handling</a> · <a href="https://ofox.io/llms-full.txt" target="_blank" rel="noopener noreferrer">Ofox llms-full.txt</a> · <a href="https://code.claude.com/docs/en/llm-gateway-connect" target="_blank" rel="noopener noreferrer">Claude Code gateway connect</a>. Opened 2027-01-02.</p>
+  </section>
+
+  <aside class="context-cta"><h2>One OpenAI-compatible base URL</h2><p>Ofox’s <a href="https://ofox.io/docs/api/openai/chat-completions" target="_blank" rel="noopener noreferrer">Chat Completions doc</a> uses the base URL <code>https://api.ofox.io/v1</code>. The <a href="https://ofox.io/docs/develop/observability/pricing" target="_blank" rel="noopener noreferrer">pricing page</a> describes pay-as-you-go billing for what you use, with no monthly plan. Model ids in this site’s <a href="../ofox-public-prices.json">ofox-public-prices.json</a> (current file fetchedAt 2027-01-01; 2026-11-22 was an earlier refresh) use more than one provider prefix. Paid Ofox spot check on 2026-12-25: the Responses API (openai/gpt-5-nano) returned HTTP 200 for a text request and a ping tool call, in 2453 ms and 2726 ms total; the Anthropic Messages API (anthropic/claude-haiku-5.5) returned HTTP 200 for a text request and a ping tool call, in 3412 ms and 3998 ms total. One low-load check, not an SLA; the Codex CLI and Claude Code clients were not launched.</p><p><a class="btn btn-primary" href="https://ofox.io/x/jtoken" target="_blank" rel="sponsored noopener" data-cta="en-errors-mid" data-cta-position="mid-article" data-outbound="affiliate">Get an Ofox API key</a></p><span class="affiliate-disclosure">Affiliate link. Signing up or spending through it may earn a commission.</span></aside><section class="pricing-hub-section" id="429">
     <h2>429</h2>
     <p>A 429 means the server asked you to slow down, or capacity is short. It is not a price list, and it does not say how much a model costs.</p>
     <ol class="step-list">
@@ -105,6 +113,23 @@ response = client.chat.completions.create(
     stream=True,
 )</code></pre></div>
     <p class="calc-note"><code>YOUR_LIMIT_SECONDS</code> is not a usable number. Replace it with the limit, in seconds, that this call needs. This page does not pick a value and does not have a measured Ofox latency.</p>
+    <p>Ofox error docs say to set a timeout, and that streaming requests need a longer wait. The docs show example second values; this page does not treat those examples as a recommendation. On a connection error, the same docs say to wait and retry, with a maximum retry count.</p>
+  </section>
+
+  <section class="pricing-hub-section" id="proxy">
+    <h2>Proxy settings and an unreachable gateway</h2>
+    <p>Claude Code’s network docs say it reads <code>HTTPS_PROXY</code>, <code>HTTP_PROXY</code>, and <code>NO_PROXY</code>. It checks <code>https_proxy</code>, then <code>HTTPS_PROXY</code>, then <code>http_proxy</code>, then <code>HTTP_PROXY</code>, and uses the first one set. Claude Code does not support SOCKS proxies. If a corporate TLS proxy is in the path, the docs say to set <code>NODE_EXTRA_CA_CERTS</code> for certificate errors.</p>
+    <div class="snippet"><div>Claude Code · official proxy variables<button class="copy-code" type="button" data-copy="proxy-snippet">Copy</button></div><pre id="proxy-snippet"><code>export HTTPS_PROXY=http://proxy.example.com:8080
+export NO_PROXY="localhost,127.0.0.1"</code></pre></div>
+    <p>Anthropic’s gateway table maps <code>Connection refused</code> and <code>ENOTFOUND</code> to a base URL that nothing is listening on, or a hostname that does not resolve. Run the documented curl check first. Ofox’s Claude Code troubleshooting says a timeout starts with confirming the request URL is <code>https://api.ofox.io/anthropic</code> and has no trailing slash.</p>
+    <p>Sources: <a href="https://code.claude.com/docs/en/network-config" target="_blank" rel="noopener noreferrer">Claude Code network configuration</a> · <a href="https://code.claude.com/docs/en/llm-gateway-connect" target="_blank" rel="noopener noreferrer">gateway troubleshooting</a>. Opened 2027-01-02.</p>
+  </section>
+
+  <section class="pricing-hub-section" id="context">
+    <h2>Context length exceeded</h2>
+    <p>OpenAI error docs: for <code>context_length_exceeded</code>, shorten the input or use a model with a larger context window, and leave room for the output, including reasoning tokens.</p>
+    <p>Claude Code’s gateway table says a gateway can enforce a smaller window than the model’s native limit and rewrite the upstream error. If Claude Code does not recognize the rewritten error as too long, it does not compact and retry. The documented recovery is <code>/rewind</code> to the turn that first failed, then <code>/compact</code>. To prevent it, set <code>CLAUDE_CODE_AUTO_COMPACT_WINDOW</code> to the gateway limit; the docs say the minimum is 100,000 tokens. Also set <code>CLAUDE_CODE_MAX_OUTPUT_TOKENS</code> below that model’s output limit.</p>
+    <p>Sources: <a href="https://platform.openai.com/docs/guides/error-codes" target="_blank" rel="noopener noreferrer">OpenAI error codes</a> · <a href="https://code.claude.com/docs/en/llm-gateway-connect" target="_blank" rel="noopener noreferrer">Claude Code gateway errors</a>. Opened 2027-01-02.</p>
   </section>
 
   <section class="pricing-hub-section dev-faq" id="faq">
@@ -132,6 +157,8 @@ response = client.chat.completions.create(
     <h2>A 401 is sometimes just a missing key</h2>
     <p>The account that issues the key is on Ofox.</p>
     <p><a class="btn btn-primary" href="https://ofox.io/x/jtoken" target="_blank" rel="sponsored noopener" data-cta="primary" data-cta-position="after-answer" data-outbound="affiliate">Get an Ofox API key</a></p>
+    <span class="affiliate-disclosure">Affiliate link. Signing up or spending through it may earn a commission.</span>
+    <p class="calc-note"><a href="claude-code-third-party-api.html">Claude Code third-party API</a> · <a href="codex-third-party-api.html">Codex third-party API</a> · <a href="coding-agent-api-cost.html">Monthly cost from official list prices</a></p>
   </section>
 </main>
 <footer><div class="brand"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" focusable="false" aria-hidden="true"><path fill="currentColor" d="M13.55 2.75h4.05v12.05c0 3.72-2.48 6.2-6.4 6.2-3.55 0-6.02-2.02-6.38-5.18h3.62c.28 1.28 1.22 2.02 2.7 2.02 1.68 0 2.61-1.02 2.61-2.88V2.75z"/></svg></span> JXZNE AI</div><p>© 2026–2027 JXZNE AI</p><a href="../openai-api-errors.html" hreflang="zh-CN" lang="zh-CN">中文</a> · <a href="./">Home</a> · <a class="sister-footer" href="https://tokenhubs.dev/?utm_source=jxzne&utm_medium=referral&utm_campaign=footer" target="_blank" rel="noopener">tokenhubs.dev calculator</a></footer>
@@ -140,5 +167,6 @@ response = client.chat.completions.create(
 <script src="../assets/analytics.js"></script>
 <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "e1712271cf354cdf8a34609847f5a26b"}'></script>
 <script src="../assets/code-highlight.js" defer></script>
+<script>document.querySelectorAll('.copy-code').forEach(b=>b.addEventListener('click',async()=>{const t=document.getElementById(b.dataset.copy)?.innerText||'';try{await navigator.clipboard.writeText(t);b.textContent='Copied'}catch{b.textContent='Select the code to copy'}}));</script>
 </body>
 </html>
