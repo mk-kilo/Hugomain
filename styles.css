@@ -254,3 +254,29 @@ footer:has(.footer-disclosure){flex-direction:column;align-items:center;gap:12px
   .home-page .section.home-band{padding:72px 16px}
   .home-split,.home-tool-builder,.home-page .enterprise-teaser{grid-template-columns:1fr}
 }
+
+/* High-intent guide pages: smaller headings, alternating bands, code scrolls inside the block. */
+.intent-page{overflow-x:clip}
+.intent-page .intent-hero,
+.intent-page .intent-band{padding:56px 24px}
+.intent-band-a{background:#080B12}
+.intent-band-b{background:#0F1424}
+.intent-page .intent-hero > *,
+.intent-page .intent-band > *{max-width:920px;margin-left:auto;margin-right:auto}
+.intent-hero h1{font-size:clamp(28px,3.2vw,40px);line-height:1.2;letter-spacing:-.03em;margin:12px 0}
+.intent-hero p,.intent-band p,.intent-band li{color:#b8c6db;line-height:1.8}
+.intent-band h2{font-size:clamp(22px,2.4vw,30px);letter-spacing:-.03em;margin:0 0 12px}
+.intent-band h3{font-size:18px;margin:22px 0 8px}
+.intent-band a:not(.btn){color:#9dcfff;text-decoration:underline;text-underline-offset:3px}
+.intent-band code,.intent-hero code{background:#232c41;padding:2px 5px;border-radius:5px;color:#dce6ff}
+.intent-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
+.intent-page .snippet,.intent-page pre,.intent-page .matrix-scroll{max-width:100%}
+.intent-page pre{overflow-x:auto}
+.intent-cta{padding:28px 24px;border:1px solid #384564;border-radius:18px;background:#141c31}
+.intent-cta .affiliate-disclosure{margin-top:10px}
+@media(max-width:520px){
+  .intent-page .intent-hero,
+  .intent-page .intent-band{padding:40px 16px}
+  .intent-hero h1{font-size:28px}
+  .intent-actions .btn{width:100%}
+}

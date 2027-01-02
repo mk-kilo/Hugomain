@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>编程 Agent 月费：按官方公开标价测算 | JXZNE AI</title>
+  <meta name="description" content="按官方公开标价测算编程 Agent 月费。情景假设每天 40 次、每次 8000 输入和 1500 输出 token、每月 22 天。单价来自 OpenAI、Anthropic、Google 定价页，2027-01-02 核对。">
+  <link rel="canonical" href="https://jxzne.com/coding-agent-api-cost.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://jxzne.com/coding-agent-api-cost.html">
+  <link rel="alternate" hreflang="en" href="https://jxzne.com/en/coding-agent-api-cost.html">
+  <link rel="alternate" hreflang="x-default" href="https://jxzne.com/en/coding-agent-api-cost.html">
+  <link rel="stylesheet" href="styles.css">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="编程 Agent 月费：按官方公开标价测算 | JXZNE AI">
+  <meta property="og:description" content="按官方公开标价测算。情景数字不是账单。">
+  <meta property="og:url" content="https://jxzne.com/coding-agent-api-cost.html">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"编程 Agent 月费：按官方公开标价测算","dateModified":"2027-01-02","inLanguage":"zh-CN","author":{"@type":"Organization","name":"JXZNE AI"},"publisher":{"@type":"Organization","name":"JXZNE AI","url":"https://jxzne.com/"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"这些月费是账单吗？","acceptedAnswer":{"@type":"Answer","text":"不是。这是按官方公开标价测算。情景里的次数和 token 是假设，不是用量记录。"}},{"@type":"Question","name":"为什么不含缓存和工具调用？","acceptedAnswer":{"@type":"Answer","text":"缓存、长上下文加价、工具调用和税费会改变账单。本页只用标准短上下文的输入和输出标价。"}}]}]}</script>
+</head>
+<body>
+<header class="nav">
+  <a class="brand" href="/"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" focusable="false" aria-hidden="true"><path fill="currentColor" d="M13.55 2.75h4.05v12.05c0 3.72-2.48 6.2-6.4 6.2-3.55 0-6.02-2.02-6.38-5.18h3.62c.28 1.28 1.22 2.02 2.7 2.02 1.68 0 2.61-1.02 2.61-2.88V2.75z"/></svg></span> JXZNE AI</a>
+  <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="site-nav"><span class="nav-toggle-bars" aria-hidden="true"></span><span class="nav-toggle-label">菜单</span></button>
+  <nav id="site-nav" class="nav-links">
+    <a href="developers.html">开发者</a>
+    <a href="compare-aggregators.html">聚合对比</a>
+    <a href="api-cost-calculator.html">月费计算器</a>
+    <a href="claude-code-third-party-api.html">Claude Code</a>
+  </nav>
+  <nav class="lang-switch" aria-label="语言">
+    <a href="coding-agent-api-cost.html" hreflang="zh-CN" lang="zh-CN" aria-current="page">中文</a>
+    <a href="en/coding-agent-api-cost.html" hreflang="en" lang="en">EN</a>
+  </nav>
+</header>
+<div class="site-disclosure" role="note"><strong>推广说明：</strong>JXZNE AI 是独立运营网站，并非 Ofox、阿里云或本页所涉产品的官方网站。通过本站 Ofox 或阿里云云大使链接注册或消费，本站可能获得佣金。价格、优惠与兼容性以服务商当期页面为准，仅供参考。</div>
+<main class="intent-page">
+  <section class="intent-hero intent-band-a">
+    <span class="kicker">OFFICIAL LIST PRICE · 2027-01-02</span>
+    <h1>编程 Agent 一个月大概多少钱</h1>
+    <p>下面全部是<strong>按官方公开标价测算</strong>。情景假设：每个工作日 40 次请求，每次 8,000 输入 token 和 1,500 输出 token，每月 22 个工作日。这些用量是计算假设，不是用量记录。</p>
+  </section>
+
+  <section class="intent-band intent-band-b">
+    <h2>怎么算</h2>
+    <p>每月输入 = 40 × 8,000 × 22 = 7,040,000 token。每月输出 = 40 × 1,500 × 22 = 1,320,000 token。月费 = 输入百万数 × 输入单价 + 输出百万数 × 输出单价。</p>
+    <p>OpenAI 定价页写明：输入不超过 272,000 token 时用 Short 价。本情景每次 8,000 输入，按 Short / 标准价计算。不含缓存、Batch、Fast、工具调用、税费和平台手续费。</p>
+  </section>
+
+  <section class="intent-band intent-band-a">
+    <h2>官方标价和测算月费</h2>
+    <div class="matrix-scroll">
+      <table class="matrix-table">
+        <caption>美元 / 百万 token。核对日期 2027-01-02。月费按官方公开标价测算。</caption>
+        <thead><tr><th>模型</th><th>输入</th><th>输出</th><th>测算月费</th><th>来源</th></tr></thead>
+        <tbody>
+          <tr><td>GPT-6.2 Sol</td><td>$2.00</td><td>$10.00</td><td>$27.28</td><td><a href="https://platform.openai.com/docs/pricing" target="_blank" rel="noopener noreferrer">OpenAI Pricing</a></td></tr>
+          <tr><td>GPT-6.3 Astra</td><td>$8.00</td><td>$40.00</td><td>$109.12</td><td><a href="https://platform.openai.com/docs/pricing" target="_blank" rel="noopener noreferrer">OpenAI Pricing</a></td></tr>
+          <tr><td>Claude Sonnet 5.5</td><td>$2.00</td><td>$10.00</td><td>$27.28</td><td><a href="https://platform.claude.com/docs/en/about-claude/pricing" target="_blank" rel="noopener noreferrer">Anthropic Pricing</a></td></tr>
+          <tr><td>Gemini 4 Hydrogen</td><td>$1.50</td><td>$7.50</td><td>$20.46</td><td><a href="https://ai.google.dev/gemini-api/docs/pricing" target="_blank" rel="noopener noreferrer">Gemini Pricing</a></td></tr>
+          <tr><td>Gemini 3.8 Flash</td><td>$1.50</td><td>$7.50</td><td>$20.46</td><td><a href="https://ai.google.dev/gemini-api/docs/pricing" target="_blank" rel="noopener noreferrer">Gemini Pricing</a></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>计算核对：GPT-6.2 Sol 为 7.04 × 2 + 1.32 × 10 = 27.28。GPT-6.3 Astra 为 7.04 × 8 + 1.32 × 40 = 109.12。Gemini 两行为 7.04 × 1.50 + 1.32 × 7.50 = 20.46。Google 页写明 Gemini 3.8 Flash 自 2027-01-01 起为输入 $1.50、输出 $7.50。</p>
+    <p>同一批 id 也出现在本站 <a href="ofox-public-prices.json">ofox-public-prices.json</a>（fetchedAt 2027-01-01T13:56:36+00:00）：<code>openai/gpt-6.2-sol</code>、$2 / $10，<code>openai/gpt-6.3-astra</code>、$8 / $40，<code>anthropic/claude-sonnet-5.5</code>、$2 / $10，<code>google/gemini-4-hydrogen</code> 与 <code>google/gemini-3.8-flash</code>、$1.50 / $7.50。目录观察不是发票。Ofox 企业页另写明部分 Direct / Early Access 报价含 5% 服务费。</p>
+  </section>
+
+  <section class="intent-band intent-band-b">
+    <h2>Ofox、OpenRouter 和其他选项差在哪里</h2>
+    <p>完整对照在 <a href="compare-aggregators.html">官方 API、Ofox 与 OpenRouter</a>。这里只列 2027-01-02 能从官方页核对的计费差异。</p>
+    <div class="matrix-scroll">
+      <table class="matrix-table">
+        <thead><tr><th>项目</th><th>官方 API</th><th>Ofox</th><th>OpenRouter</th></tr></thead>
+        <tbody>
+          <tr><td>模型费</td><td>各厂商自己的标价</td><td>按已发布的模型及供应商价格；部分 Direct / Early Access 含 5% 服务费</td><td>按供应商挂牌价计 token；平台费在买额度时收取</td></tr>
+          <tr><td>平台费</td><td>无中间平台费</td><td>自助充值 0% 手续费（企业页）</td><td>Standard 5.5%，Business 8%</td></tr>
+          <tr><td>记账货币</td><td>以各厂商结算页为准</td><td>余额接口的 <code>currency</code> 固定为 USD</td><td>定价页以美元标价，税费另计</td></tr>
+          <tr><td>付款方式</td><td>以各厂商结算页为准</td><td>更新日志写明 Stripe 多币种（含 USD、CNY、SGD）和 Airwallex</td><td>定价 FAQ：信用卡、借记卡、支付宝；企业可走发票</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>不适合 Ofox 的情况：你只用一个模型、必须和原厂直接签约，或需要的客户端协议对不上。不适合 OpenRouter 的情况：你不能接受买额度时的平台费，或需要 Ofox 文档列出的 Anthropic / Gemini 原生基址而对方文档没有同等说明。不适合只看本页月费的情况：你的真实用量和这个假设差得很远。</p>
+    <p>如果 Agent 或 RAG 流程还要抓取网页，抓取费用和上面的模型 token 费用是分开的。可以另开 <a href="https://tokenhubs.dev/firecrawl-pricing" target="_blank" rel="noopener noreferrer">Firecrawl 抓取费用计算器</a>。tokenhubs.dev 由同一运营者维护，该站含推广链接。本站不放置 Firecrawl 推荐链接。</p>
+    <p>来源：<a href="https://ofox.io/enterprise" target="_blank" rel="noopener noreferrer">Ofox 企业页</a> · <a href="https://ofox.io/docs/api/openapi/balance" target="_blank" rel="noopener noreferrer">Ofox 余额接口</a> · <a href="https://ofox.io/docs/changelog" target="_blank" rel="noopener noreferrer">Ofox 更新日志</a> · <a href="https://openrouter.ai/pricing" target="_blank" rel="noopener noreferrer">OpenRouter Pricing</a>。Ofox 企业页和更新日志本站于 2027-01-02 打开；更新日志页眉仍写 Last updated 2026-12-30。</p>
+  </section>
+
+  <section class="intent-band intent-band-a">
+    <div class="intent-cta">
+      <h2>先按自己的用量重算，再决定账户</h2>
+      <p>自己填 token 的工具在 <a href="api-cost-calculator.html">月费计算器</a>。</p>
+      <a class="btn btn-primary" href="https://ofox.io/x/jtoken" target="_blank" rel="sponsored noopener" data-cta="primary" data-outbound="affiliate">获取 Ofox API Key</a>
+      <span class="affiliate-disclosure">推广链接，通过它注册或消费可能获得佣金</span>
+      <div class="intent-actions">
+        <a class="btn btn-secondary" href="compare-aggregators.html">聚合商对照 →</a>
+        <a class="btn btn-secondary" href="claude-code-third-party-api.html">Claude Code 配置 →</a>
+        <a class="btn btn-secondary" href="codex-third-party-api.html">Codex 配置 →</a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><div class="brand"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" focusable="false" aria-hidden="true"><path fill="currentColor" d="M13.55 2.75h4.05v12.05c0 3.72-2.48 6.2-6.4 6.2-3.55 0-6.02-2.02-6.38-5.18h3.62c.28 1.28 1.22 2.02 2.7 2.02 1.68 0 2.61-1.02 2.61-2.88V2.75z"/></svg></span> JXZNE AI</div><a href="en/coding-agent-api-cost.html" hreflang="en" lang="en">English</a> · <a href="/">首页</a></footer>
+<script src="assets/analytics-config.js"></script>
+<script src="assets/analytics.js"></script>
+</body>
+</html>

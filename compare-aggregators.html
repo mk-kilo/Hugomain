@@ -101,6 +101,39 @@
     </div>
   </section>
 
+  <section class="pricing-hub-section" id="billing-payment">
+    <h2>手续费、记账货币和付款方式</h2>
+    <p>下面只写 2027-01-02 能从官方页核对的项目。没有写到的格子保持未核对。</p>
+    <div class="matrix-scroll">
+      <table class="matrix-table compare-table">
+        <thead><tr><th>比较项</th><th>模型厂商官方 API</th><th>Ofox</th><th>OpenRouter</th></tr></thead>
+        <tbody>
+          <tr>
+            <td>平台费</td>
+            <td>没有中间平台费。企业折扣要单独问原厂。</td>
+            <td>企业页写明自助充值 0% 手续费；部分官方直连和 Early Access 报价含 5% 服务费。</td>
+            <td>定价页：Standard 在购买额度时收 5.5%，Business 收 8%。token 按供应商挂牌价计。</td>
+          </tr>
+          <tr>
+            <td>记账货币</td>
+            <td>以各厂商结算页为准。本页不替它们指定币种。</td>
+            <td>余额接口返回的 <code>currency</code> 固定为 <code>USD</code>。更新日志写明 Stripe 可收 USD、CNY、SGD 等，汇率快照记在订单上。</td>
+            <td>定价页以美元列出。FAQ 写明价格不含税，需要时另加 VAT/GST。</td>
+          </tr>
+          <tr>
+            <td>付款方式</td>
+            <td>以各厂商结算页为准。</td>
+            <td>更新日志：Stripe 多币种，以及 Airwallex。具体以结账页当时列出的方式为准。</td>
+            <td>定价 FAQ：Standard 和 Business 接受信用卡、借记卡和支付宝。Enterprise 走发票和采购订单。</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Ofox 的短板：中间层条款不能代替原厂合同；部分路由另收服务费；客户端协议对不上时，统一账单解决不了接入问题。OpenRouter 的短板：Standard / Business 在买额度时收费；本页没有在 OpenRouter 文档里核对到与 Ofox 相同的 Anthropic / Gemini 原生基址说明。官方 API 的短板：多家模型要分别开户、分别对账。</p>
+    <p>谁不适合：只用一个模型、必须和原厂直接签约的人，留在官方 API。不能接受买额度手续费的人，不要只看 OpenRouter 的 token 标价。需要国内发票和人民币账单的人，看 <a href="aliyun-bailian.html">国内选项</a>，不要把国际聚合账户当成那张账单。</p>
+    <p>来源：<a href="https://ofox.io/enterprise" target="_blank" rel="noopener noreferrer">Ofox 企业页</a> · <a href="https://ofox.io/docs/api/openapi/balance" target="_blank" rel="noopener noreferrer">Ofox 余额接口</a> · <a href="https://ofox.io/docs/changelog" target="_blank" rel="noopener noreferrer">Ofox 更新日志</a> · <a href="https://openrouter.ai/pricing" target="_blank" rel="noopener noreferrer">OpenRouter Pricing</a>。编程 Agent 的月费情景在 <a href="coding-agent-api-cost.html">按官方公开标价测算</a>。</p>
+  </section>
+
   <section class="pricing-hub-section" id="how-to-choose">
     <h2>按三个问题做决定</h2>
     <p>上面的对照表回答“各家公开页面怎么写”。这一节回答“你该先看哪一列”。不新增价格，也不把 Ofox 写成已验证或更便宜。</p>
@@ -138,7 +171,9 @@
     </ul>
     <div class="pricing-hub-actions">
       <a class="btn btn-primary" href="https://ofox.io/x/jtoken" target="_blank" rel="sponsored noopener" data-cta="primary" data-outbound="affiliate">获取 Ofox API Key</a>
+      <span class="affiliate-disclosure">推广链接，通过它注册或消费可能获得佣金</span>
       <a class="btn btn-secondary" href="guides.html">先看配置限制 →</a>
+      <a class="btn btn-secondary" href="coding-agent-api-cost.html">按官方公开标价测算月费 →</a>
     </div>
   </section>
 </main>

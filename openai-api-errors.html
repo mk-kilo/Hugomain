@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>OpenAI 兼容 API 的 401、404、429 和超时怎么查 | JXZNE AI</title>
-  <meta name="description" content="按密钥、路径、模型 id、请求频率和客户端超时排查 OpenAI 兼容 Chat Completions。不给 Ofox 编造状态码或等待秒数。2026-12-25 已记录一次 Ofox 付费 API 低负载抽测。">
+  <title>第三方 API 的 401、404、429、超时和上下文超限怎么查 | JXZNE AI</title>
+  <meta name="description" content="按官方错误文档排查第三方端点：401 密钥、404 模型 id、429 限速、根地址缺少 /v1、超时与代理、上下文超限。原因和改法来自 OpenAI、Anthropic、Ofox 文档，查阅于 2027-01-02。">
   <link rel="canonical" href="https://jxzne.com/openai-api-errors.html">
   <link rel="alternate" hreflang="zh-CN" href="https://jxzne.com/openai-api-errors.html">
   <link rel="alternate" hreflang="en" href="https://jxzne.com/en/openai-api-errors.html">
@@ -14,11 +14,11 @@
   <meta property="og:site_name" content="JXZNE AI">
   <meta property="og:locale" content="zh_CN">
   <meta property="og:locale:alternate" content="en_US">
-  <meta property="og:title" content="OpenAI 兼容 API 的 401、404、429 和超时怎么查 | JXZNE AI">
+  <meta property="og:title" content="第三方 API 的 401、404、429、超时和上下文超限怎么查 | JXZNE AI">
   <meta property="og:description" content="按密钥、路径、模型 id、请求频率和客户端超时排查 OpenAI 兼容 Chat Completions。">
   <meta property="og:url" content="https://jxzne.com/openai-api-errors.html">
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="OpenAI 兼容 API 的 401、404、429 和超时怎么查 | JXZNE AI">
+  <meta name="twitter:title" content="第三方 API 的 401、404、429、超时和上下文超限怎么查 | JXZNE AI">
   <meta name="twitter:description" content="按密钥、路径、模型 id、请求频率和客户端超时排查。">
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://jxzne.com/openai-api-errors.html#webpage","url":"https://jxzne.com/openai-api-errors.html","name":"OpenAI 兼容 API 的 401、404、429 和超时怎么查 | JXZNE AI","description":"按密钥、路径、模型 id、请求频率和客户端超时排查 OpenAI 兼容 Chat Completions。","inLanguage":"zh-CN","publisher":{"@type":"Organization","name":"JXZNE AI","url":"https://jxzne.com/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://jxzne.com/"},{"@type":"ListItem","position":2,"name":"OpenAI 兼容 API 常见错误","item":"https://jxzne.com/openai-api-errors.html"}]},{"@type":"FAQPage","@id":"https://jxzne.com/openai-api-errors.html#faq","url":"https://jxzne.com/openai-api-errors.html","inLanguage":"zh-CN","mainEntity":[{"@type":"Question","name":"401 Unauthorized 先查什么？","acceptedAnswer":{"@type":"Answer","text":"确认 Authorization 是 Bearer 加一个空格再加密钥，密钥没有多余空格、换行或引号，并且这把密钥属于你填写的那个 Base URL 的账户。OpenAI 的密钥不能调用 api.ofox.io，反过来也不行。不要把密钥贴到公开页面。"}},{"@type":"Question","name":"404 或 model not found 先查什么？","acceptedAnswer":{"@type":"Answer","text":"SDK 的根地址用 https://api.ofox.io/v1，不要再加 /chat/completions。curl 的完整地址只含一次 /chat/completions。模型 id 必须来自该服务商的目录，例如 openai/gpt-6.2-sol。只提供 Responses 的模型用 Chat Completions 去调，也可能是 404。"}},{"@type":"Question","name":"429 是不是表示价格不对？","acceptedAnswer":{"@type":"Answer","text":"不是。429 表示服务端要求降低频率或当前容量不足。先降低并发，并在响应有 Retry-After 时按那个秒数等待。余额问题看服务商控制台，本页不指定 Ofox 的欠费状态码。"}},{"@type":"Question","name":"超时是不是服务端的一种 HTTP 状态？","acceptedAnswer":{"@type":"Answer","text":"多数时候是客户端先断开。先分清客户端 timeout 和 HTTP 408 或 504。官方 SDK 可以调大 timeout，本页不给固定秒数。需要边生成边返回时，Chat Completions 有 stream 字段。"}}]}]}</script>
 </head>
@@ -73,9 +73,17 @@
     </div>
     <p>模型 id 用目录里的完整字符串。本站示例用 <code>openai/gpt-6.2-sol</code>，因为 2026-12-21 的公开目录包含这个 id。短名字或你记得的旧名字都不算数。用 <a href="list-openai-models.html">GET /v1/models</a> 核对。</p>
     <p>协议也不要混。本仓库记录的 Ofox 文档说明是：<code>openai/gpt-5.4-pro</code> 和 Codex 系列只走 Responses API。对它们发 Chat Completions，可能就是 404。以 Ofox 当期文档为准：<a href="https://ofox.io/docs/api/openai/chat-completions" target="_blank" rel="noopener noreferrer">Chat Completions</a>。调用示例在 <a href="openai-compatible-api.html">Python / Node / curl</a>。</p>
+    <p>Ofox 错误文档把 404 写成模型或资源不存在，处理是核对模型 id，并且不要重试同一条错误请求。Claude Code 若把 OpenAI 的 <code>/v1</code> 填进 <code>ANTHROPIC_BASE_URL</code>，路径会对不上 Messages。Codex 若模型不支持 <code>/v1/responses</code>，也会表现为找不到。</p>
   </section>
 
-  <aside class="context-cta"><h2>一个 OpenAI 兼容根地址</h2><p>Ofox 的 <a href="https://ofox.io/docs/api/openai/chat-completions" target="_blank" rel="noopener noreferrer">Chat Completions 文档</a>把根地址写成 <code>https://api.ofox.io/v1</code>。<a href="https://ofox.io/docs/develop/observability/pricing" target="_blank" rel="noopener noreferrer">计费说明</a>写的是按量付费：按实际用量结算，没有月费套餐。本站 <a href="ofox-public-prices.json">ofox-public-prices.json</a>（当前文件 fetchedAt 为 2027-01-01；2026-11-22 是较早一次刷新）里的模型 id 带有不止一个提供商前缀。Ofox 付费调用抽测（2026-12-25）：Responses API（openai/gpt-5-nano）文本请求与 ping 工具调用均返回 HTTP 200，总耗时分别为 2453 ms 和 2726 ms；Anthropic Messages API（anthropic/claude-haiku-5.5）文本请求与 ping 工具调用均返回 HTTP 200，总耗时分别为 3412 ms 和 3998 ms。仅为单次低负载检查，不是 SLA；未启动 Codex CLI 与 Claude Code 客户端。</p><p><a class="btn btn-primary" href="https://ofox.io/x/jtoken" target="_blank" rel="sponsored noopener" data-cta="zh-errors-mid" data-cta-position="mid-article" data-outbound="affiliate">获取 Ofox API Key</a></p></aside><section class="pricing-hub-section" id="429">
+  <section class="pricing-hub-section" id="missing-v1">
+    <h2>根地址缺少 /v1，或把 /v1 写了两次</h2>
+    <p>Ofox 文档把 OpenAI 兼容根地址写成 <code>https://api.ofox.io/v1</code>。SDK 的 <code>base_url</code> 用这一段。curl 再接 <code>/chat/completions</code> 或 <code>/responses</code>。根地址停在 <code>https://api.ofox.io</code> 时，请求会打到不存在的路径。根地址已经带 <code>/v1</code>，客户端又接一次，也会 404。</p>
+    <p>Claude Code 的 Ofox 基址是 <code>https://api.ofox.io/anthropic</code>，不要改成带 <code>/v1</code> 的 OpenAI 根地址。Anthropic 文档里的核对请求会自己接 <code>/v1/messages</code>。Codex 的 <code>base_url</code> 按 Ofox 文档同样是 <code>https://api.ofox.io/v1</code>，不要再追加 <code>/responses</code>。</p>
+    <p>来源：<a href="https://ofox.io/docs/develop/guides/error-handling" target="_blank" rel="noopener noreferrer">Ofox Error Handling</a> · <a href="https://ofox.io/llms-full.txt" target="_blank" rel="noopener noreferrer">Ofox llms-full.txt</a> · <a href="https://code.claude.com/docs/en/llm-gateway-connect" target="_blank" rel="noopener noreferrer">Claude Code gateway connect</a>。查阅于 2027-01-02。</p>
+  </section>
+
+  <aside class="context-cta"><h2>一个 OpenAI 兼容根地址</h2><p>Ofox 的 <a href="https://ofox.io/docs/api/openai/chat-completions" target="_blank" rel="noopener noreferrer">Chat Completions 文档</a>把根地址写成 <code>https://api.ofox.io/v1</code>。<a href="https://ofox.io/docs/develop/observability/pricing" target="_blank" rel="noopener noreferrer">计费说明</a>写的是按量付费：按实际用量结算，没有月费套餐。本站 <a href="ofox-public-prices.json">ofox-public-prices.json</a>（当前文件 fetchedAt 为 2027-01-01；2026-11-22 是较早一次刷新）里的模型 id 带有不止一个提供商前缀。Ofox 付费调用抽测（2026-12-25）：Responses API（openai/gpt-5-nano）文本请求与 ping 工具调用均返回 HTTP 200，总耗时分别为 2453 ms 和 2726 ms；Anthropic Messages API（anthropic/claude-haiku-5.5）文本请求与 ping 工具调用均返回 HTTP 200，总耗时分别为 3412 ms 和 3998 ms。仅为单次低负载检查，不是 SLA；未启动 Codex CLI 与 Claude Code 客户端。</p><p><a class="btn btn-primary" href="https://ofox.io/x/jtoken" target="_blank" rel="sponsored noopener" data-cta="zh-errors-mid" data-cta-position="mid-article" data-outbound="affiliate">获取 Ofox API Key</a></p><span class="affiliate-disclosure">推广链接，通过它注册或消费可能获得佣金</span></aside><section class="pricing-hub-section" id="429">
     <h2>429</h2>
     <p>429 表示服务端要求你降低请求频率，或者当前容量不够。它不是一张价目，也不能从这里读出“贵了多少”。</p>
     <ol class="step-list">
@@ -105,6 +113,23 @@ response = client.chat.completions.create(
     stream=True,
 )</code></pre></div>
     <p class="calc-note"><code>YOUR_LIMIT_SECONDS</code> 不是一个可用的数字。把它换成你这次调用需要的秒数上限。本页不指定秒数，也没有测得的 Ofox 响应时间。</p>
+    <p>Ofox 错误文档建议普通调用设置超时，并写明流式请求需要更长的等待。文档示例用了具体秒数；本页不把那个示例当成推荐值。连接失败时，Ofox 文档建议等待后重试，并设置最大重试次数。</p>
+  </section>
+
+  <section class="pricing-hub-section" id="proxy">
+    <h2>代理和连不上网关</h2>
+    <p>Claude Code 官方网络文档写明它读取 <code>HTTPS_PROXY</code>、<code>HTTP_PROXY</code> 和 <code>NO_PROXY</code>。查找顺序是 <code>https_proxy</code>、<code>HTTPS_PROXY</code>、<code>http_proxy</code>、<code>HTTP_PROXY</code>，先出现的生效。Claude Code 不支持 SOCKS 代理。企业环境若做了 TLS 检查，证书错误时官方建议设置 <code>NODE_EXTRA_CA_CERTS</code>。</p>
+    <div class="snippet"><div>Claude Code · 官方代理变量<button class="copy-code" type="button" data-copy="proxy-snippet">复制</button></div><pre id="proxy-snippet"><code>export HTTPS_PROXY=http://proxy.example.com:8080
+export NO_PROXY="localhost,127.0.0.1"</code></pre></div>
+    <p>Anthropic 的网关排错表把 <code>Connection refused</code> 和 <code>ENOTFOUND</code> 写成基址没有服务在听，或主机名解析失败。先用文档里的 curl 核对 URL。Ofox 的 Claude Code 排错把超时写成先确认请求 URL 是 <code>https://api.ofox.io/anthropic</code> 且没有末尾斜杠。</p>
+    <p>来源：<a href="https://code.claude.com/docs/en/network-config" target="_blank" rel="noopener noreferrer">Claude Code network configuration</a> · <a href="https://code.claude.com/docs/en/llm-gateway-connect" target="_blank" rel="noopener noreferrer">gateway troubleshooting</a>。查阅于 2027-01-02。</p>
+  </section>
+
+  <section class="pricing-hub-section" id="context">
+    <h2>上下文长度超限</h2>
+    <p>OpenAI 错误文档：遇到 <code>context_length_exceeded</code> 时，缩短输入，或换一个上下文窗口更大的模型，并给输出留出空间，包括推理 token。</p>
+    <p>Claude Code 网关排错表：网关可能执行比模型原生窗口更小的上限，并改写上游错误。若 Claude Code 没有把它识别成超长错误，就不会自动压缩后重试。官方恢复步骤是 <code>/rewind</code> 回到出错的那一轮，再运行 <code>/compact</code>。预防可以把 <code>CLAUDE_CODE_AUTO_COMPACT_WINDOW</code> 设成网关上限，文档写明最小值是 100,000 token，并把 <code>CLAUDE_CODE_MAX_OUTPUT_TOKENS</code> 设在该模型输出上限之下。</p>
+    <p>来源：<a href="https://platform.openai.com/docs/guides/error-codes" target="_blank" rel="noopener noreferrer">OpenAI error codes</a> · <a href="https://code.claude.com/docs/en/llm-gateway-connect" target="_blank" rel="noopener noreferrer">Claude Code gateway errors</a>。查阅于 2027-01-02。</p>
   </section>
 
   <section class="pricing-hub-section dev-faq" id="faq">
@@ -132,6 +157,8 @@ response = client.chat.completions.create(
     <h2>密钥本身要先能签发</h2>
     <p>401 有时只是因为还没有这把密钥。账号在 Ofox 创建。</p>
     <p><a class="btn btn-primary" href="https://ofox.io/x/jtoken" target="_blank" rel="sponsored noopener" data-cta="primary" data-cta-position="after-answer" data-outbound="affiliate">获取 Ofox API Key</a></p>
+    <span class="affiliate-disclosure">推广链接，通过它注册或消费可能获得佣金</span>
+    <p class="calc-note"><a href="claude-code-third-party-api.html">Claude Code 第三方 API</a> · <a href="codex-third-party-api.html">Codex 第三方 API</a> · <a href="coding-agent-api-cost.html">按官方公开标价测算月费</a></p>
   </section>
 </main>
 <footer><div class="brand"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" focusable="false" aria-hidden="true"><path fill="currentColor" d="M13.55 2.75h4.05v12.05c0 3.72-2.48 6.2-6.4 6.2-3.55 0-6.02-2.02-6.38-5.18h3.62c.28 1.28 1.22 2.02 2.7 2.02 1.68 0 2.61-1.02 2.61-2.88V2.75z"/></svg></span> JXZNE AI</div><p>© 2026–2027 JXZNE AI</p><a href="en/openai-api-errors.html" hreflang="en" lang="en">English</a> · <a href="/">首页</a> · <a class="sister-footer" href="https://tokenhubs.dev/?utm_source=jxzne&utm_medium=referral&utm_campaign=footer" target="_blank" rel="noopener">tokenhubs.dev 计算器</a></footer>
@@ -140,5 +167,6 @@ response = client.chat.completions.create(
 <script src="assets/analytics.js"></script>
 <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "e1712271cf354cdf8a34609847f5a26b"}'></script>
 <script src="assets/code-highlight.js" defer></script>
+<script>document.querySelectorAll('.copy-code').forEach(b=>b.addEventListener('click',async()=>{const t=document.getElementById(b.dataset.copy)?.innerText||'';try{await navigator.clipboard.writeText(t);b.textContent='已复制'}catch{b.textContent='请选择代码手动复制'}}));</script>
 </body>
 </html>
