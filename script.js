@@ -111,17 +111,60 @@ const supportedLocales = ['zh-CN','zh-TW','en','ja','ko','vi','th'];
 Object.assign(i18n.en, {
   "能否稳定调用，比订阅价更重要": "Reliable API calls matter more than the subscription price",
   "查看接入记录 →": "View access records →",
-  "查看接入记录": "View access records"
+  "查看接入记录": "View access records",
+  "比较 API 费用 →": "Compare API cost →",
+  "JXZNE 是 AI API 导航与比价站，不是 API 服务商；API Key 由合作平台 Ofox 提供。": "JXZNE is an AI API directory and price-comparison site, not an API provider. API keys are issued by the partner platform Ofox.",
+  "100+ 可用模型 · 1 个统一 API · 24/7 在线调用 · 面向全球开发者": "100+ models · 1 unified API · 24/7 access · for developers worldwide",
+  "示例 model 是 openai/gpt-6.2-sol，与 tokenhubs.dev 首页默认模型一致，本仓库 Ofox 公开目录（2026-12-24）包含这个 id。官方文本单价核对日期与": "The sample model id is openai/gpt-6.2-sol, the same default example as the tokenhubs.dev homepage. This repo’s Ofox public catalog snapshot, fetched 2026-12-24, includes that id. Official price-check dates match the",
+  "开发者页": "developer page",
+  "一致。这只是请求格式，不是一次已记录的调用；详见": ". This is the request shape, not a recorded call. See the",
+  "改一个 Base URL，就能开始": "Change one base URL to get started",
+  "选好模型、看实时价格，再用一个 OpenAI 兼容的 Base URL 发出第一次请求。兼容常见 OpenAI SDK 使用方式。已有 AI 应用通常只需替换接口地址和模型名。": "Pick a model, check the live price, then send a request with one OpenAI-compatible base URL. Existing apps usually only need a new endpoint and model name.",
+  "通过专属渠道注册并获取 API Key": "Register and get an API key",
+  "跳转到 Ofox 合作平台，查看新用户活动并创建账户。": "Open the Ofox partner platform, review the new-user offer, and create an account.",
+  "替换 Base URL，选择模型并开通": "Replace the base URL and choose a model",
+  "查看模型可用情况、最新价格及账户充值说明。": "Check model availability, current rates, and top-up notes.",
+  "获取 Key，开始调用": "Store the key and send a request",
+  "复制 API Key，在服务端安全保存，按官方文档接入。": "Copy the API key, keep it on your server, and follow the docs.",
+  "查看快速开始 →": "Quickstart →",
+  "选择你的主要用途，我们给你一份入门选型建议。无需注册就能先了解。不用分别维护多个厂商账号。根据速度、能力和成本快速切换。": "Choose a use case for a starting recommendation. You do not need a separate account for every lab.",
+  "有自己的 AI 工具？考虑加入多模型 Provider": "Building your own AI tool?",
+  "面向已拥有活跃用户的开发者、开源工具和 Agent 团队：从可选的 Base URL 预设，到需官方批准的 OAuth Beta，了解真实接入和渠道归因规则。": "For teams that already have users: optional base URL presets, partner OAuth in beta, and channel attribution rules.",
+  "开发者集成与 OAuth 规则 →": "Developer integration →",
+  "分析真实渠道佣金 →": "Review channel commission →",
+  "适合个人开发者、小团队和 AI 产品试运行。第一阶段由上游平台负责模型供应和计费，JXZNE AI 专注于获客、选型和服务。": "For individual developers, small teams and early AI products. The partner supplies the models and handles billing.",
+  "十大 AI 产品全球套餐与国家价格": "Chat-plan prices, kept separate from API rates",
+  "各国价格表 →": "Country prices →",
+  "模型单价之外，还要比较折扣、返还、稳定性、数据合规和企业支持。完整测算、采购对比和需求清单在企业采购页。": "Compare more than unit price. Full estimates and procurement notes are on the enterprise page.",
+  "企业成本计算器 →": "Enterprise cost estimates →",
+  "采购前核验清单": "Checks before purchase",
+  "生成采购需求说明 →": "Build a procurement brief →",
+  "每月使用 $1,000+ API？先比较，再采购": "Teams over $1,000 a month should price the API bill first",
+  "接入前先看这几条。价格、优惠与兼容性以服务商当期页面为准。": "Prices, offers, and compatibility follow the provider’s current page.",
+  "按问题查找": "Browse by question",
+  "各国价格表": "Country prices",
+  "新用户福利 · 合作平台注册首充优惠": "New-user offer · partner first top-up"
 });
 Object.assign(i18n["zh-TW"], {
   "能否稳定调用，比订阅价更重要": "能否穩定呼叫，比訂閱價更重要",
   "查看接入记录 →": "查看接入記錄 →",
-  "查看接入记录": "查看接入記錄"
+  "查看接入记录": "查看接入記錄",
+  "比较 API 费用 →": "比較 API 費用 →",
+  "JXZNE 是 AI API 导航与比价站，不是 API 服务商；API Key 由合作平台 Ofox 提供。": "JXZNE 是 AI API 導航與比價站，不是 API 服務商；API Key 由合作平台 Ofox 提供。",
+  "100+ 可用模型 · 1 个统一 API · 24/7 在线调用 · 面向全球开发者": "100+ 可用模型 · 1 個統一 API · 24/7 在線呼叫 · 面向全球開發者",
+  "改一个 Base URL，就能开始": "改一個 Base URL，就能開始",
+  "查看快速开始 →": "查看快速開始 →",
+  "生成采购需求说明 →": "生成採購需求說明 →",
+  "每月使用 $1,000+ API？先比较，再采购": "每月使用 $1,000+ API？先比較，再採購",
+  "新用户福利 · 合作平台注册首充优惠": "新用戶福利 · 合作平台首次儲值優惠"
 });
 ["ja", "ko", "vi", "th"].forEach((locale) => Object.assign(i18n[locale], {
   "能否稳定调用，比订阅价更重要": "Reliable API calls matter more than the subscription price",
   "查看接入记录 →": "View access records →",
-  "查看接入记录": "View access records"
+  "查看接入记录": "View access records",
+  "比较 API 费用 →": "Compare API cost →",
+  "JXZNE 是 AI API 导航与比价站，不是 API 服务商；API Key 由合作平台 Ofox 提供。": "JXZNE is an AI API directory and price-comparison site, not an API provider. API keys are issued by the partner platform Ofox.",
+  "查看快速开始 →": "Quickstart →"
 }));
 function getPreferredLocale() {
   let stored;

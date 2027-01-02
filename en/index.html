@@ -21,7 +21,7 @@
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="Multi-model AI API for developers | JXZNE AI">
 <meta name="twitter:description" content="Compare official and aggregated AI APIs, see Ofox’s OpenAI-compatible endpoint, and get a first API call running in Python, Node or curl.">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://jxzne.com/#organization","name":"JXZNE AI","url":"https://jxzne.com/","email":"mark@jxzne.com","description":"Compare official and aggregated AI APIs, see Ofox’s OpenAI-compatible endpoint, and get a first API call running in Python, Node or curl."},{"@type":"WebSite","@id":"https://jxzne.com/#website","name":"JXZNE AI","url":"https://jxzne.com/","inLanguage":["zh-CN","en"],"publisher":{"@id":"https://jxzne.com/#organization"},"description":"Independent AI model access site. Participates in the Ofox partner program and the Aliyun Cloud Ambassador program (阿里云云大使)."}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://jxzne.com/#organization","name":"JXZNE AI","url":"https://jxzne.com/","email":"mark@jxzne.com","description":"Compare official and aggregated AI APIs, see Ofox’s OpenAI-compatible endpoint, and get a first API call running in Python, Node or curl."},{"@type":"WebSite","@id":"https://jxzne.com/#website","name":"JXZNE AI","url":"https://jxzne.com/","inLanguage":["zh-CN","en"],"publisher":{"@id":"https://jxzne.com/#organization"},"description":"Independent AI model access site. Participates in the Ofox partner program and the Aliyun Cloud Ambassador program (阿里云云大使)."},{"@type":"FAQPage","@id":"https://jxzne.com/en/#faq","url":"https://jxzne.com/en/","inLanguage":"en","mainEntity":[{"@type":"Question","name":"What is JXZNE AI?","acceptedAnswer":{"@type":"Answer","text":"JXZNE AI is a model entry and selection service for developers and teams. The first stage provides model API access through a partner platform, with a later path to a first-party console, balance, and unified billing."}},{"@type":"Question","name":"How do I claim the new-user offer?","acceptedAnswer":{"@type":"Answer","text":"Use any new-user offer or Get API key button on this site to open the partner page, then register and join the offer under the terms shown there. Eligibility and amounts follow the current offer rules."}},{"@type":"Question","name":"Does JXZNE AI charge me directly?","acceptedAnswer":{"@type":"Answer","text":"Not at this stage. International multi-model API accounts and billing are on Ofox. Mainland China invoices, RMB bills, and Bailian (Qwen) are on Alibaba Cloud China."}},{"@type":"Question","name":"Can I call a model now?","acceptedAnswer":{"@type":"Answer","text":"Get API key opens the partner platform for registration and top-up. After that you can call supported models through the unified API."}},{"@type":"Question","name":"Why not store an API key in this website?","acceptedAnswer":{"@type":"Answer","text":"A static website is not a suitable place to store keys. Production systems should keep upstream API keys on a secure backend or in a secrets manager."}}]}]}</script>
 </head>
 <body class="home-page">
 <header class="nav">
@@ -42,20 +42,23 @@
   <a class="btn btn-ghost" href="https://ofox.io/models" target="_blank" rel="noopener noreferrer" data-outbound="reference">Ofox catalog</a>
 </header>
 <main id="top">
-  <section class="hero">
+  <section class="hero home-band home-band-a" id="hero">
     <div class="hero-glow"></div>
-    <div class="offer-pill"><span class="offer-dot"></span> Ofox’s $3 on a qualifying first top-up <a href="https://ofox.io/partner" target="_blank" rel="noopener noreferrer">Their partner page →</a></div>
+    <div class="offer-pill"><span class="offer-dot"></span> New-user offer · partner first top-up <a href="case-study.html">View access records</a></div>
     <h1>One API key for<br><span>the models you already switch between</span></h1>
     <p class="hero-copy">GPT, Claude, Gemini, DeepSeek, Qwen. Compare the API path first, then open a provider account if the rate and the client both hold up. Chat subscriptions are a different product.</p>
+    <p class="hero-brand-note">JXZNE is an AI API directory and price-comparison site, not an API provider. API keys are issued by the partner platform Ofox.</p>
     <div class="hero-actions">
       <a class="btn btn-primary" href="https://ofox.io/x/jtoken" target="_blank" rel="sponsored noopener" data-cta="primary" data-cta-position="hero" data-outbound="affiliate">Get an Ofox API key</a>
-      <a class="btn btn-secondary" href="developers.html">Developers: compare multi-model API cost →</a>
+      <a class="btn btn-secondary" href="api-pricing.html">Compare API cost →</a>
       <span class="affiliate-disclosure">Affiliate link. Signing up or spending through it may earn a commission.</span>
-    </div><p class="hero-bonus-note">The $3 is Ofox’s offer for a qualifying first top-up, not ours. Ofox pays it. Eligibility is their current rule. <a href="https://ofox.io/partner" target="_blank" rel="noopener noreferrer">Ofox Partner</a>, reviewed 2027-01-01.</p>
+    </div>
+    <p class="hero-bonus-note">The $3 is Ofox’s offer for a qualifying first top-up, not ours. Ofox pays it. Eligibility is their current rule. <a href="https://ofox.io/partner" target="_blank" rel="noopener noreferrer">Ofox Partner</a>, reviewed 2027-01-01.</p>
+    <p class="hero-stats-line">100+ models · 1 unified API · 24/7 access · for developers worldwide</p>
     <div class="trust-row"><span>✓ OpenAI-style SDK path</span><span>✓ Pay for usage</span><span>✓ Switch models</span><span>✓ Cursor direct link: Ofox says no</span></div>
-<div class="code-card">
-        <div class="code-top"><span></span><span></span><span></span><small>Python</small><button type="button" class="copy-code" data-copy="home-snippet">Copy sample</button></div>
-        <pre id="home-snippet"><code>from openai import OpenAI
+    <div class="code-card">
+      <div class="code-top"><span></span><span></span><span></span><small>Python</small><button type="button" class="copy-code" data-copy="home-snippet">Copy sample</button></div>
+      <pre id="home-snippet"><code>from openai import OpenAI
 
 client = OpenAI(
   base_url="https://api.ofox.io/v1",
@@ -66,16 +69,16 @@ response = client.chat.completions.create(
   model="openai/gpt-6.2-sol",
   messages=[{"role":"user","content":"Hello JXZNE AI"}]
 )</code></pre>
-      </div>
-      <p class="calc-note">The sample model id is openai/gpt-6.2-sol, the same default example as the tokenhubs.dev homepage. This repo’s Ofox public catalog snapshot, fetched 2026-12-24, includes that id. Official text rates were checked directly on each provider’s pricing page; check dates match the <a href="developers.html">developer page</a>: GPT-6.2 Sol checked 2027-01-01; the latest official price check is 2027-01-01. Subscription price data last collected 2027-01-01; each row keeps its original observation date. This is the request shape, not a recorded call. The <a href="case-study.html">2026-11-26 record</a> is three HTTP 200 responses for other ids. It is not a test of this sample, and it is not sustained uptime or client compatibility.</p>
-
-    <p class="hero-copy"><a href="guides.html">Setup guides</a> · <a href="compare-aggregators.html">Official API vs aggregators</a> · <a href="api-pricing.html">API pricing comparison</a></p>
+    </div>
+    <p class="calc-note">The sample model id is openai/gpt-6.2-sol, the same default example as the tokenhubs.dev homepage. This repo’s Ofox public catalog snapshot, fetched 2026-12-24, includes that id. Official price-check dates match the <a href="developers.html">developer page</a>. This is the request shape, not a recorded call. See the <a href="case-study.html">2026-11-26 record</a>.</p>
   </section>
 
-  <section class="section home-value" id="domestic-option">
-    <span class="kicker">API ENTRIES</span>
-    <h2>Three separate API entries</h2>
-    <p>An international multi-model account, a mainland China bill, and DeepSeek’s own API are separate sign-ins. Prices, invoices, and model lists follow the provider page you open. This site does not copy unit prices.</p>
+  <section class="section home-band home-band-b" id="domestic-option">
+    <div class="home-heading">
+      <span class="kicker">API ENTRIES</span>
+      <h2>Three separate API entries</h2>
+      <p>An international multi-model account, a mainland China bill, and DeepSeek’s own API are separate sign-ins. Prices, invoices, and model lists follow the provider page you open. This site does not copy unit prices.</p>
+    </div>
     <div class="value-cards provider-entries">
       <article>
         <span class="provider-kind provider-kind-partner">Ofox partner program</span>
@@ -107,7 +110,27 @@ response = client.chat.completions.create(
     </div>
   </section>
 
-  <section class="section home-value home-quickstart"><div class="home-quickstart-copy"><span class="kicker">QUICK START</span><h2>Make your first API call</h2><p>Pick a model, check the live price, then run a Python, Node or curl request against one OpenAI-compatible base URL.</p><div class="home-value-links"><a class="btn btn-secondary" href="start-api.html" data-cta="en_quick_start">Quickstart →</a></div></div><div class="code-card"><div class="code-top"><span></span><span></span><span></span><small>Python</small><button type="button" class="copy-code" data-copy="home-quickstart-snippet">Copy sample</button></div><pre id="home-quickstart-snippet"><code>from openai import OpenAI
+  <section class="section home-band home-band-a home-quickstart" id="start">
+    <div class="home-quickstart-copy">
+      <div class="home-heading">
+        <span class="kicker">QUICK START</span>
+        <h2>Change one base URL to get started</h2>
+        <p>Pick a model, check the live price, then run a Python, Node or curl request against one OpenAI-compatible base URL. Existing apps usually only need a new endpoint and model name.</p>
+      </div>
+      <ol class="home-steps">
+        <li><b>01</b><div><strong>Register and get an API key</strong><span>Open the Ofox partner platform, review the new-user offer, and create an account.</span></div></li>
+        <li><b>02</b><div><strong>Replace the base URL and choose a model</strong><span>Check model availability, current rates, and top-up notes.</span></div></li>
+        <li><b>03</b><div><strong>Store the key and send a request</strong><span>Copy the API key, keep it on your server, and follow the docs.</span></div></li>
+      </ol>
+      <div class="home-value-links">
+        <a class="btn btn-secondary" href="start-api.html" data-cta="en_quick_start">Quickstart →</a>
+        <a class="btn btn-secondary" href="case-study.html">View access records</a>
+        <a class="btn btn-secondary" href="guides.html">Setup guides</a>
+      </div>
+    </div>
+    <div class="code-card">
+      <div class="code-top"><span></span><span></span><span></span><small>Python</small><button type="button" class="copy-code" data-copy="home-quickstart-snippet">Copy sample</button></div>
+      <pre id="home-quickstart-snippet"><code>from openai import OpenAI
 
 client = OpenAI(
   base_url="https://api.ofox.io/v1",
@@ -117,66 +140,137 @@ client = OpenAI(
 response = client.chat.completions.create(
   model="openai/gpt-6.2-sol",
   messages=[{"role":"user","content":"Hello JXZNE AI"}]
-)</code></pre></div></section><section class="section home-value">
-    <span class="kicker">DEVELOPER-FIRST</span>
-    <h2>Reliable API calls matter more than the subscription price</h2>
-    <p>If you only want a ChatGPT or Claude chat plan, use the lab’s own checkout. If you call several models from code, start with the API comparison.</p>
-    <div class="home-value-links">
-      <a class="btn btn-primary" href="api-pricing.html">Compare API cost →</a>
-      <a class="btn btn-secondary" href="case-study.html">View access records →</a>
-      <a class="btn btn-secondary" href="developers.html">English developer API →</a>
-      <a class="btn btn-secondary" href="guides.html">English setup guides →</a>
+)</code></pre>
     </div>
   </section>
 
-  <section class="section coding-section" id="coding-tools">
-    <div class="section-head"><div><span class="kicker">AI CODING WORKFLOWS</span><h2>Codex, Claude Code, Cursor</h2></div><p>Read how each tool accepts a third-party endpoint before you buy credit.</p></div>
+  <section class="section home-band home-band-b" id="models">
+    <div class="home-heading">
+      <span class="kicker">MODEL MARKET</span>
+      <h2>One place for every use case</h2>
+      <p>Choose between providers based on capability, speed and cost. You do not need a separate account for every lab.</p>
+    </div>
+    <div class="model-grid">
+      <article class="model-card"><div class="model-icon">O</div><h3>GPT family</h3><p>General reasoning, coding, agents and multimodal tasks.</p><span>OpenAI</span></article>
+      <article class="model-card"><div class="model-icon">C</div><h3>Claude family</h3><p>Long documents, code, reasoning and enterprise workflows.</p><span>Anthropic</span></article>
+      <article class="model-card"><div class="model-icon">G</div><h3>Gemini family</h3><p>Efficient multimodal and long-context workloads.</p><span>Google</span></article>
+      <article class="model-card"><div class="model-icon">D</div><h3>DeepSeek</h3><p>Cost-conscious reasoning and coding.</p><span>DeepSeek</span></article>
+      <article class="model-card"><div class="model-icon">Q</div><h3>Qwen family</h3><p>Multilingual workflows, agents and enterprise apps.</p><span>Alibaba</span></article>
+      <article class="model-card"><div class="model-icon">+</div><h3>More models</h3><p>Explore more text, image and video models.</p><span>100+ Models</span></article>
+    </div>
+    <div class="home-value-links">
+      <a class="btn btn-secondary" href="developers.html">Developer comparison →</a>
+    </div>
+  </section>
+
+  <section class="section home-band home-band-a coding-section" id="coding-tools">
+    <div class="home-heading">
+      <span class="kicker">AI CODING WORKFLOWS</span>
+      <h2>Codex, Claude Code, Cursor</h2>
+      <p>Read how each tool accepts a third-party endpoint before you buy credit.</p>
+    </div>
     <div class="coding-grid">
-      <article class="coding-card"><div class="coding-title"><span class="coding-logo logo-codex">⌘</span><h3>Codex</h3></div><p>Codex reads custom model providers from its config file. Ofox publishes a Codex setup guide; test it in your own project before you rely on it.</p><div class="coding-actions"><a class="btn btn-secondary" href="guides.html#codex">Setup guide →</a><a class="btn btn-secondary" href="case-study.html">Read the integration case</a></div></article>
-      <article class="coding-card"><div class="coding-title"><span class="coding-logo logo-claude">✳</span><h3>Claude Code</h3></div><p>Claude Code talks to an Anthropic-format gateway. Ofox publishes a Claude Code guide; check streaming and tool calls in your own workflow.</p><div class="coding-actions"><a class="btn btn-secondary" href="guides.html#claude-code">Setup guide →</a><a class="btn btn-secondary" href="case-study.html">Read the integration case</a></div></article>
+      <article class="coding-card"><div class="coding-title"><span class="coding-logo logo-codex">⌘</span><h3>Codex</h3></div><p>Codex reads custom model providers from its config file. Ofox publishes a Codex setup guide; test it in your own project before you rely on it.</p><div class="coding-actions"><a class="btn btn-secondary" href="guides.html#codex">Setup guide →</a><a class="btn btn-secondary" href="case-study.html">View access records</a></div></article>
+      <article class="coding-card"><div class="coding-title"><span class="coding-logo logo-claude">✳</span><h3>Claude Code</h3></div><p>Claude Code talks to an Anthropic-format gateway. Ofox publishes a Claude Code guide; check streaming and tool calls in your own workflow.</p><div class="coding-actions"><a class="btn btn-secondary" href="guides.html#claude-code">Setup guide →</a><a class="btn btn-secondary" href="case-study.html">View access records</a></div></article>
       <article class="coding-card"><div class="coding-title"><span class="coding-logo logo-cursor">◈</span><h3>Cursor</h3></div><p>Ofox marks a direct connection as unsuitable. Use the terminal CLIs if you configure them, and do not expect Tab or Auto to follow Ofox.</p><div class="coding-actions"><a class="btn btn-secondary" href="guides.html#cursor">Read the limit →</a><a class="btn btn-secondary" href="compare-aggregators.html">Why this matters →</a></div></article>
     </div>
-  </section>
-
-  <section class="section home-value">
-    <span class="kicker">A CLEAR REASON TO CHOOSE</span>
-    <h2>An aggregator is a convenience, not a guaranteed discount</h2>
-    <p>Ofox says billing follows published model and provider rates; selected official Direct and Early Access quotes include a 5% service fee; self-service top-ups have a 0% fee. That is Ofox’s claim (enterprise page and changelog, reviewed 2027-01-01), not a promise from us. One model and a lab contract can still be the better buy.</p>
-    <div class="home-value-links">
-      <a class="btn btn-secondary" href="compare-aggregators.html">Official vs Ofox vs OpenRouter →</a>
-      <a class="btn btn-secondary" href="developers.html#why-aggregate">When an aggregator helps →</a>
+    <div class="home-tool-builder">
+      <div>
+        <h3>Building your own AI tool?</h3>
+        <p>For teams that already have users: optional base URL presets, partner OAuth in beta, and channel attribution rules.</p>
+      </div>
+      <div class="home-value-links">
+        <a class="btn btn-secondary" href="developer-partner.html">Developer integration →</a>
+      </div>
     </div>
   </section>
 
-  <section class="section pricing-promo">
-    <span class="kicker">SUBSCRIPTION PRICE LIBRARY</span>
-    <h2>Chat-plan prices, kept separate from API rates</h2>
-    <p>The English pricing hub lists the same 25 products. Priority and archive pages both open in English. Those pages are consumer plans or published API tables, not Ofox invoices. Subscription price data last collected 2027-01-01; each row keeps its original observation date.</p>
-    <a class="btn btn-secondary" href="ai-pricing.html">Open the AI pricing hub →</a>
-  </section>
-
-  <section class="section home-value">
-    <span class="kicker">BY QUESTION</span>
-    <h2>Continue from the question you searched</h2>
-    <p>Each page answers one question, then sends you to the matrix, a product page, or a setup guide. No second price list.</p>
-    <div class="home-value-links">
-      <a class="btn btn-secondary" href="chatgpt-plus-by-country.html">ChatGPT Plus by country →</a>
-      <a class="btn btn-secondary" href="claude-pro-pricing.html">Claude Pro prices →</a>
-      <a class="btn btn-secondary" href="choose-ai-api-aggregator.html">Choose an aggregator →</a>
-      <a class="btn btn-secondary" href="cursor-codex-third-party-api.html">Cursor or Codex blocked →</a>
+  <section class="section home-band home-band-b" id="pricing">
+    <div class="home-heading">
+      <span class="kicker">PRICING</span>
+      <h2>Reliable API calls matter more than the subscription price</h2>
+      <p>If you only want a ChatGPT or Claude chat plan, use the lab’s own checkout. If you call several models from code, start with the API comparison.</p>
     </div>
-    <p class="calc-note">API questions: <a href="openai-compatible-api.html">Python / Node / curl</a> · <a href="openai-compatible-base-url.html">tools with a custom base URL</a> · <a href="openai-api-errors.html">401 / 404 / 429 / timeout</a> · <a href="list-openai-models.html">look up a model id</a> · <a href="cheaper-model-by-task.html">compare cost by task</a> · <a href="api-cost-calculator.html">monthly calculator</a></p>
+    <div class="home-split">
+      <div class="pricing-card">
+        <div>
+          <h3>Pay as you go</h3>
+          <p>The partner provides the models and handles billing. JXZNE AI helps users find the right fit.</p>
+        </div>
+        <div class="price"><strong>Pay for actual usage</strong><span>No need for multiple provider subscriptions</span></div>
+      </div>
+      <div class="home-price-library">
+        <h3>Chat-plan prices, kept separate from API rates</h3>
+        <p>The English pricing hub lists the same 25 products. Priority and archive pages both open in English. Those pages are consumer plans or published API tables, not Ofox invoices. Subscription price data last collected 2027-01-01; each row keeps its original observation date.</p>
+        <div class="home-value-links">
+          <a class="btn btn-secondary" href="api-pricing.html">Compare API cost →</a>
+          <a class="btn btn-secondary" href="ai-pricing.html">Open the AI pricing hub →</a>
+          <a class="btn btn-secondary" href="case-study.html">View access records →</a>
+          <a class="btn btn-secondary" href="developers.html">English developer API →</a>
+          <a class="btn btn-secondary" href="guides.html">English setup guides →</a>
+        </div>
+      </div>
+    </div>
+    <p class="calc-note">Ofox says billing follows published model and provider rates; selected official Direct and Early Access quotes include a 5% service fee; self-service top-ups have a 0% fee. That is Ofox’s claim (enterprise page and changelog, reviewed 2027-01-01), not a promise from us. One model and a lab contract can still be the better buy. <a href="compare-aggregators.html">Official vs Ofox vs OpenRouter →</a></p>
   </section>
 
+  <section class="section home-band home-band-a enterprise-teaser" id="enterprise">
+    <div>
+      <div class="home-heading">
+        <span class="kicker">FOR AI TEAMS & BUSINESSES</span>
+        <h2>Teams over $1,000 a month should price the API bill first</h2>
+        <p>Seat plans, official pay-as-you-go APIs, a unified gateway, and a domestic invoice are separate purchases. The full estimates and procurement notes are on the enterprise page.</p>
+      </div>
+      <div class="home-value-links">
+        <a class="btn btn-secondary" href="enterprise.html">Enterprise cost estimates →</a>
+        <a class="btn btn-secondary" href="enterprise.html#checklist">Checks before purchase</a>
+        <a class="btn btn-secondary" href="enterprise.html#procurement-brief">Build a procurement brief →</a>
+      </div>
+    </div>
+    <div class="enterprise-teaser-card"><span class="kicker">MONTHLY API SPEND</span><strong>$5,000</strong><p>Scenario example: compare official purchase, an aggregator, and the usage discount actually received</p><div class="teaser-row"><span>Published rates</span><span>Contract checks</span></div><div class="teaser-row"><span>SLA and compliance</span><span>Reusable procurement brief</span></div></div>
+  </section>
 
-  <section class="cta">
-    <span class="kicker">START WITH THE API</span>
-    <h2>Compare the rate, then get a key</h2>
-    <p>The $3 first-top-up credit, if you qualify, is paid by Ofox. Confirm the model and your client before a large top-up.</p>
-    <a class="btn btn-secondary" href="developers.html">Open the developer comparison →</a>
+  <section class="section home-band home-band-b faq" id="faq">
+    <div class="home-heading">
+      <span class="kicker">FAQ</span>
+      <h2>Frequently asked questions</h2>
+      <p>Prices, offers, and compatibility follow the provider’s current page.</p>
+    </div>
+    <details open><summary>What is JXZNE AI?</summary><p>JXZNE AI is a model entry and selection service for developers and teams. The first stage provides model API access through a partner platform, with a later path to a first-party console, balance, and unified billing.</p></details>
+    <details><summary>How do I claim the new-user offer?</summary><p>Use any new-user offer or Get API key button on this site to open the partner page, then register and join the offer under the terms shown there. Eligibility and amounts follow the current offer rules.</p></details>
+    <details><summary>Does JXZNE AI charge me directly?</summary><p>Not at this stage. International multi-model API accounts and billing are on Ofox. Mainland China invoices, RMB bills, and Bailian (Qwen) are on Alibaba Cloud China.</p></details>
+    <details><summary>Can I call a model now?</summary><p>Get API key opens the partner platform for registration and top-up. After that you can call supported models through the unified API.</p></details>
+    <details><summary>Why not store an API key in this website?</summary><p>A static website is not a suitable place to store keys. Production systems should keep upstream API keys on a secure backend or in a secrets manager.</p></details>
+    <div class="cta home-closing-cta">
+      <span class="kicker">START WITH THE API</span>
+      <h2>Compare the rate, then get a key</h2>
+      <p>Confirm the model and your client before a large top-up.</p>
+      <a class="btn btn-primary" href="https://ofox.io/x/jtoken" target="_blank" rel="sponsored noopener" data-cta="closing" data-cta-position="footer" data-outbound="affiliate">Get an Ofox API key</a>
+      <span class="affiliate-disclosure">Affiliate link. Signing up or spending through it may earn a commission.</span>
+    </div>
   </section>
 </main>
-<footer><p class="footer-disclosure" id="footer-disclosure"><strong>Affiliate disclosure:</strong> JXZNE AI is an independent site, not Ofox, Alibaba Cloud, or the official site of the products mentioned. Eligible signups or spend through our Ofox or Aliyun Cloud Ambassador (阿里云云大使) links may earn us a commission. Prices, offers, and compatibility follow the provider’s current page and are for reference only.</p><div class="brand"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" focusable="false" aria-hidden="true"><path fill="currentColor" d="M13.55 2.75h4.05v12.05c0 3.72-2.48 6.2-6.4 6.2-3.55 0-6.02-2.02-6.38-5.18h3.62c.28 1.28 1.22 2.02 2.7 2.02 1.68 0 2.61-1.02 2.61-2.88V2.75z"/></svg></span><span>JXZNE AI</span></div><p>© 2026–2027 JXZNE AI</p><div><a href="developers.html">Developers</a><a href="mailto:mark@jxzne.com">Contact</a><a class="sister-footer" href="https://tokenhubs.dev/?utm_source=jxzne&utm_medium=referral&utm_campaign=footer" target="_blank" rel="noopener">Same team: tokenhubs.dev calculator</a></div></footer>
+<footer>
+  <p class="footer-disclosure" id="footer-disclosure"><strong>Affiliate disclosure:</strong> JXZNE AI is an independent site, not Ofox, Alibaba Cloud, or the official site of the products mentioned. Eligible signups or spend through our Ofox or Aliyun Cloud Ambassador (阿里云云大使) links may earn us a commission. Prices, offers, and compatibility follow the provider’s current page and are for reference only.</p>
+  <div class="brand"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" focusable="false" aria-hidden="true"><path fill="currentColor" d="M13.55 2.75h4.05v12.05c0 3.72-2.48 6.2-6.4 6.2-3.55 0-6.02-2.02-6.38-5.18h3.62c.28 1.28 1.22 2.02 2.7 2.02 1.68 0 2.61-1.02 2.61-2.88V2.75z"/></svg></span><span>JXZNE AI</span></div>
+  <p>© 2026–2027 JXZNE AI</p>
+  <nav class="footer-questions" aria-label="Browse by question">
+    <a href="chatgpt-plus-by-country.html">ChatGPT Plus by country</a>
+    <a href="claude-pro-pricing.html">Claude Pro prices</a>
+    <a href="choose-ai-api-aggregator.html">Choose an aggregator</a>
+    <a href="cursor-codex-third-party-api.html">Cursor or Codex blocked</a>
+    <a href="openai-compatible-api.html">Python / Node / curl</a>
+    <a href="openai-compatible-base-url.html">Custom base URL tools</a>
+    <a href="openai-api-errors.html">401 / 404 / 429 / timeout</a>
+    <a href="list-openai-models.html">Look up a model id</a>
+    <a href="cheaper-model-by-task.html">Compare cost by task</a>
+    <a href="api-cost-calculator.html">Monthly calculator</a>
+    <a href="developers.html">Developers</a>
+    <a href="enterprise.html">Enterprise</a>
+    <a href="mailto:mark@jxzne.com">Contact</a>
+    <a class="sister-footer" href="https://tokenhubs.dev/?utm_source=jxzne&utm_medium=referral&utm_campaign=footer" target="_blank" rel="noopener">Same team: tokenhubs.dev calculator</a>
+  </nav>
+</footer>
 <script>try{localStorage.setItem('jxzne-locale','en')}catch(e){}</script>
 <script src="../assets/analytics-config.js"></script>
 <script src="../assets/analytics.js"></script>
