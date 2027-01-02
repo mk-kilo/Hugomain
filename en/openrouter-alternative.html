@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Ofox vs OpenRouter: API, catalog, and billing | JXZNE AI</title>
-  <meta name="description" content="Ofox and OpenRouter compared from public docs: OpenAI-compatible APIs, catalog size, and how each says it bills. Ofox docs rechecked 2027-01-01; OpenRouter pages remain as of 2026-11-23. Unchecked cells say not verified. No savings figure.">
+  <meta name="description" content="Ofox and OpenRouter compared from public docs: OpenAI-compatible APIs, catalog size, and how each says it bills. Ofox docs rechecked 2027-01-01; OpenRouter pages read 2027-01-02. Unchecked cells say not verified. No savings figure.">
   <link rel="canonical" href="https://jxzne.com/en/openrouter-alternative.html">
   <link rel="alternate" hreflang="en" href="https://jxzne.com/en/openrouter-alternative.html">
   <link rel="alternate" hreflang="zh-CN" href="https://jxzne.com/openrouter-alternative.html">
@@ -14,11 +14,11 @@
   <meta property="og:site_name" content="JXZNE AI">
   <meta property="og:locale" content="en_US">
   <meta property="og:title" content="Ofox vs OpenRouter: API, catalog, and billing | JXZNE AI">
-  <meta property="og:description" content="Ofox docs rechecked on 2027-01-01; OpenRouter pages remain as checked on 2026-11-23. Unchecked items say not verified. No savings figure.">
+  <meta property="og:description" content="Ofox docs rechecked on 2027-01-01; OpenRouter pages read on 2027-01-02. Unchecked items say not verified. No savings figure.">
   <meta property="og:url" content="https://jxzne.com/en/openrouter-alternative.html">
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="Ofox vs OpenRouter | JXZNE AI">
-  <meta name="twitter:description" content="Ofox docs rechecked 2027-01-01; OpenRouter remains as of 2026-11-23. Unchecked items say not verified. No savings figure.">
+  <meta name="twitter:description" content="Ofox docs rechecked 2027-01-01; OpenRouter read 2027-01-02. Unchecked items say not verified. No savings figure.">
 </head>
 <body>
 <header class="nav">
@@ -39,9 +39,9 @@
 <div class="site-disclosure" role="note"><strong>Affiliate disclosure:</strong> JXZNE AI is an independent site, not Ofox, Alibaba Cloud, or the official site of the products mentioned. Eligible signups or spend through our Ofox or Aliyun Cloud Ambassador (阿里云云大使) links may earn us a commission. Prices, offers, and compatibility follow the provider’s current page and are for reference only.</div>
 <main class="pricing-hub">
   <section class="pricing-hub-hero">
-    <span class="kicker">OFOX RECHECKED 2027-01-01 · OPENROUTER AS OF 2026-11-23</span>
+    <span class="kicker">OFOX RECHECKED 2027-01-01 · OPENROUTER AS OF 2027-01-02</span>
     <h1>Ofox vs OpenRouter</h1>
-    <p>This page compares three things: API compatibility, model coverage, and payment or pricing. Ofox docs were rechecked on 2027-01-01. OpenRouter sources remain the public pages opened on 2026-11-23. The 135 / 114 catalog counts remain the unauthenticated Ofox snapshot stored in this repo on 2026-11-26. Where a cell was not checked, it says “not verified.” This page does not calculate a saving.</p>
+    <p>This page compares three things: API compatibility, model coverage, and payment or pricing. Ofox docs were rechecked on 2027-01-01. OpenRouter’s Quickstart, API overview, and pricing page were read on 2027-01-02. The 135 / 114 catalog counts remain the unauthenticated Ofox snapshot stored in this repo on 2026-11-26. Where a cell was not checked, it says “not verified.” This page does not calculate a saving.</p>
     <p class="calc-note">This is a comparison of HTTP APIs. It does not say that Cursor, Claude Code, or Codex can connect to Ofox or to OpenRouter. Ofox’s own Cursor note, accessed 2027-01-01, marks direct Cursor integration as unsuitable: <a href="https://ofox.io/docs/integrations/cursor" target="_blank" rel="noopener noreferrer">Ofox Cursor doc</a>.</p>
   </section><aside class="sister-cta"><p><a href="https://tokenhubs.dev/?utm_source=jxzne&utm_medium=referral&utm_campaign=openrouter-alternative" target="_blank" rel="noopener">Estimate your monthly API cost → tokenhubs.dev calculator</a></p></aside>
 
@@ -49,7 +49,7 @@
     <h2>API compatibility</h2>
     <div class="matrix-scroll">
       <table class="matrix-table">
-        <caption>Ofox endpoints as rechecked on 2027-01-01; OpenRouter endpoints as read on 2026-11-23. This site has not completed the calls for you.</caption>
+        <caption>Ofox endpoints as rechecked on 2027-01-01; OpenRouter endpoints as read on 2027-01-02. This site has not completed the calls for you.</caption>
         <thead><tr><th>Item</th><th>What Ofox’s docs say</th><th>What OpenRouter’s docs say</th></tr></thead>
         <tbody>
           <tr>
@@ -70,7 +70,7 @@
           <tr>
             <td>Anthropic Messages</td>
             <td>Ofox documents <code>POST https://api.ofox.io/anthropic/v1/messages</code> and an Anthropic SDK <code>base_url</code> of <code>https://api.ofox.io/anthropic</code>. <code>ofox-smoke-status.json</code> records <code>anthropic_messages</code> as passed on 2026-11-26, HTTP 200. That call does not launch Claude Code.</td>
-            <td>Not verified. The Quickstart, pricing page, and API overview read on 2026-11-23 did not confirm an Anthropic-native Messages URL.</td>
+            <td>The Quickstart read on 2027-01-02 says Anthropic-compatible clients append <code>/v1/messages</code>, so the base URL is <code>https://openrouter.ai/api</code> (without <code>/v1</code>). This site has not called that URL. The pricing page and API overview did not list a separate Messages URL.</td>
           </tr>
           <tr>
             <td>Native Gemini</td>
@@ -93,8 +93,8 @@
     <p>The 135 and 114 figures below are a 2026-11-26 historical observation, not the current repo file. That source was the unauthenticated <code>GET https://api.ofox.io/v1/models</code> response. <code>fetchedAt</code> was <strong>2026-11-26T13:01:30+00:00</strong>. <code>catalogCount</code> was 135, and 114 of them had a usable text input and output rate. Models without a text rate were not given a made-up number. The current repo <a href="../ofox-public-prices.json">ofox-public-prices.json</a> has fetchedAt 2027-01-01T13:56:36+00:00, catalogCount 153, and 125 models with a text rate.</p>
     <p>Prefix counts inside those 114 ids: openai 32, google 18, qwen 12, anthropic 11, z-ai 10, deepseek 6, volcengine 6, microsoft 5, moonshotai 5, x-ai 5, minimax 3, typesafe 1. That only says the snapshot contained those prefixes. It does not say each id is still for sale, and it does not say how many ids also exist on OpenRouter. Overlap is not verified.</p>
     <p>Ofox changelog v1.0.0 says “100+ models.” That is their product statement. The 135 and 114 above are the counts in that 2026-11-26 historical snapshot, not a new number added on top of “100+.”</p>
-    <p>On 2026-11-23 the OpenRouter pricing page said Standard and Business have “600+ models” and “80+ providers,” and Free has “25+ free models” and “4 free providers.” Those are the labels on their page. This site did not download OpenRouter’s model list, so it did not count the models itself.</p>
-    <p class="calc-note">Do not apply 600+ to Ofox, and do not apply 135 to OpenRouter. Both catalogs can change on the same day.</p>
+    <p>On 2027-01-02 the OpenRouter pricing page said Standard and Business have “800+ models” and “100+ providers,” and Free has “25+ free models” and “4 free providers.” Those are the labels on their page. This site did not download OpenRouter’s model list, so it did not count the models itself.</p>
+    <p class="calc-note">Do not apply 800+ to Ofox, and do not apply 135 to OpenRouter. Both catalogs can change on the same day.</p>
   </section>
 
   <section class="pricing-hub-section">
@@ -112,12 +112,12 @@
           <tr>
             <td>Platform fee</td>
             <td>Changelog v1.0.0 says “Pay-as-you-go — The model provider’s list price. Zero platform fee.” v1.0.54 says “0% platform fee — pay the model provider’s list price.” That is Ofox’s earlier wording. As of 2027-01-01 the enterprise and pricing pages say billing follows published model and provider rates; selected official Direct and Early Access quotes include a 5% service fee; self-service top-ups have a 0% fee. This site has not checked an invoice.</td>
-            <td>The FAQ says the fee on credit purchases is 5.5% on Standard and 8% on Business, and it is not charged per request. Free lists platform fees as N/A. Enterprise says fee discounts are available and pricing is set by contract.</td>
+            <td>The pricing-page FAQ read on 2027-01-02 says the fee on credit purchases is 5.5% on Standard and 8% on Business, and it is not charged per request. Free lists platform fees as N/A. Enterprise says fee discounts are available and pricing is set by contract.</td>
           </tr>
           <tr>
             <td>Rebates or allowances</td>
             <td>v1.0.54 listed monthly spend rebates: 3% from $1,000, 4% from $5,000, 5% from $10,000, and 7% from $20,000. The changelog now marks that section as a historical record and an expired promotion, so it should not be counted in a current budget. The same entry says a partner referral can add $3 of credit on the first top-up, recorded by Ofox. Those are their published rules. This site has not checked that a credit arrived.</td>
-            <td>The FAQ says BYOK on Standard and Business includes $25,000 of list-price inference per month with no OpenRouter fee, then 5% of list price after that, deducted from credits. Enterprise allowances are listed as custom.</td>
+            <td>The FAQ read on 2027-01-02 says BYOK on Standard and Business includes $25,000 of list-price inference per month with no OpenRouter fee, then 5% of list price after that, deducted from credits. Enterprise allowances are listed as custom.</td>
           </tr>
           <tr>
             <td>How you pay</td>
@@ -135,7 +135,7 @@
     <h2>Not verified</h2>
     <ul class="checklist">
       <li>Whether any single model id is on both live catalogs.</li>
-      <li>Whether OpenRouter has a native Anthropic or Gemini endpoint.</li>
+      <li>This site has not called OpenRouter’s Anthropic-compatible URL. A native Gemini endpoint was still not confirmed on the Quickstart, pricing page, or API overview read in this check.</li>
       <li>A call from this site to the native Gemini endpoint. The API overview lists <code>https://api.ofox.io/gemini</code>, and the smoke file has no record for it.</li>
       <li>Treating the 2026-11-26 protocol smoke as an uptime promise. The status file records those three HTTP results only. This site still has no recorded OpenRouter call. Gemini native, Codex, Claude Code, and Cursor are not in the passing records.</li>
       <li>Whether the expired rebate, the $3 credit, or the current fee wording matches the checkout you see.</li>
@@ -144,7 +144,7 @@
   </section>
 
   <section class="pricing-hub-section">
-    <h2>Sources (Ofox rechecked 2027-01-01; OpenRouter read 2026-11-23)</h2>
+    <h2>Sources (Ofox rechecked 2027-01-01; OpenRouter read 2027-01-02)</h2>
     <ul class="checklist">
       <li><a href="https://ofox.io/docs/api/openai/chat-completions" target="_blank" rel="noopener noreferrer">Ofox Chat Completions</a></li>
       <li><a href="https://ofox.io/docs/api/openai/responses" target="_blank" rel="noopener noreferrer">Ofox Responses</a></li>
@@ -157,7 +157,7 @@
       <li><a href="https://openrouter.ai/docs/api-reference/overview" target="_blank" rel="noopener noreferrer">OpenRouter API overview</a></li>
       <li><a href="https://openrouter.ai/pricing" target="_blank" rel="noopener noreferrer">OpenRouter pricing</a></li>
     </ul>
-    <p>The older three-way table is <a href="compare-aggregators.html">Official API, Ofox, OpenRouter</a>, reviewed 2027-01-01. Rates can be taken to the <a href="api-cost-calculator.html">monthly calculator</a>, which prefills this Ofox snapshot only and does not prefill official lab rates.</p>
+    <p>The older three-way table is <a href="compare-aggregators.html">Official API, Ofox, OpenRouter</a>, with the OpenRouter pricing page read on 2027-01-02. Rates can be taken to the <a href="api-cost-calculator.html">monthly calculator</a>, which prefills this Ofox snapshot only and does not prefill official lab rates.</p>
   </section>
 
   <section class="pricing-hub-section">
