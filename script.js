@@ -108,6 +108,21 @@ while (walker.nextNode()) {
 const recommendationDefaults = Object.fromEntries(Object.entries(recommendations).map(([key,values])=>[key,[...values]]));
 const localeSelect = document.getElementById('site-lang');
 const supportedLocales = ['zh-CN','zh-TW','en','ja','ko','vi','th'];
+Object.assign(i18n.en, {
+  "能否稳定调用，比订阅价更重要": "Reliable API calls matter more than the subscription price",
+  "查看接入记录 →": "View access records →",
+  "查看接入记录": "View access records"
+});
+Object.assign(i18n["zh-TW"], {
+  "能否稳定调用，比订阅价更重要": "能否穩定呼叫，比訂閱價更重要",
+  "查看接入记录 →": "查看接入記錄 →",
+  "查看接入记录": "查看接入記錄"
+});
+["ja", "ko", "vi", "th"].forEach((locale) => Object.assign(i18n[locale], {
+  "能否稳定调用，比订阅价更重要": "Reliable API calls matter more than the subscription price",
+  "查看接入记录 →": "View access records →",
+  "查看接入记录": "View access records"
+}));
 function getPreferredLocale() {
   let stored;
   try { stored = localStorage.getItem('jxzne-locale'); } catch (_) {}
@@ -120,7 +135,7 @@ function getPreferredLocale() {
 function translate(text,locale) { return locale === 'zh-CN' ? text : (i18n[locale]?.[text] || i18n.en[text] || text); }
 function applyLocale(locale) {
   document.documentElement.lang = locale;
-  localeSelect.value = locale;
+  if (localeSelect) localeSelect.value = locale;
   document.title = locale === 'zh-CN' ? 'JXZNE AI | 一个入口使用全球主流 AI 模型' : 'JXZNE AI | One API for leading AI models';
   for (const [node,origin] of originalNodes) {
     const prefix = node.nodeValue.match(/^\s*/)[0];
@@ -135,15 +150,17 @@ const localeParams = new URLSearchParams(location.search);
 if (localeParams.get('lang') === 'zh') {
   try { localStorage.setItem('jxzne-locale', 'zh-CN'); } catch (_) {}
 }
-localeSelect.addEventListener('change', () => {
-  const value = localeSelect.value;
-  try { localStorage.setItem('jxzne-locale', value); } catch (_) {}
-  if (value === 'en') {
-    location.assign('en/');
-    return;
-  }
-  applyLocale(value);
-});
+if (localeSelect) {
+  localeSelect.addEventListener('change', () => {
+    const value = localeSelect.value;
+    try { localStorage.setItem('jxzne-locale', value); } catch (_) {}
+    if (value === 'en') {
+      location.assign('en/');
+      return;
+    }
+    applyLocale(value);
+  });
+}
 const preferredLocale = localeParams.get('lang') === 'zh' ? 'zh-CN' : getPreferredLocale();
 // No automatic redirect to /en/. The nav language switch is the English entry,
 // so crawlers and visitors always see the Chinese page at /.
